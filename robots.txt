@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jajaja0714k-cmd.github.io/sitemap.xml
