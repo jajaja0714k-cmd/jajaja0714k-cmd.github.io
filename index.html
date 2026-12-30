@@ -234,12 +234,13 @@
   .best-count strong { color: var(--sage-deep); font-weight: 800; }
 
   /* ---------- Product cards ---------- */
-  .grid-best { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .grid-best { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; grid-auto-flow: dense; }
+  .grid-best > * { min-width: 0; max-width: 100%; }
   .pcard {
     background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
     box-shadow: var(--shadow-sm); overflow: hidden;
     transition: transform .16s ease, box-shadow .18s ease;
-    display: flex;
+    display: flex; min-width: 0; max-width: 100%; box-sizing: border-box;
   }
   .pcard:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
   .pcard.is-hidden { display: none; }
@@ -260,8 +261,10 @@
   }
   .badge-best { background: var(--orange); }
   .badge-new { background: var(--sage); }
+  .badge-basic { background: linear-gradient(135deg, #D8472C 0%, #B3281B 100%); }
+  .badge-premium { background: linear-gradient(135deg, #1B3C5A 0%, #0F2942 100%); }
   .badge-season { background: var(--gold); top: auto; bottom: 12px; left: 12px; }
-  .pcard-body { display: flex; flex-direction: column; flex: 1; padding: 16px 16px 18px; }
+  .pcard-body { display: flex; flex-direction: column; flex: 1; padding: 16px 16px 18px; min-width: 0; max-width: 100%; }
   .pcard-cat {
     display: inline-block; align-self: flex-start;
     font-size: 0.8rem; font-weight: 800; color: var(--sage-deep);
@@ -282,16 +285,60 @@
     margin: 10px 0 0; padding: 11px 13px 12px;
     background: linear-gradient(180deg, #FFF9EF 0%, #FFF1DC 100%);
     border: 1.5px solid #F0D5A3; border-radius: 14px;
+    min-width: 0; max-width: 100%; box-sizing: border-box; overflow: hidden;
   }
   .pmini-was { margin: 0; font-size: 0.86rem; font-weight: 600; color: var(--muted); line-height: 1.4; }
   .pmini-was s { text-decoration-thickness: 1.5px; }
   .pmini-now-row { margin: 2px 0 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-  .pmini-now { font-size: 1.55rem; font-weight: 900; color: #C93D09; letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; }
+  .pmini-now { font-size: clamp(19px, 5vw, 28px); font-weight: 900; color: #C93D09; letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; max-width: 100%; }
   .pmini-off { display: inline-block; padding: 3px 8px; border-radius: 7px; background: #E2530F; color: #fff; font-size: 0.8rem; font-weight: 800; line-height: 1.4; white-space: nowrap; }
   .pmini-alt { margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #E9CF9E; font-size: 0.86rem; font-weight: 700; color: var(--ink); line-height: 1.5; }
   .pmini-alt s { color: var(--muted); font-weight: 600; }
   .pmini-alt strong { color: #C93D09; font-weight: 900; }
   .pmini-alt a { color: inherit; }
+
+  /* ---------- 5일 체험 사진 카드 (26,000원 / 38,000원) ---------- */
+  .pcard-test .pcard-media { background: #fff; }
+  .pcard-test .pcard-media img.contain { max-width: 100%; max-height: 100%; width: 100%; height: 100%; object-fit: contain; }
+  .pcard-test .badge { font-size: 0.8rem; padding: 6px 12px; letter-spacing: -0.01em; max-width: calc(100% - 20px); white-space: nowrap; }
+  .pcard-test h3 { font-size: 1.06rem; }
+  .test-sub { margin: 6px 0 0; font-size: 0.85rem; font-weight: 800; color: #6E4A10; line-height: 1.45; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+  .test-tag { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 800; line-height: 1.5; white-space: nowrap; }
+  .test-tag-no { background: #EEF1F4; color: #5A6C7E; border: 1px solid #DDE3E9; }
+  .test-diff {
+    display: inline-block; align-self: flex-start; margin: 8px 0 0; padding: 5px 11px;
+    border-radius: 999px; background: linear-gradient(135deg, #FFE9BE 0%, #FFD27A 100%);
+    border: 1.5px solid #E2A03F; color: #8A4B06;
+    font-size: 0.82rem; font-weight: 900; line-height: 1.4; letter-spacing: -0.01em;
+    box-shadow: 0 3px 8px rgba(200, 138, 43, 0.22); max-width: 100%;
+  }
+  .test-check { margin: 11px 0 0; display: flex; flex-direction: column; gap: 6px; }
+  .test-check li { position: relative; padding-left: 21px; font-size: 0.92rem; font-weight: 600; color: var(--ink); line-height: 1.45; }
+  .test-check li::before { content: "✓"; position: absolute; left: 1px; top: 0; color: var(--gold); font-weight: 900; font-size: 0.96rem; line-height: 1.4; }
+  .test-check li.is-hl { margin-left: -7px; padding: 4px 9px 4px 28px; border-radius: 9px; background: #FFF1CF; color: #7A4304; font-weight: 800; }
+  .test-check li.is-hl::before { left: 8px; top: 4px; }
+  .pcard-test .pmini-price { margin-top: 12px; }
+  .test-notes { margin: 10px 0 0; display: flex; flex-direction: column; gap: 3px; }
+  .test-notes li { position: relative; padding-left: 13px; font-size: 0.85rem; color: #4C6176; font-weight: 600; line-height: 1.5; }
+  .test-notes li::before { content: "•"; position: absolute; left: 1px; top: 0; color: var(--gold); font-weight: 900; }
+  .test-actions { margin-top: 12px; flex: 1 1 auto; align-items: flex-end; }
+  .test-actions .btn { flex: 1 1 100%; min-height: 48px; font-size: 0.98rem; padding: 0 10px; white-space: normal; }
+  .test-note { margin: 7px 0 0; text-align: center; font-size: 0.78rem; color: var(--muted); line-height: 1.4; }
+  .test-link { margin: 10px 0 0; text-align: center; font-size: 0.86rem; font-weight: 800; color: var(--sage-deep); }
+  .test-link a { text-decoration: underline; text-underline-offset: 3px; }
+
+  .trial-compare-tip {
+    grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 10px;
+    padding: 13px 18px; border-radius: 16px; min-width: 0; max-width: 100%;
+    background: linear-gradient(135deg, #FFF7E3 0%, #FFEFC9 100%);
+    border: 1.5px solid #EBC77E; color: #6E4A10;
+    font-size: 0.95rem; font-weight: 600; line-height: 1.55;
+  }
+  .trial-compare-tip.is-hidden { display: none; }
+  .trial-compare-tip .tip-ico { flex: 0 0 auto; font-size: 1.05rem; line-height: 1.55; }
+  .trial-compare-tip p { margin: 0; min-width: 0; }
+  .trial-compare-tip strong { color: #8A4B06; font-weight: 900; }
+  .trial-compare-tip b { color: #C93D09; font-weight: 900; }
 
   /* icon / gift placeholder cards (no photo) */
   .pcard-icon { background: linear-gradient(155deg, #E9F4EF 0%, #D8EBE2 100%); flex-direction: column; gap: 8px; }
@@ -652,6 +699,12 @@
     body { font-size: 16.5px; }
     .grid-best { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .pcard-body { padding: 12px 12px 14px; }
+    .pmini-price { padding: 10px 10px 11px; }
+    .pmini-now { font-size: clamp(19px, 5.4vw, 26px); }
+    .pcard-test .badge { font-size: 0.72rem; padding: 5px 9px; }
+    .test-check li { font-size: 0.88rem; }
+    .test-notes li { font-size: 0.82rem; }
+    .trial-compare-tip { padding: 12px 14px; font-size: 0.9rem; }
     .pcard h3 { font-size: 1rem; }
     .pcard-sub { font-size: 0.82rem; }
     .price strong { font-size: 1.18rem; }
@@ -704,8 +757,11 @@
     .modal-head h3 { font-size: 1.05rem; }
   }
 
-  @media (max-width: 350px) {
-    .grid-best { grid-template-columns: 1fr; }
+  @media (max-width: 480px) {
+    .grid-best { grid-template-columns: 1fr; gap: 14px; }
+    .pcard-body { padding: 14px 14px 16px; }
+    .pmini-now { font-size: clamp(20px, 6.2vw, 28px); }
+    .test-actions .btn { font-size: 1rem; }
   }
 
   @media (min-width: 861px) {
@@ -809,55 +865,76 @@
 
       <div class="grid-best" id="bestGrid">
 
-        <!-- 1. 땃두릅 엔:오 5일 체험 -->
-        <article class="pcard" data-cat="ttano">
+        <!-- 1. 땃두릅엔오 5일 체험 (26,000원 · 기본 체험) -->
+        <article class="pcard pcard-test" data-cat="ttano">
           <div class="pcard-link">
-            <a class="pcard-media" href="ttano.html" aria-label="땃두릅 엔:오 5일 체험 자세히 보기">
-              <img class="contain" src="ttano_stick.jpg" alt="땃두릅 엔:오 스틱 실물" loading="lazy">
-              <span class="badge badge-best">BEST 1</span>
+            <a class="pcard-media" href="ttano.html" aria-label="땃두릅엔오 5일 체험분 기본 체험 자세히 보기">
+              <img class="contain" src="ttano_trial_26k.jpg" alt="땃두릅엔오 5일 체험분 15포와 종이책 실제 사진" width="1000" height="833" loading="lazy">
+              <span class="badge badge-basic">대표 추천 · 기본 체험</span>
             </a>
             <div class="pcard-body">
-              <span class="pcard-cat">땃두릅 엔:오</span>
-              <h3><a href="ttano.html">땃두릅 엔:오 5일 체험</a></h3>
-              <p class="pcard-sub">15포 입문 · 1인 1회 특가</p>
+              <span class="pcard-cat">땃두릅 엔:오 · 기본 구성</span>
+              <h3><a href="ttano.html">땃두릅엔오 5일 체험분 (15포) + 종이책</a></h3>
+              <p class="test-sub">액상 15포 + 종이책 (기본 구성) <span class="test-tag test-tag-no">패치 미포함</span></p>
+              <ul class="test-check">
+                <li>땃두릅엔오 5일 체험분 15포</li>
+                <li>종이책 1권</li>
+              </ul>
               <div class="pmini-price">
                 <p class="pmini-was">정가 <s>60,000원</s></p>
                 <p class="pmini-now-row"><strong class="pmini-now">26,000원</strong><span class="pmini-off">57% 할인</span></p>
-                <p class="pmini-alt"><a href="https://tm025.phyto.co.kr/m/shop/view.php?gs_id=818" target="_blank" rel="noopener">패치 포함 체험 <s>136,000원</s> → <strong>38,000원</strong> · 72% 할인 →</a></p>
               </div>
-              <p class="pcard-desc">처음이시면 5일 체험분부터 가볍게 시작해 보세요. 파이토몰에서 바로 주문하실 수 있어요.</p>
-              <div class="pcard-actions">
-                <a class="btn btn-sm btn-sage" href="https://tm025.phyto.co.kr/m/shop/view.php?gs_id=540" target="_blank" rel="noopener">파이토몰 바로가기</a>
-                <a class="btn btn-sm btn-outline" href="ttano.html">상세 안내</a>
+              <ul class="test-notes">
+                <li>무료배송 (제주·도서산간 추가배송비 부과)</li>
+                <li>1인 최대 1개 구매</li>
+              </ul>
+              <div class="pcard-actions test-actions">
+                <a class="btn btn-sm btn-sage" href="https://tm025.phyto.co.kr/m/shop/view.php?gs_id=540" target="_blank" rel="noopener">파이토에서 주문하기 →</a>
               </div>
+              <p class="test-note">공식 파이토 결제 화면으로 이동합니다</p>
+              <p class="test-link"><a href="ttano.html">상세 안내 →</a></p>
             </div>
           </div>
         </article>
 
-        <!-- 2. 땃두릅 엔:오 본품 -->
-        <article class="pcard" data-cat="ttano">
+        <!-- 2. 땃두릅엔오 5일 체험 + 패치 20매 1박스 (38,000원 · 패치 포함 체험) -->
+        <article class="pcard pcard-test" data-cat="ttano">
           <div class="pcard-link">
-            <a class="pcard-media pcard-icon" href="ttano.html#products" aria-label="땃두릅 엔:오 본품 구성 보기">
-              <span class="big-emoji" aria-hidden="true">🌿</span>
-              <span class="pack-row" aria-hidden="true"><b>30</b><b>90</b><b>270</b><b>540</b></span>
+            <a class="pcard-media" href="ttano.html#trial" aria-label="땃두릅엔오 5일 체험분 패치 포함 체험 자세히 보기">
+              <img class="contain" src="ttano_trial_38k.jpg" alt="땃두릅엔오 15포, 패치, 비법서 종이책 실제 사진" width="1000" height="977" loading="lazy">
+              <span class="badge badge-premium">패치 포함 · 프리미엄 체험</span>
             </a>
             <div class="pcard-body">
-              <span class="pcard-cat">땃두릅 엔:오</span>
-              <h3><a href="ttano.html#products">땃두릅 엔:오 본품</a></h3>
-              <p class="pcard-sub">30 / 90 / 270 / 540포</p>
+              <span class="pcard-cat">땃두릅 엔:오 · 패치 포함</span>
+              <h3><a href="ttano.html#trial">땃두릅엔오 5일 체험분 (15포) + 패치 20매 1박스 + 종이책</a></h3>
+              <p class="test-diff">+12,000원에 패치 20매 1박스 추가!</p>
+              <ul class="test-check">
+                <li>땃두릅엔오 5일 체험분 15포</li>
+                <li class="is-hl">패치 20매 1박스</li>
+                <li>종이책 1권</li>
+              </ul>
               <div class="pmini-price">
-                <p class="pmini-was">정가 <s>200,000원</s></p>
-                <p class="pmini-now-row"><strong class="pmini-now">140,000원</strong><span class="pmini-off">30% 할인</span></p>
-                <p class="pmini-alt">90포 <strong>360,000원</strong> · 270포 <strong>990,000원</strong> · 540포 <strong>1,800,000원</strong></p>
+                <p class="pmini-was">정가 <s>136,000원</s></p>
+                <p class="pmini-now-row"><strong class="pmini-now">38,000원</strong><span class="pmini-off">72% 할인</span></p>
               </div>
-              <p class="pcard-desc">30포부터 540포까지. 어떤 구성이 맞을지 전화로 편하게 상의해 주세요.</p>
-              <div class="pcard-actions">
-                <a class="btn btn-sm btn-sage" href="https://tm025.phyto.co.kr/m/shop/view.php?gs_id=720" target="_blank" rel="noopener">파이토몰 바로가기</a>
-                <a class="btn btn-sm btn-outline" href="ttano.html#products">본품 구성 보기</a>
+              <ul class="test-notes">
+                <li>무료배송 (제주·도서산간 추가배송비 부과)</li>
+                <li>1인 최대 1개 구매</li>
+              </ul>
+              <div class="pcard-actions test-actions">
+                <a class="btn btn-sm btn-navy" href="https://tm025.phyto.co.kr/m/shop/view.php?gs_id=818" target="_blank" rel="noopener">파이토에서 주문하기 →</a>
               </div>
+              <p class="test-note">공식 파이토 결제 화면으로 이동합니다</p>
+              <p class="test-link"><a href="ttano.html#products">본품 보기 →</a></p>
             </div>
           </div>
         </article>
+
+        <!-- 두 체험 카드 비교 한 줄 팁 (ttano 필터에서만 표시) -->
+        <div class="trial-compare-tip" id="trialCompare" data-cat="ttano">
+          <span class="tip-ico" aria-hidden="true">💡</span>
+          <p><strong>차이는 딱 패치 20매 1박스(+12,000원)!</strong> 처음 액상만 가볍게 체험하시려면 <b>26,000원</b>, 패치까지 함께 써 보시려면 <b>38,000원</b>을 골라 주세요.</p>
+        </div>
 
         <!-- 3. 제로숨 항균 탈취제 -->
         <article class="pcard" data-cat="living">
@@ -1241,6 +1318,7 @@
   /* ---------- 카테고리 탭 필터 ---------- */
   var tabs = document.querySelectorAll('.tab');
   var cards = document.querySelectorAll('#bestGrid .pcard');
+  var trialTip = document.getElementById('trialCompare');
   var countEl = document.getElementById('bestCount');
 
   function applyFilter(filter) {
@@ -1250,6 +1328,7 @@
       card.classList.toggle('is-hidden', !match);
       if (match) shown++;
     });
+    if (trialTip) trialTip.classList.toggle('is-hidden', !(filter === 'all' || filter === 'ttano'));
     if (countEl) {
       var label = '전체';
       tabs.forEach(function (t) { if (t.classList.contains('is-active')) label = t.textContent.trim(); });
