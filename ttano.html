@@ -362,10 +362,13 @@
       background: #EEF1F4; border: 1px solid #DDE3E9; border-radius: 999px; padding: 2px 8px; white-space: nowrap;
     }
     .trial-diff {
-      display: inline-block; align-self: flex-start; margin: 6px 0 2px; padding: 5px 12px;
-      border-radius: 999px; background: linear-gradient(135deg, #FFE9BE 0%, #FFD27A 100%);
-      border: 1.5px solid #E2A03F; color: #8A4B06; font-size: 13.5px; font-weight: 900;
-      box-shadow: 0 3px 8px rgba(200, 138, 43, 0.22); max-width: 100%;
+      position: relative; display: inline-flex; align-items: center; justify-content: center;
+      align-self: flex-start; margin: 6px 0 2px; padding: 8px 14px;
+      border-radius: 8px; background: linear-gradient(135deg, #FFE9BE 0%, #FFD27A 100%);
+      border: 2px solid #D99B26; color: #111111; font-size: 17.5px; font-weight: 800;
+      line-height: 1.3; letter-spacing: -0.01em;
+      box-shadow: 0 3px 8px rgba(200, 138, 43, 0.22); max-width: 100%; overflow: hidden;
+      isolation: isolate; word-break: keep-all; text-align: center;
     }
     .card .check-list { list-style: none; padding: 0; margin: 10px 0 4px; display: flex; flex-direction: column; gap: 6px; }
     .card .check-list li { position: relative; padding-left: 24px; margin: 0; font-size: 15px; font-weight: 600; color: var(--ink); line-height: 1.45; word-break: keep-all; }
@@ -633,12 +636,13 @@
 
     /* ===== 2026-12-31: 50~70대 큰 글씨 가독성 · 15포 강조 · 반짝이 배지 ===== */
     .em15 { font-weight: 800; font-size: 1.2em; color: #B3281B; letter-spacing: -0.01em; }
-    .trial-diff { position: relative; overflow: hidden; color: #111111; font-weight: 800; }
-    .trial-diff .em15 { color: #111111; }
-    .trial-diff .spark { display: inline-block; margin: 0 2px; animation: sparkTwinkle 1.8s ease-in-out infinite; }
+    .trial-diff { position: relative; overflow: hidden; isolation: isolate; color: #111111; font-weight: 800; }
+    .trial-diff .diff-txt { position: relative; z-index: 2; color: #111111; font-weight: 800; }
+    .trial-diff .em15 { position: relative; z-index: 2; color: #111111; font-size: 1.2em; font-weight: 800; }
+    .trial-diff .spark { position: relative; z-index: 2; display: inline-block; margin: 0 2px; font-size: 1em; line-height: 1; animation: sparkTwinkle 1.8s ease-in-out infinite; }
     .trial-diff .spark:last-child { animation-delay: .9s; }
-    .trial-diff::after { content: ""; position: absolute; top: 0; left: -130%; width: 55%; height: 100%; pointer-events: none;
-      background: linear-gradient(115deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 100%);
+    .trial-diff::after { content: ""; position: absolute; top: 0; left: -130%; width: 45%; height: 100%; z-index: 0; pointer-events: none;
+      background: linear-gradient(115deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0) 100%);
       animation: diffShimmer 2.8s ease-in-out infinite; }
     @keyframes diffShimmer { 0% { left: -130%; } 55%, 100% { left: 150%; } }
     @keyframes sparkTwinkle { 0%, 100% { opacity: .35; transform: scale(.82) rotate(-12deg); } 50% { opacity: 1; transform: scale(1.18) rotate(12deg); } }
@@ -655,7 +659,7 @@
     .card .trial-notes li { font-size: 15.5px; line-height: 1.55; color: #3B4A59; }
     .trial-sub { font-size: 16px; }
     .no-patch { font-size: 13px; }
-    .trial-diff { font-size: 15.5px; }
+    .trial-diff { font-size: 17.5px; }
     .price-was { font-size: 16px; color: #4C6176; }
     .price-now { font-size: clamp(30px, 8vw, 40px); }
     .price-off { font-size: 16px; }
@@ -786,7 +790,7 @@
           <span class="pill pill-navy">패치 포함 · 프리미엄 체험</span>
         </div>
         <h3>땃두릅엔오 5일 체험분 (<strong class="em15">15포</strong>) + 패치 <strong class="em15">20매</strong> 1박스 + 종이책</h3>
-        <p class="trial-diff"><span class="spark" aria-hidden="true">✨</span>+12,000원에 패치 <strong class="em15">20매</strong> 1박스 추가!<span class="spark" aria-hidden="true">✨</span></p>
+        <p class="trial-diff"><span class="diff-txt"><span class="spark" aria-hidden="true">✨</span>+12,000원에 패치 <strong class="em15">20매</strong> 1박스 추가!<span class="spark" aria-hidden="true">✨</span></span></p>
         <ul class="check-list">
           <li>땃두릅엔오 5일 체험분 <strong class="em15">15포</strong></li>
           <li class="is-hl">패치 <strong class="em15">20매</strong> 1박스</li>
