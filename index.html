@@ -278,18 +278,18 @@
   .pcard-actions .btn { flex: 1 1 auto; }
 
   /* icon / gift placeholder cards (no photo) */
-  .pcard-icon { background: linear-gradient(155deg, #E9F4EF 0%, #D8EBE2 100%); }
+  .pcard-icon { background: linear-gradient(155deg, #E9F4EF 0%, #D8EBE2 100%); flex-direction: column; gap: 8px; }
   .pcard-icon-gold { background: linear-gradient(155deg, #FBF1DD 0%, #F4E3C3 100%); }
   .pcard-gift { background: linear-gradient(155deg, #FFF6E8 0%, #F7E6CB 100%); flex-direction: column; gap: 8px; padding: 12px; text-align: center; }
   .pcard-gift .gift-emoji { font-size: 46px; line-height: 1; filter: drop-shadow(0 6px 10px rgba(120, 80, 20, 0.18)); }
   .pcard-gift .gift-title { font-size: 1.02rem; font-weight: 900; color: #7A5216; line-height: 1.3; letter-spacing: -0.02em; }
   .big-emoji { font-size: 58px; line-height: 1; filter: drop-shadow(0 6px 10px rgba(15, 41, 66, 0.14)); }
-  .pack-row { display: flex; gap: 6px; margin-top: 10px; }
+  .pack-row { display: flex; gap: 6px; margin-top: 0; flex-wrap: wrap; justify-content: center; }
   .pack-row b {
     display: inline-flex; align-items: center; justify-content: center;
     min-width: 34px; padding: 4px 7px; border-radius: 8px;
     background: rgba(255,255,255,0.8); border: 1px solid #CFE2D9;
-    font-size: 0.76rem; font-weight: 800; color: var(--sage-deep);
+    font-size: 0.76rem; font-weight: 800; color: var(--sage-deep); white-space: nowrap;
   }
 
   /* ---------- Magazine ---------- */
@@ -646,7 +646,8 @@
     .pcard-actions .btn { flex: 1 1 100%; min-height: 42px; font-size: 0.86rem; padding: 0 8px; }
     .pcard-cta { font-size: 0.88rem; }
     .big-emoji { font-size: 46px; }
-    .pack-row b { min-width: 28px; font-size: 0.68rem; padding: 3px 5px; }
+    .pack-row { gap: 4px; }
+    .pack-row b { min-width: 26px; font-size: 0.66rem; padding: 3px 4px; }
     .pcard-gift .gift-emoji { font-size: 38px; }
     .pcard-gift .gift-title { font-size: 0.9rem; }
 
