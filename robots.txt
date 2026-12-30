@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jajaja0714k-cmd.github.io/sitemap.xml
+Sitemap: https://jajaja0714.store/sitemap.xml
+
