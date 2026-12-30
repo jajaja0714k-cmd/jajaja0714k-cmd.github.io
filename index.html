@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>김광자 × 도담이 — 보험·병원·건강 통합 안내소</title>
-<meta name="description" content="아플 때, 서류 막힐 때, 건강 챙길 때 — 한곳에서 편하게. 9년차 보험설계사 김광자와 책 캐릭터 도담이가 보험 청구 서류, 구리·남양주 병원 안내, 땃두릅 엔:오, 생활 건강 이야기를 쉽게 안내해 드립니다. 상담 010-2105-7752.">
+<meta name="description" content="아플 때, 서류 막힐 때, 건강 챙길 때 — 한곳에서 편하게. 11년차 보험설계사 김광자와 책 캐릭터 도담이가 보험 청구 서류, 구리·남양주 병원 안내, 땃두릅 엔:오, 생활 건강 이야기를 쉽게 안내해 드립니다. 상담 010-2105-7752.">
 <meta name="theme-color" content="#FAF7F2">
 <meta name="google-site-verification" content="tINXgZp5boJonYnbGHloEtWrKknnmLmvNx0ksc3BkjY" />
 <meta name="naver-site-verification" content="3fdc83dd478fa33cbc1ea529e8615c266f52bedc" />
@@ -821,6 +821,71 @@
     html { scroll-behavior: auto; }
     * { transition: none !important; }
   }
+
+  /* ===== 2026-12-31: 50~70대 큰 글씨 가독성 · 15포 강조 · 반짝이 배지 · 참고 고지 ===== */
+  .em15 { font-weight: 800; font-size: 1.2em; color: #B3281B; letter-spacing: -0.01em; }
+  .pcard-note { margin: 10px 0 0; padding: 9px 11px; border-radius: 10px; background: #F4F0E7; color: #3B4A59; font-size: 15px; line-height: 1.55; font-weight: 600; }
+  .pcard-sub2 { margin: 8px 0 0; font-size: 16px; font-weight: 800; color: var(--sage-deep); }
+  .section-note { margin: 14px 0 0; padding: 12px 15px; border-radius: 12px; background: #F4F0E7; color: #3B4A59; font-size: 15.5px; font-weight: 600; line-height: 1.6; }
+  .chips li { font-size: 1.1rem; font-weight: 800; padding: 13px 20px; gap: 9px; }
+  .chips li::before { width: 24px; height: 24px; font-size: 0.86rem; }
+  .test-diff { position: relative; overflow: hidden; }
+  .test-diff .spark { display: inline-block; margin: 0 2px; animation: sparkTwinkle 1.8s ease-in-out infinite; }
+  .test-diff .spark:last-child { animation-delay: .9s; }
+  .test-diff::after { content: ""; position: absolute; top: 0; left: -130%; width: 55%; height: 100%; pointer-events: none;
+    background: linear-gradient(115deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.85) 50%, rgba(255,255,255,0) 100%);
+    animation: diffShimmer 2.8s ease-in-out infinite; }
+  @keyframes diffShimmer { 0% { left: -130%; } 55%, 100% { left: 150%; } }
+  @keyframes sparkTwinkle { 0%, 100% { opacity: .35; transform: scale(.82) rotate(-12deg); } 50% { opacity: 1; transform: scale(1.18) rotate(12deg); } }
+
+  .pcard h3, .pcard-test h3 { font-size: 1.2rem; line-height: 1.45; font-weight: 800; color: #0F2942; }
+  .pcard-sub { font-size: 1rem; color: #3E556B; }
+  .pcard-desc { font-size: 1.02rem; line-height: 1.6; color: #1F2933; }
+  .pcard-cat { font-size: 0.86rem; }
+  .pcard-cta, .test-link, .sec-more { font-size: 1.02rem; }
+  .test-sub { font-size: 0.98rem; }
+  .test-check li { font-size: 1.04rem; line-height: 1.6; color: #1F2933; }
+  .test-notes li { font-size: 0.96rem; line-height: 1.55; color: #3B4A59; }
+  .test-note { font-size: 0.92rem; color: #4C6176; }
+  .trial-compare-tip { font-size: 1.04rem; line-height: 1.6; }
+  .pmini-was { font-size: 0.95rem; }
+  .pmini-now { font-size: clamp(28px, 8vw, 34px); }
+  .pmini-alt { font-size: 0.96rem; }
+  .test-actions .btn, .pcard-actions .btn { min-height: 52px; font-size: 1.06rem; padding: 13px 18px; font-weight: 800; }
+  .best-count { font-size: 1.02rem; color: #3E556B; }
+
+  @media (max-width: 860px) {
+    .nav { flex-wrap: wrap; gap: 4px 0; padding: 2px 0 6px; width: 100%; }
+    .nav a { padding: 8px 11px; font-size: 1rem; }
+    .chips li { font-size: 1.02rem; padding: 12px 16px; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    .pcard h3, .pcard-test h3 { font-size: 20px; }
+    .pcard-sub { font-size: 15.5px; }
+    .pcard-desc { font-size: 16.5px; line-height: 1.6; }
+    .pcard-cat { font-size: 0.82rem; }
+    .pcard-cta { font-size: 1.02rem; }
+    .pcard-actions .btn, .test-actions .btn { flex: 1 1 100%; min-height: 54px; font-size: 17.5px; padding: 15px 18px; }
+    .pmini-now { font-size: clamp(28px, 8vw, 34px); }
+    .pmini-was { font-size: 15px; }
+    .pmini-off { font-size: 15px; }
+    .test-check li { font-size: 17px; line-height: 1.6; color: #1F2933; }
+    .test-notes li { font-size: 15.5px; line-height: 1.55; color: #3B4A59; }
+    .test-note { font-size: 15px; color: #4C6176; }
+    .test-sub { font-size: 15.5px; }
+    .test-tag { font-size: 13px; }
+    .trial-compare-tip { font-size: 16px; line-height: 1.6; }
+    .test-diff { font-size: 15px; }
+    .test-link { font-size: 16px; }
+    .best-count { font-size: 16px; }
+    .pcard-note { font-size: 15px; }
+    .section-note { font-size: 15.5px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .test-diff::after { animation: none !important; display: none; }
+    .test-diff .spark { animation: none !important; }
+  }
 </style>
 </head>
 <body id="top">
@@ -855,7 +920,7 @@
         <h1>아플 때, 서류 막힐 때,<br>건강 챙길 때 —<br><em>한곳에서 편하게.</em></h1>
         <p class="hero-lede">
           아프고 나서야 서류가 얼마나 막막한지 알게 되더라고요.
-          그 막막함, 혼자 안고 계시지 않게 — 9년차 보험설계사 김광자가
+          그 막막함, 혼자 안고 계시지 않게 — 11년차 보험설계사 김광자가
           책 캐릭터 도담이와 함께 하나씩 챙겨 드립니다.
         </p>
         <div class="hero-cta">
@@ -863,8 +928,8 @@
           <a class="btn btn-outline" href="ttano.html">땃두릅 엔:오 보기 →</a>
         </div>
         <ul class="chips" aria-label="핵심 약속">
-          <li>9년차 현장 노하우</li>
-          <li>강매 없는 솔직 상담</li>
+          <li>11년차 현장 노하우</li>
+          <li>보험계약이 아닌 솔직 상담</li>
           <li>청구까지 끝까지 함께</li>
         </ul>
       </div>
@@ -899,7 +964,7 @@
         <button class="tab" type="button" role="tab" aria-selected="false" data-filter="season">계절 먹거리</button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-filter="care">보장·청구·병원</button>
       </div>
-      <p class="best-count" id="bestCount">전체 <strong>6</strong>개 안내</p>
+      <p class="best-count" id="bestCount">전체 <strong>7</strong>개 안내</p>
 
       <div class="grid-best" id="bestGrid">
 
@@ -912,10 +977,10 @@
             </a>
             <div class="pcard-body">
               <span class="pcard-cat">땃두릅 엔:오 · 기본 구성</span>
-              <h3><a href="ttano.html">땃두릅엔오 5일 체험분 (15포) + 종이책</a></h3>
-              <p class="test-sub">액상 15포 + 종이책 (기본 구성) <span class="test-tag test-tag-no">패치 미포함</span></p>
+              <h3><a href="ttano.html">땃두릅엔오 5일 체험분 (<strong class="em15">15포</strong>) + 종이책</a></h3>
+              <p class="test-sub">액상 <strong class="em15">15포</strong> + 종이책 (기본 구성) <span class="test-tag test-tag-no">패치 미포함</span></p>
               <ul class="test-check">
-                <li>땃두릅엔오 5일 체험분 15포</li>
+                <li>땃두릅엔오 5일 체험분 <strong class="em15">15포</strong></li>
                 <li>종이책 1권</li>
               </ul>
               <div class="pmini-price">
@@ -944,10 +1009,10 @@
             </a>
             <div class="pcard-body">
               <span class="pcard-cat">땃두릅 엔:오 · 패치 포함</span>
-              <h3><a href="ttano.html#trial">땃두릅엔오 5일 체험분 (15포) + 패치 20매 1박스 + 종이책</a></h3>
-              <p class="test-diff">+12,000원에 패치 20매 1박스 추가!</p>
+              <h3><a href="ttano.html#trial">땃두릅엔오 5일 체험분 (<strong class="em15">15포</strong>) + 패치 20매 1박스 + 종이책</a></h3>
+              <p class="test-diff"><span class="spark" aria-hidden="true">✨</span>+12,000원에 패치 20매 1박스 추가!<span class="spark" aria-hidden="true">✨</span></p>
               <ul class="test-check">
-                <li>땃두릅엔오 5일 체험분 15포</li>
+                <li>땃두릅엔오 5일 체험분 <strong class="em15">15포</strong></li>
                 <li class="is-hl">패치 20매 1박스</li>
                 <li>종이책 1권</li>
               </ul>
@@ -990,6 +1055,29 @@
                 <a class="btn btn-sm btn-sage" href="sms:01021057752">💬 문자 주문</a>
                 <a class="btn btn-sm btn-outline" href="tel:01021057752">📞 전화</a>
               </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. 삼능수 자화육각수 (생활·수질 관리 · 반영구 설치형) -->
+        <article class="pcard" data-cat="living">
+          <div class="pcard-link">
+            <a class="pcard-media" href="samneungsu.html" aria-label="삼능수 자화육각수 자세히 보기">
+              <img class="cover" src="samneungsu_box.jpg" alt="삼능수 자화육각수 자화용수처리기 포장 상자 실물" width="1200" height="675" loading="lazy">
+              <span class="badge badge-new">생활</span>
+            </a>
+            <div class="pcard-body">
+              <span class="pcard-cat">생활·탈취</span>
+              <h3><a href="samneungsu.html">삼능수 자화육각수 (자화용수처리기)</a></h3>
+              <p class="pcard-sub">반영구 설치형 · 생활 수질 관리</p>
+              <p class="pcard-desc">주방 기름때·생선 비린내 같은 생활 냄새와 물때가 신경 쓰일 때, 집에서 직접 써 보고 남긴 생활 체험 기록을 모았어요. 한 번 설치하면 오래 쓰는 반영구 설치형입니다.</p>
+              <p class="pcard-note">※ 개인적인 사용 체험·생활 참고 정보이며, 질병의 예방·치료를 위한 의약품·의료기기가 아닙니다. 수질·사용 환경 및 개인에 따라 느끼는 차이는 있을 수 있습니다.</p>
+              <p class="pcard-sub2">소비자상담·설치문의 010-2105-7752</p>
+              <div class="pcard-actions">
+                <a class="btn btn-sm btn-sage" href="sms:01021057752">💬 문자·설치 문의</a>
+                <a class="btn btn-sm btn-outline" href="tel:01021057752">📞 전화</a>
+              </div>
+              <p class="test-link"><a href="samneungsu.html">상세 보기 →</a></p>
             </div>
           </div>
         </article>
@@ -1047,6 +1135,9 @@
         </article>
 
       </div>
+
+      <!-- 땃두릅 엔:오·생활 제품 공통 참고 고지 -->
+      <p class="section-note" id="ttanoNote">※ 땃두릅 엔:오 등 제품 안내는 개인적인 사용 체험 및 생활 참고 정보이며, 질병의 예방·치료를 위한 의약품·의료기기가 아닙니다. 수질·사용 환경 및 개인에 따라 느끼는 차이는 있을 수 있습니다.</p>
 
       <!-- 안심 판매 · 건강기능식품 위생교육 수료 인증 -->
       <div class="cert-card" id="cert">
@@ -1400,6 +1491,8 @@
       countEl.innerHTML = label + ' <strong>' + shown + '</strong>개 안내';
     }
   }
+
+  applyFilter('all');
 
   tabs.forEach(function (tab) {
     tab.addEventListener('click', function () {
