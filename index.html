@@ -277,6 +277,22 @@
   .pcard-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
   .pcard-actions .btn { flex: 1 1 auto; }
 
+  /* ---------- 땃두릅 엔:오 가격 박스 ---------- */
+  .pmini-price {
+    margin: 10px 0 0; padding: 11px 13px 12px;
+    background: linear-gradient(180deg, #FFF9EF 0%, #FFF1DC 100%);
+    border: 1.5px solid #F0D5A3; border-radius: 14px;
+  }
+  .pmini-was { margin: 0; font-size: 0.86rem; font-weight: 600; color: var(--muted); line-height: 1.4; }
+  .pmini-was s { text-decoration-thickness: 1.5px; }
+  .pmini-now-row { margin: 2px 0 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pmini-now { font-size: 1.55rem; font-weight: 900; color: #C93D09; letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; }
+  .pmini-off { display: inline-block; padding: 3px 8px; border-radius: 7px; background: #E2530F; color: #fff; font-size: 0.8rem; font-weight: 800; line-height: 1.4; white-space: nowrap; }
+  .pmini-alt { margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #E9CF9E; font-size: 0.86rem; font-weight: 700; color: var(--ink); line-height: 1.5; }
+  .pmini-alt s { color: var(--muted); font-weight: 600; }
+  .pmini-alt strong { color: #C93D09; font-weight: 900; }
+  .pmini-alt a { color: inherit; }
+
   /* icon / gift placeholder cards (no photo) */
   .pcard-icon { background: linear-gradient(155deg, #E9F4EF 0%, #D8EBE2 100%); flex-direction: column; gap: 8px; }
   .pcard-icon-gold { background: linear-gradient(155deg, #FBF1DD 0%, #F4E3C3 100%); }
@@ -795,38 +811,52 @@
 
         <!-- 1. 땃두릅 엔:오 5일 체험 -->
         <article class="pcard" data-cat="ttano">
-          <a class="pcard-link" href="ttano.html">
-            <div class="pcard-media">
+          <div class="pcard-link">
+            <a class="pcard-media" href="ttano.html" aria-label="땃두릅 엔:오 5일 체험 자세히 보기">
               <img class="contain" src="ttano_stick.jpg" alt="땃두릅 엔:오 스틱 실물" loading="lazy">
               <span class="badge badge-best">BEST 1</span>
-            </div>
+            </a>
             <div class="pcard-body">
               <span class="pcard-cat">땃두릅 엔:오</span>
-              <h3>땃두릅 엔:오 5일 체험</h3>
-              <p class="pcard-sub">15포 입문 · 30포 기준 안내</p>
-              <div class="price"><strong>26,000원</strong><span>/ 38,000원</span></div>
-              <p class="pcard-desc">처음이시면 5일 체험분부터 가볍게 시작해 보세요. 기본 15포 26,000원, 패치 포함 38,000원.</p>
-              <span class="pcard-cta">자세히 보기 →</span>
+              <h3><a href="ttano.html">땃두릅 엔:오 5일 체험</a></h3>
+              <p class="pcard-sub">15포 입문 · 1인 1회 특가</p>
+              <div class="pmini-price">
+                <p class="pmini-was">정가 <s>60,000원</s></p>
+                <p class="pmini-now-row"><strong class="pmini-now">26,000원</strong><span class="pmini-off">57% 할인</span></p>
+                <p class="pmini-alt"><a href="https://tm025.phyto.co.kr/shop/view.php?index_no=818" target="_blank" rel="noopener">패치 포함 체험 <s>136,000원</s> → <strong>38,000원</strong> · 72% 할인 →</a></p>
+              </div>
+              <p class="pcard-desc">처음이시면 5일 체험분부터 가볍게 시작해 보세요. 파이토몰에서 바로 주문하실 수 있어요.</p>
+              <div class="pcard-actions">
+                <a class="btn btn-sm btn-sage" href="https://tm025.phyto.co.kr/shop/view.php?index_no=540" target="_blank" rel="noopener">파이토몰 바로가기</a>
+                <a class="btn btn-sm btn-outline" href="ttano.html">상세 안내</a>
+              </div>
             </div>
-          </a>
+          </div>
         </article>
 
         <!-- 2. 땃두릅 엔:오 본품 -->
         <article class="pcard" data-cat="ttano">
-          <a class="pcard-link" href="ttano.html#products">
-            <div class="pcard-media pcard-icon">
+          <div class="pcard-link">
+            <a class="pcard-media pcard-icon" href="ttano.html#products" aria-label="땃두릅 엔:오 본품 구성 보기">
               <span class="big-emoji" aria-hidden="true">🌿</span>
               <span class="pack-row" aria-hidden="true"><b>30</b><b>90</b><b>270</b><b>540</b></span>
-            </div>
+            </a>
             <div class="pcard-body">
               <span class="pcard-cat">땃두릅 엔:오</span>
-              <h3>땃두릅 엔:오 본품</h3>
+              <h3><a href="ttano.html#products">땃두릅 엔:오 본품</a></h3>
               <p class="pcard-sub">30 / 90 / 270 / 540포</p>
-              <div class="price"><strong>140,000원</strong><span>부터</span></div>
+              <div class="pmini-price">
+                <p class="pmini-was">정가 <s>200,000원</s></p>
+                <p class="pmini-now-row"><strong class="pmini-now">140,000원</strong><span class="pmini-off">30% 할인</span></p>
+                <p class="pmini-alt">90포 <strong>360,000원</strong> · 270포 <strong>990,000원</strong> · 540포 <strong>1,800,000원</strong></p>
+              </div>
               <p class="pcard-desc">30포부터 540포까지. 어떤 구성이 맞을지 전화로 편하게 상의해 주세요.</p>
-              <span class="pcard-cta">본품 구성 보기 →</span>
+              <div class="pcard-actions">
+                <a class="btn btn-sm btn-sage" href="https://tm025.phyto.co.kr/shop/view.php?index_no=720" target="_blank" rel="noopener">파이토몰 바로가기</a>
+                <a class="btn btn-sm btn-outline" href="ttano.html#products">본품 구성 보기</a>
+              </div>
             </div>
-          </a>
+          </div>
         </article>
 
         <!-- 3. 제로숨 항균 탈취제 -->
