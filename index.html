@@ -1,1313 +1,1071 @@
 <!DOCTYPE html>
-<html lang="ko" data-wide>
+<html lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>보험바로청구 · 김광자</title>
-<meta name="description" content="보험청구 5단계 점검표와 남양주 다산동·호평동·구리·서울 주요 병원 안내를 한곳에서. 보험바로청구 김광자 상담 010-2105-7752.">
-<meta name="theme-color" content="#FAF6EE">
+<title>김광자 × 도담이 — 보험·병원·건강 통합 안내소</title>
+<meta name="description" content="아플 때, 서류 막힐 때, 건강 챙길 때 — 한곳에서 편하게. 9년차 보험설계사 김광자와 책 캐릭터 도담이가 보험 청구 서류, 구리·남양주 병원 안내, 땃두릅 엔:오, 생활 건강 이야기를 쉽게 안내해 드립니다. 상담 010-2105-7752.">
+<meta name="theme-color" content="#FAF7F2">
 <meta name="google-site-verification" content="tINXgZp5boJonYnbGHloEtWrKknnmLmvNx0ksc3BkjY" />
 <meta name="naver-site-verification" content="3fdc83dd478fa33cbc1ea529e8615c266f52bedc" />
 <meta name="naver-site-verification" content="db90006eead3b93bbd6e47afd177efed6152fb43" />
 <link rel="icon" type="image/png" href="badge.png">
 <link rel="apple-touch-icon" href="badge.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
 <!-- OpenGraph (카카오톡·네이버 블로그 공유 미리보기) -->
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="보험바로청구 · 김광자">
+<meta property="og:site_name" content="김광자 × 도담이">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:url" content="https://jajaja0714k-cmd.github.io/">
-<meta property="og:title" content="보험바로청구 · 김광자 — 보험청구 & 남양주·구리·서울 병원 안내">
-<meta property="og:description" content="보험청구 5단계 점검표와 남양주 다산동·호평동·구리·서울 주요 병원 안내를 한곳에서. 상담 010-2105-7752">
-<meta property="og:image" content="https://jajaja0714k-cmd.github.io/badge.png">
+<meta property="og:url" content="https://jajaja0714.store/">
+<meta property="og:title" content="김광자 × 도담이 — 보험·병원·건강 통합 안내소">
+<meta property="og:description" content="아플 때, 서류 막힐 때, 건강 챙길 때 — 한곳에서 편하게. 상담 010-2105-7752">
+<meta property="og:image" content="https://jajaja0714.store/badge.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="1024">
-<meta property="og:image:alt" content="보험바로청구 김광자 캐릭터 배지">
+<meta property="og:image:alt" content="김광자 × 도담이 통합 안내소 배지">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="보험바로청구 · 김광자">
-<meta name="twitter:description" content="보험청구 5단계 점검표와 남양주·구리·서울 병원 안내">
-<meta name="twitter:image" content="https://jajaja0714k-cmd.github.io/badge.png">
+<meta name="twitter:title" content="김광자 × 도담이 — 보험·병원·건강 통합 안내소">
+<meta name="twitter:description" content="보험 청구 서류, 구리·남양주 병원 안내, 땃두릅 엔:오를 한곳에서. 상담 010-2105-7752">
+<meta name="twitter:image" content="https://jajaja0714.store/badge.png">
+
 <style>
-  /*
-    Look concept:
-    Three possibilities considered:
-    1) A stark hospital directory kiosk (cold blue-white grid, sterile tables)
-    2) A dark insurance policy folder (heavy charcoal leather, gold serif)
-    3) A warm neighborhood health & care handbook ("보험바로청구") printed on sunlit
-       warm-ivory paper (#FAF6EE) with deep navy ink (#0F2942), calm sage-emerald
-       tabs (#1F7A5C), and a gentle coral heart accent (#D95F5F).
-
-    Chosen: #3 — matches the exact palette and comforting voice of the
-    "보험바로청구 김광자" illustrated badge, inviting older and younger visitors
-    alike to find a hospital or prepare an insurance claim without stress.
-  */
-
   :root {
-    --ground: #FAF6EE;
-    --surface: #FFFFFF;
-    --surface-soft: #F2ECE0;
-    --ink: #0F2942;
-    --ink-muted: #465B70;
+    --bg: #FAF7F2;
+    --white: #FFFFFF;
+    --ivory: #F4EEE2;
+    --navy: #0F2942;
+    --navy-2: #1B3C5A;
+    --ink: #18304A;
+    --muted: #5A6C7E;
     --sage: #1F7A5C;
-    --sage-deep: #155B44;
-    --sage-soft: #E3F2EC;
-    --coral: #D95F5F;
-    --coral-soft: #FCECEC;
-    --line: #E2DACB;
-    --shadow: 0 6px 20px rgba(15, 41, 66, 0.06);
-    --radius: 18px;
+    --sage-deep: #165B44;
+    --sage-soft: #E6F2EC;
+    --gold: #C88A2B;
+    --gold-soft: #FBF1DD;
+    --orange: #E07A2F;
+    --orange-soft: #FCEDE2;
+    --line: #E9E0D1;
+    --shadow: 0 8px 26px rgba(15, 41, 66, 0.07);
+    --shadow-sm: 0 3px 12px rgba(15, 41, 66, 0.06);
+    --radius: 20px;
+    --radius-sm: 14px;
+    --header-h: 70px;
   }
 
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    -webkit-tap-highlight-color: transparent;
-  }
+  * { box-sizing: border-box; }
 
-  html {
-    scroll-behavior: smooth;
-    background: var(--ground);
-    color: var(--ink);
-  }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 
   body {
-    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
-    background: var(--ground);
+    margin: 0;
+    background: var(--bg);
     color: var(--ink);
-    line-height: 1.6;
-    font-size: 16px;
-    padding-bottom: calc(40px + env(safe-area-inset-bottom));
-    overflow-x: hidden;
-  }
-
-  /* Top sticky navigation */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    background: rgba(250, 246, 238, 0.94);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--line);
-    padding: 10px 16px;
-  }
-  .topbar-inner {
-    max-width: 980px;
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-  }
-  .brand-mini {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-weight: 800;
-    font-size: 15px;
-    color: var(--ink);
-    text-decoration: none;
-    white-space: nowrap;
-  }
-  .brand-mini img {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 1.5px solid var(--line);
-    background: #FFF;
-  }
-  .nav-links {
-    display: flex;
-    gap: 6px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    min-width: 0;
-  }
-  .nav-links::-webkit-scrollbar { display: none; }
-  .nav-links a {
-    font-size: 13px;
-    font-weight: 700;
-    color: var(--ink-muted);
-    text-decoration: none;
-    padding: 8px 10px;
-    border-radius: 999px;
-    white-space: nowrap;
-    min-height: 36px;
-    display: inline-flex;
-    align-items: center;
-  }
-  .nav-links a:hover,
-  .nav-links a:active {
-    background: var(--sage-soft);
-    color: var(--sage-deep);
-  }
-
-  .wrap {
-    max-width: 980px;
-    margin: 0 auto;
-    padding: 0 18px;
-  }
-
-  /* Hero */
-  .hero {
-    padding: 28px 0 32px;
-    border-bottom: 1px solid var(--line);
-  }
-  .hero-grid {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 20px;
-  }
-  .hero-badge {
-    width: 176px;
-    height: 176px;
-    border-radius: 50%;
-    background: #FFF;
-    padding: 6px;
-    box-shadow: 0 10px 28px rgba(15, 41, 66, 0.10);
-    border: 2px solid var(--line);
-    flex-shrink: 0;
-  }
-  .hero-badge img {
-    width: 100%;
-    height: 100%;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-  }
-  .hero-copy {
-    max-width: 680px;
-  }
-  .hero-title {
-    font-family: Pretendard, sans-serif;
-    font-size: clamp(24px, 5.2vw, 34px);
-    font-weight: 800;
-    line-height: 1.3;
-    letter-spacing: -0.02em;
-    word-break: keep-all;
-    color: var(--ink);
-    margin-bottom: 12px;
-  }
-  .hero-title em {
-    font-style: normal;
-    color: var(--sage);
-  }
-  .hero-sub {
-    font-size: 16px;
-    color: var(--ink-muted);
-    margin-bottom: 20px;
-    word-break: keep-all;
-  }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-  }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    min-height: 48px;
-    padding: 12px 22px;
-    border-radius: 14px;
-    font-weight: 700;
-    font-size: 15px;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    transition: transform 0.12s ease, background 0.15s ease;
-    font-family: inherit;
-  }
-  .btn:active { transform: scale(0.97); }
-  .btn-primary {
-    background: var(--sage);
-    color: #FFFFFF;
-    box-shadow: 0 4px 12px rgba(31, 122, 92, 0.22);
-  }
-  .btn-primary:hover { background: var(--sage-deep); }
-  .btn-secondary {
-    background: #FFFFFF;
-    color: var(--ink);
-    border: 1.5px solid var(--ink);
-  }
-  .hero-meta {
-    margin-top: 14px;
-    font-size: 13px;
-    color: var(--ink-muted);
-    font-weight: 600;
-  }
-
-  /* Quick pillars */
-  .pillars {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    margin-top: 22px;
-  }
-  .pillar {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 14px 10px;
-    text-align: center;
-    text-decoration: none;
-    color: var(--ink);
-    box-shadow: var(--shadow);
-  }
-  .pillar strong {
-    display: block;
-    font-size: 15px;
-    color: var(--sage-deep);
-    margin-bottom: 2px;
-  }
-  .pillar span {
-    font-size: 12.5px;
-    color: var(--ink-muted);
-    word-break: keep-all;
-  }
-
-  /* Sections */
-  section {
-    padding: 36px 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .sec-num {
-    font-size: 14px;
-    font-weight: 800;
-    color: var(--sage);
-    margin-right: 6px;
-  }
-  .sec-title {
-    font-size: clamp(21px, 4.5vw, 27px);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-    margin-bottom: 8px;
-    word-break: keep-all;
-  }
-  .sec-desc {
-    font-size: 15px;
-    color: var(--ink-muted);
-    margin-bottom: 20px;
-    word-break: keep-all;
-  }
-
-  /* Section 01: Interactive 5-step claim guide + checklist */
-  .step-tabs {
-    display: flex;
-    gap: 8px;
-    overflow-x: auto;
-    padding-bottom: 6px;
-    margin-bottom: 14px;
-    scrollbar-width: none;
-  }
-  .step-tabs::-webkit-scrollbar { display: none; }
-  .step-tab {
-    flex-shrink: 0;
-    min-height: 44px;
-    padding: 10px 14px;
-    border-radius: 12px;
-    border: 1.5px solid var(--line);
-    background: var(--surface);
-    color: var(--ink-muted);
-    font-weight: 700;
-    font-size: 14px;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .step-tab.active {
-    background: var(--ink);
-    color: #FFFFFF;
-    border-color: var(--ink);
-  }
-  .step-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 20px;
-    box-shadow: var(--shadow);
-  }
-  .step-card-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 8px;
-  }
-  .step-pill {
-    display: inline-block;
-    background: var(--sage-soft);
-    color: var(--sage-deep);
-    font-weight: 800;
-    font-size: 12.5px;
-    padding: 4px 10px;
-    border-radius: 999px;
-  }
-  .step-card h3 {
-    font-size: 19px;
-    font-weight: 800;
-    margin-bottom: 8px;
-    color: var(--ink);
-  }
-  .step-card p {
-    font-size: 15px;
-    color: var(--ink-muted);
-    margin-bottom: 14px;
-    word-break: keep-all;
-  }
-  .checklist {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-top: 16px;
-  }
-  .check-item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    min-height: 48px;
-    padding: 10px 14px;
-    background: var(--surface-soft);
-    border-radius: 12px;
-    cursor: pointer;
-    border: 1.5px solid transparent;
-    transition: background 0.15s, border-color 0.15s;
-    user-select: none;
-  }
-  .check-item.done {
-    background: var(--sage-soft);
-    border-color: var(--sage);
-  }
-  .check-box {
-    width: 24px;
-    height: 24px;
-    border-radius: 7px;
-    border: 2px solid var(--ink-muted);
-    background: #FFF;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    color: #FFF;
-    font-weight: 900;
-    font-size: 14px;
-  }
-  .check-item.done .check-box {
-    background: var(--sage);
-    border-color: var(--sage);
-  }
-  .check-text {
-    font-size: 15px;
-    font-weight: 600;
-    color: var(--ink);
-    word-break: keep-all;
-  }
-  .check-item.done .check-text {
-    text-decoration: line-through;
-    color: var(--sage-deep);
-  }
-  .progress-row {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 13px;
-    color: var(--sage-deep);
-    font-weight: 700;
-    margin-top: 12px;
-  }
-
-  /* Section 02: Hospital directory */
-  .search-row {
-    display: flex;
-    gap: 8px;
-    margin-bottom: 12px;
-  }
-  .search-input {
-    flex: 1;
-    min-height: 48px;
-    padding: 10px 14px;
-    border-radius: 12px;
-    border: 1.5px solid var(--line);
-    background: #FFF;
-    font-size: 15px;
-    color: var(--ink);
-    font-family: inherit;
-  }
-  .search-input:focus {
-    outline: none;
-    border-color: var(--sage);
-  }
-  .region-tabs {
-    display: flex;
-    gap: 7px;
-    overflow-x: auto;
-    padding-bottom: 6px;
-    margin-bottom: 10px;
-    scrollbar-width: none;
-  }
-  .region-tabs::-webkit-scrollbar { display: none; }
-  .chip {
-    flex-shrink: 0;
-    min-height: 40px;
-    padding: 8px 14px;
-    border-radius: 999px;
-    border: 1.5px solid var(--line);
-    background: var(--surface);
-    color: var(--ink-muted);
-    font-size: 14px;
-    font-weight: 700;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .chip.active {
-    background: var(--sage);
-    color: #FFFFFF;
-    border-color: var(--sage);
-  }
-  .hosp-count {
-    font-size: 13.5px;
-    color: var(--ink-muted);
-    margin: 6px 0 12px;
-    font-weight: 600;
-  }
-  .hosp-notice {
-    background: var(--coral-soft);
-    color: #7D2A2A;
-    border-radius: 12px;
-    padding: 12px 14px;
-    font-size: 13.5px;
-    line-height: 1.5;
-    margin-bottom: 16px;
-    word-break: keep-all;
-  }
-  .hosp-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
-  }
-  .hosp-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 16px;
-    box-shadow: var(--shadow);
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-  .hosp-top {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 8px;
-  }
-  .hosp-name {
+    font-family: "Pretendard Variable", Pretendard, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", "Nanum Gothic", sans-serif;
     font-size: 17px;
-    font-weight: 800;
-    color: var(--ink);
+    line-height: 1.68;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    padding-bottom: 86px;
   }
-  .hosp-tag {
-    flex-shrink: 0;
-    font-size: 12px;
-    font-weight: 700;
-    padding: 4px 9px;
-    border-radius: 999px;
-    background: var(--sage-soft);
-    color: var(--sage-deep);
+
+  body.no-scroll { overflow: hidden; }
+
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; }
+  ul, ol { margin: 0; padding: 0; list-style: none; }
+
+  section[id] { scroll-margin-top: calc(var(--header-h) + 18px); }
+
+  .container { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 80;
+    background: rgba(255, 253, 249, 0.94);
+    backdrop-filter: saturate(1.4) blur(12px);
+    -webkit-backdrop-filter: saturate(1.4) blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+  .header-inner {
+    max-width: 1160px; margin: 0 auto; padding: 0 20px;
+    min-height: var(--header-h);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 11px; flex-shrink: 0; }
+  .brand-logo {
+    width: 44px; height: 44px; border-radius: 50%;
+    border: 2px solid #EBDCB9; background: #fff;
+    object-fit: cover; box-shadow: var(--shadow-sm);
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+  .brand-text strong { font-size: 1.08rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+  .brand-text small { font-size: 0.72rem; color: var(--muted); font-weight: 600; margin-top: 3px; }
+
+  .nav { display: flex; align-items: center; gap: 4px; }
+  .nav a {
+    padding: 9px 14px; border-radius: 999px;
+    font-size: 0.98rem; font-weight: 700; color: var(--navy);
+    white-space: nowrap; transition: background .18s, color .18s;
+  }
+  .nav a:hover, .nav a:focus-visible { background: var(--sage-soft); color: var(--sage-deep); }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 54px; padding: 0 26px; border-radius: 14px;
+    font-size: 1.06rem; font-weight: 800; letter-spacing: -0.01em;
+    border: 2px solid transparent; text-align: center;
+    transition: transform .12s ease, box-shadow .18s ease, background .18s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-sage { background: var(--sage); color: #fff; box-shadow: 0 8px 18px rgba(31, 122, 92, 0.24); }
+  .btn-sage:hover { background: var(--sage-deep); }
+  .btn-navy { background: var(--navy); color: #fff; box-shadow: 0 8px 18px rgba(15, 41, 66, 0.2); }
+  .btn-navy:hover { background: var(--navy-2); }
+  .btn-gold { background: var(--gold); color: #fff; box-shadow: 0 8px 18px rgba(200, 138, 43, 0.24); }
+  .btn-gold:hover { background: #AD7522; }
+  .btn-outline { background: #fff; color: var(--navy); border-color: #D9CFBD; }
+  .btn-outline:hover { border-color: var(--sage); color: var(--sage-deep); }
+  .btn-white { background: #fff; color: var(--sage-deep); }
+  .btn-white:hover { background: #F4FAF7; }
+  .btn-ghost-light { background: rgba(255,255,255,0.12); color: #fff; border-color: rgba(255,255,255,0.55); }
+  .btn-ghost-light:hover { background: rgba(255,255,255,0.22); }
+  .btn-sm { min-height: 44px; padding: 0 14px; font-size: 0.92rem; border-radius: 11px; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(760px 420px at 88% 8%, rgba(31, 122, 92, 0.10), transparent 68%),
+      radial-gradient(620px 380px at 4% 96%, rgba(200, 138, 43, 0.10), transparent 70%),
+      linear-gradient(165deg, #FFFDF9 0%, #FAF7F2 58%, #F1F6F2 100%);
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-inner {
+    max-width: 1160px; margin: 0 auto; padding: 40px 20px 48px;
+    display: grid; grid-template-columns: 1.12fr 0.88fr; align-items: center; gap: 36px;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 16px; border-radius: 999px;
+    background: var(--gold-soft); color: #8A5B12;
+    font-size: 0.92rem; font-weight: 800; letter-spacing: 0.01em;
+    border: 1px solid #F0DFC0;
+  }
+  .hero h1 {
+    margin: 18px 0 0;
+    font-size: clamp(2rem, 4.2vw, 3.15rem);
+    line-height: 1.26; font-weight: 900; letter-spacing: -0.03em; color: var(--navy);
+  }
+  .hero h1 em {
+    font-style: normal; color: var(--sage);
+    background: linear-gradient(transparent 68%, rgba(31, 122, 92, 0.14) 68%);
+    padding: 0 4px;
+  }
+  .hero-lede { margin: 18px 0 0; font-size: 1.1rem; color: #3E556B; max-width: 560px; }
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .chips li {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 16px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line);
+    font-size: 0.98rem; font-weight: 700; color: var(--navy);
+    box-shadow: var(--shadow-sm);
+  }
+  .chips li::before {
+    content: "✓"; display: inline-flex; align-items: center; justify-content: center;
+    width: 20px; height: 20px; border-radius: 50%;
+    background: var(--sage); color: #fff; font-size: 0.72rem; font-weight: 900;
+  }
+
+  .hero-visual { position: relative; display: flex; justify-content: center; }
+  .hero-ring {
+    position: relative; width: min(360px, 78vw); aspect-ratio: 1 / 1;
+    border-radius: 50%; background: #fff; padding: 12px;
+    border: 1px solid #F0E4CC;
+    box-shadow: 0 22px 54px rgba(15, 41, 66, 0.13), inset 0 0 0 10px #FBF6EC;
+  }
+  .hero-ring img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+  .float-tag {
+    position: absolute; z-index: 2;
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 10px 16px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line);
+    font-size: 0.95rem; font-weight: 800; color: var(--navy);
+    box-shadow: var(--shadow);
     white-space: nowrap;
   }
-  .hosp-tag.tertiary {
-    background: #E6EDF6;
-    color: #163A5F;
+  .float-tag.tag-1 { top: 8%; left: -4%; color: var(--sage-deep); }
+  .float-tag.tag-2 { bottom: 6%; right: -2%; color: #8A5B12; }
+
+  /* ---------- Section commons ---------- */
+  .section { padding: 58px 0; }
+  .section.alt { background: #FFFDF9; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+  .sec-eyebrow {
+    display: block; font-size: 0.88rem; font-weight: 800; color: var(--gold);
+    letter-spacing: 0.08em; margin-bottom: 6px;
   }
-  .hosp-tag.night {
-    background: var(--coral-soft);
-    color: #8C2F2F;
+  .sec-title { margin: 0; font-size: clamp(1.55rem, 2.6vw, 2.05rem); font-weight: 900; color: var(--navy); letter-spacing: -0.03em; line-height: 1.3; }
+  .sec-sub { margin: 8px 0 0; font-size: 1.02rem; color: var(--muted); }
+  .sec-more { font-size: 0.95rem; font-weight: 800; color: var(--sage-deep); white-space: nowrap; }
+  .sec-more:hover { text-decoration: underline; }
+
+  /* ---------- Category tabs ---------- */
+  .tabs {
+    display: flex; gap: 8px; flex-wrap: nowrap; overflow-x: auto;
+    padding: 4px 2px 10px; margin-bottom: 16px;
+    -webkit-overflow-scrolling: touch; scrollbar-width: none;
   }
-  .hosp-meta {
-    font-size: 14px;
-    color: var(--ink-muted);
-    word-break: keep-all;
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto; padding: 11px 20px; border-radius: 999px;
+    background: #fff; border: 1.5px solid var(--line);
+    font-size: 1rem; font-weight: 800; color: var(--navy);
+    transition: background .16s, color .16s, border-color .16s;
   }
-  .hosp-meta div {
-    margin-bottom: 2px;
-  }
-  .hosp-actions {
+  .tab:hover { border-color: var(--sage); color: var(--sage-deep); }
+  .tab.is-active { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 6px 16px rgba(15, 41, 66, 0.2); }
+  .best-count { font-size: 0.95rem; color: var(--muted); font-weight: 600; margin: 0 2px 14px; }
+  .best-count strong { color: var(--sage-deep); font-weight: 800; }
+
+  /* ---------- Product cards ---------- */
+  .grid-best { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .pcard {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); overflow: hidden;
+    transition: transform .16s ease, box-shadow .18s ease;
     display: flex;
-    gap: 8px;
-    margin-top: 6px;
   }
-  .hosp-btn {
-    flex: 1;
-    min-height: 44px;
-    border-radius: 11px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-    border: 1.5px solid var(--line);
-    background: var(--surface-soft);
-    color: var(--ink);
+  .pcard:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+  .pcard.is-hidden { display: none; }
+  .pcard-link { display: flex; flex-direction: column; width: 100%; color: inherit; }
+  .pcard-media {
+    position: relative; width: 100%; aspect-ratio: 1 / 1;
+    background: linear-gradient(160deg, #FBF7EF 0%, #F1EEE5 100%);
+    display: flex; align-items: center; justify-content: center; overflow: hidden;
+    border-bottom: 1px solid #F1EADD;
   }
-  .hosp-btn.call {
-    background: var(--sage-soft);
-    border-color: var(--sage);
-    color: var(--sage-deep);
+  .pcard-media img.contain { max-width: 86%; max-height: 88%; object-fit: contain; }
+  .pcard-media img.cover { width: 100%; height: 100%; object-fit: cover; }
+  .badge {
+    position: absolute; top: 12px; left: 12px;
+    padding: 5px 11px; border-radius: 999px;
+    font-size: 0.78rem; font-weight: 900; letter-spacing: 0.02em;
+    color: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.14);
+  }
+  .badge-best { background: var(--orange); }
+  .badge-new { background: var(--sage); }
+  .badge-season { background: var(--gold); top: auto; bottom: 12px; left: 12px; }
+  .pcard-body { display: flex; flex-direction: column; flex: 1; padding: 16px 16px 18px; }
+  .pcard-cat {
+    display: inline-block; align-self: flex-start;
+    font-size: 0.8rem; font-weight: 800; color: var(--sage-deep);
+    background: var(--sage-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px;
+  }
+  .pcard h3 { margin: 0; font-size: 1.1rem; line-height: 1.38; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+  .pcard-sub { margin: 5px 0 0; font-size: 0.9rem; color: var(--muted); font-weight: 600; }
+  .price { margin: 10px 0 0; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .price strong { font-size: 1.35rem; font-weight: 900; color: var(--orange); letter-spacing: -0.02em; }
+  .price span { font-size: 0.95rem; color: var(--muted); font-weight: 700; }
+  .pcard-desc { margin: 8px 0 0; font-size: 0.9rem; color: #4C6176; line-height: 1.55; flex: 1; }
+  .pcard-cta { margin-top: 14px; display: inline-flex; align-items: center; gap: 4px; font-size: 0.95rem; font-weight: 800; color: var(--sage-deep); }
+  .pcard-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .pcard-actions .btn { flex: 1 1 auto; }
+
+  /* icon / gift placeholder cards (no photo) */
+  .pcard-icon { background: linear-gradient(155deg, #E9F4EF 0%, #D8EBE2 100%); }
+  .pcard-icon-gold { background: linear-gradient(155deg, #FBF1DD 0%, #F4E3C3 100%); }
+  .pcard-gift { background: linear-gradient(155deg, #FFF6E8 0%, #F7E6CB 100%); flex-direction: column; gap: 8px; padding: 12px; text-align: center; }
+  .pcard-gift .gift-emoji { font-size: 46px; line-height: 1; filter: drop-shadow(0 6px 10px rgba(120, 80, 20, 0.18)); }
+  .pcard-gift .gift-title { font-size: 1.02rem; font-weight: 900; color: #7A5216; line-height: 1.3; letter-spacing: -0.02em; }
+  .big-emoji { font-size: 58px; line-height: 1; filter: drop-shadow(0 6px 10px rgba(15, 41, 66, 0.14)); }
+  .pack-row { display: flex; gap: 6px; margin-top: 10px; }
+  .pack-row b {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 34px; padding: 4px 7px; border-radius: 8px;
+    background: rgba(255,255,255,0.8); border: 1px solid #CFE2D9;
+    font-size: 0.76rem; font-weight: 800; color: var(--sage-deep);
   }
 
-  /* Section 03: 3-step promise */
-  .promise-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
+  /* ---------- Magazine ---------- */
+  .grid-mag { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .mcard {
+    display: flex; flex-direction: column; text-align: left; padding: 0;
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); overflow: hidden; color: inherit; width: 100%;
+    transition: transform .16s ease, box-shadow .18s ease;
   }
-  .promise-card {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 18px;
-    display: flex;
-    gap: 14px;
-    align-items: flex-start;
-    box-shadow: var(--shadow);
+  .mcard:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+  .mcard-media { position: relative; aspect-ratio: 16 / 10; background: #F3EEE4; overflow: hidden; }
+  .mcard-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+  .mcard:hover .mcard-media img { transform: scale(1.03); }
+  .mcard-media .zoom-hint {
+    position: absolute; right: 10px; bottom: 10px;
+    padding: 5px 10px; border-radius: 999px; background: rgba(15, 41, 66, 0.78);
+    color: #fff; font-size: 0.76rem; font-weight: 700;
   }
-  .promise-num {
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    background: var(--ink);
-    color: #FFF;
-    font-weight: 800;
-    font-size: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
+  .mcard-media.mcard-art { display: flex; align-items: center; justify-content: center; }
+  .mcard-art .art-emoji { font-size: 54px; }
+  .mcard-art.bg-blog { background: linear-gradient(150deg, #E8F2EC 0%, #CFE7DA 100%); }
+  .mcard-art.bg-ttano { background: linear-gradient(150deg, #FDF2E1 0%, #F5DFC0 100%); }
+  .mcard-body { padding: 15px 16px 18px; display: flex; flex-direction: column; flex: 1; }
+  .mcard-tag { align-self: flex-start; font-size: 0.78rem; font-weight: 800; color: #8A5B12; background: var(--gold-soft); padding: 3px 10px; border-radius: 999px; margin-bottom: 8px; }
+  .mcard h3 { margin: 0; font-size: 1.06rem; line-height: 1.4; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+  .mcard p { margin: 7px 0 0; font-size: 0.89rem; color: var(--muted); line-height: 1.55; flex: 1; }
+  .mcard .mcard-cta { margin-top: 12px; font-size: 0.92rem; font-weight: 800; color: var(--sage-deep); }
+
+  /* ---------- Cases ---------- */
+  .grid-cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .case-card {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); padding: 24px 22px 22px;
+    display: flex; flex-direction: column;
+    border-top: 5px solid var(--sage);
   }
-  .promise-card h3 {
-    font-size: 16.5px;
-    font-weight: 800;
-    margin-bottom: 4px;
-    color: var(--ink);
+  .case-card:nth-child(2) { border-top-color: var(--gold); }
+  .case-card:nth-child(3) { border-top-color: var(--orange); }
+  .case-meta { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .case-tag { font-size: 0.78rem; font-weight: 800; color: var(--sage-deep); background: var(--sage-soft); padding: 3px 10px; border-radius: 999px; }
+  .case-card:nth-child(2) .case-tag { color: #8A5B12; background: var(--gold-soft); }
+  .case-card:nth-child(3) .case-tag { color: #A8561A; background: var(--orange-soft); }
+  .case-card h3 { margin: 0; font-size: 1.12rem; line-height: 1.45; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+  .case-summary { margin: 14px 0 0; display: flex; flex-direction: column; gap: 9px; counter-reset: case; }
+  .case-summary li {
+    position: relative; padding-left: 30px;
+    font-size: 0.96rem; line-height: 1.58; color: #33495F;
   }
-  .promise-card p {
-    font-size: 14.5px;
-    color: var(--ink-muted);
-    word-break: keep-all;
+  .case-summary li::before {
+    counter-increment: case; content: counter(case);
+    position: absolute; left: 0; top: 1px;
+    width: 21px; height: 21px; border-radius: 50%;
+    background: var(--sage-soft); color: var(--sage-deep);
+    font-size: 0.78rem; font-weight: 900;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .case-check { margin-top: auto; padding-top: 16px; }
+  .case-check span { display: block; font-size: 0.8rem; font-weight: 800; color: var(--gold); letter-spacing: 0.04em; margin-bottom: 6px; }
+  .case-check p {
+    margin: 0; padding: 11px 13px; border-radius: 12px; background: #FBF8F1;
+    border: 1px dashed #E3D6BF; font-size: 0.9rem; font-weight: 700; color: var(--navy); line-height: 1.55;
+  }
+  .case-note {
+    margin: 20px 0 0; padding: 14px 16px; border-radius: 12px;
+    background: #F4F0E7; color: #5C6C7C; font-size: 0.88rem; line-height: 1.6;
   }
 
-  /* Section 04: FAQ */
-  .faq-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+  /* ---------- Hospital & store ---------- */
+  .grid-place { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .place-card {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    box-shadow: var(--shadow-sm); padding: 26px 24px;
   }
-  .faq-item {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    overflow: hidden;
+  .place-card h3 { margin: 0 0 6px; font-size: 1.3rem; font-weight: 900; color: var(--navy); letter-spacing: -0.02em; display: flex; align-items: center; gap: 8px; }
+  .place-card > p { margin: 0 0 16px; font-size: 1rem; color: var(--muted); }
+  .map-links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .map-links a {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 12px 16px; border-radius: 12px;
+    background: #F7FBF9; border: 1.5px solid #CBE3D7;
+    font-size: 0.98rem; font-weight: 800; color: var(--sage-deep);
+    transition: background .16s, border-color .16s;
   }
-  .faq-q {
-    width: 100%;
-    min-height: 54px;
-    padding: 14px 16px;
-    background: none;
-    border: none;
-    text-align: left;
-    font-size: 15.5px;
-    font-weight: 700;
-    color: var(--ink);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    cursor: pointer;
-    font-family: inherit;
-    word-break: keep-all;
-  }
-  .faq-q::after {
-    content: "+";
-    font-size: 20px;
-    color: var(--sage);
-    flex-shrink: 0;
-    font-weight: 700;
-  }
-  .faq-item.open .faq-q::after { content: "−"; }
-  .faq-a {
-    display: none;
-    padding: 0 16px 16px;
-    font-size: 14.5px;
-    color: var(--ink-muted);
-    line-height: 1.65;
-    word-break: keep-all;
-    border-top: 1px dashed var(--line);
-    padding-top: 12px;
-  }
-  .faq-item.open .faq-a { display: block; }
+  .map-links a:hover { background: var(--sage-soft); border-color: var(--sage); }
+  .store-name { font-size: 1.16rem; font-weight: 900; color: var(--navy); line-height: 1.4; margin: 0 0 4px; }
+  .store-addr { font-size: 1.02rem; color: #33495F; font-weight: 600; margin: 0 0 16px; }
+  .store-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+  .store-row { display: flex; gap: 10px; align-items: flex-start; font-size: 0.99rem; }
+  .store-row b { flex: 0 0 74px; color: var(--muted); font-size: 0.88rem; font-weight: 800; padding-top: 4px; }
+  .store-row span { color: var(--navy); font-weight: 700; }
+  .store-row a { color: var(--sage-deep); font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 
-  /* Section 05: Contact & Footer */
-  .contact-box {
-    background: var(--ink);
-    color: #FFFFFF;
-    border-radius: 20px;
-    padding: 24px 20px;
-    text-align: center;
+  /* ---------- Consult band ---------- */
+  .consult-band {
+    margin-top: 26px;
+    background: linear-gradient(135deg, #1F7A5C 0%, #145A43 100%);
+    color: #fff; border-radius: 24px; padding: 34px 30px;
+    display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap;
+    box-shadow: 0 18px 40px rgba(20, 90, 67, 0.25);
   }
-  .contact-box h3 {
-    font-size: 21px;
-    font-weight: 800;
-    margin-bottom: 8px;
+  .consult-band h3 { margin: 0 0 6px; font-size: 1.55rem; font-weight: 900; letter-spacing: -0.02em; }
+  .consult-band p { margin: 0; font-size: 1rem; color: rgba(255,255,255,0.9); }
+  .consult-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  /* ---------- Footer ---------- */
+  .site-footer { background: var(--navy); color: #C7D5E2; padding: 40px 0 34px; }
+  .footer-inner { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+  .footer-brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .footer-brand img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,0.25); }
+  .footer-brand strong { display: block; font-size: 1.12rem; color: #fff; font-weight: 800; }
+  .footer-brand small { display: block; font-size: 0.82rem; color: #9FB4C7; margin-top: 2px; }
+  .footer-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+  .footer-links a {
+    padding: 9px 16px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.16);
+    font-size: 0.94rem; font-weight: 700; color: #EAF2F8;
   }
-  .contact-box p {
-    font-size: 14.5px;
-    color: #D4E0EC;
-    margin-bottom: 18px;
-    word-break: keep-all;
+  .footer-links a:hover { background: rgba(255,255,255,0.16); }
+  .footer-info { font-size: 0.92rem; line-height: 1.7; color: #B5C6D6; }
+  .footer-info strong { color: #fff; }
+  .footer-note { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.14); font-size: 0.84rem; color: #93A8BC; }
+
+  /* ---------- Bottom fixed bar ---------- */
+  .bottom-bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -8px 22px rgba(15, 41, 66, 0.10);
+    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    gap: 6px;
   }
-  .contact-btns {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
+  .bottom-bar a {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+    min-height: 56px; border-radius: 12px;
+    font-size: 0.86rem; font-weight: 800; color: var(--navy); line-height: 1.2;
+    transition: background .15s;
   }
-  .btn-light {
-    background: #FFFFFF;
-    color: var(--ink);
+  .bottom-bar a .ico { font-size: 1.28rem; line-height: 1; }
+  .bottom-bar a:nth-child(1) { background: var(--navy); color: #fff; }
+  .bottom-bar a:nth-child(2) { background: var(--sage); color: #fff; }
+  .bottom-bar a:nth-child(3) { background: var(--gold-soft); color: #7A5216; border: 1px solid #EDDCBC; }
+  .bottom-bar a:hover { filter: brightness(1.06); }
+
+  /* ---------- Lightbox modal ---------- */
+  .modal { position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .modal[hidden] { display: none; }
+  .modal-backdrop { position: absolute; inset: 0; background: rgba(10, 24, 38, 0.72); backdrop-filter: blur(3px); }
+  .modal-panel {
+    position: relative; z-index: 1;
+    width: min(1080px, 100%); max-height: 92vh; overflow: auto;
+    background: #fff; border-radius: 20px; padding: 18px 18px 20px;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
   }
-  .btn-outline-light {
-    background: transparent;
-    color: #FFFFFF;
-    border: 1.5px solid rgba(255,255,255,0.6);
+  .modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+  .modal-head h3 { margin: 4px 0 0; font-size: 1.25rem; font-weight: 900; color: var(--navy); line-height: 1.35; letter-spacing: -0.02em; }
+  .modal-close {
+    flex: 0 0 auto; min-height: 44px; padding: 0 16px; border-radius: 999px;
+    border: 1.5px solid var(--line); background: #fff; color: var(--navy);
+    font-size: 0.94rem; font-weight: 800;
   }
-  .copy-toast {
-    font-size: 13px;
-    color: #A8E5CC;
-    margin-top: 10px;
-    min-height: 20px;
-    font-weight: 600;
-  }
-  footer {
-    padding: 22px 18px 0;
-    max-width: 980px;
-    margin: 0 auto;
-    font-size: 12.5px;
-    color: var(--ink-muted);
-    line-height: 1.6;
-    text-align: center;
-    word-break: keep-all;
+  .modal-close:hover { background: var(--sage-soft); border-color: var(--sage); }
+  .modal-panel img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #F7F4EE; }
+  .modal-caption { margin: 12px 2px 0; font-size: 0.93rem; color: var(--muted); line-height: 1.6; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 1024px) {
+    .grid-best { grid-template-columns: repeat(3, 1fr); }
+    .grid-mag { grid-template-columns: repeat(2, 1fr); }
   }
 
-  /* Wide screen responsive */
-  @media (min-width: 720px) {
-    .hero-grid {
-      flex-direction: row;
-      text-align: left;
-      gap: 32px;
+  @media (max-width: 860px) {
+    :root { --header-h: 104px; }
+    .header-inner { flex-direction: column; align-items: stretch; gap: 4px; padding: 10px 16px 0; min-height: 0; }
+    .brand { justify-content: flex-start; }
+    .brand-logo { width: 38px; height: 38px; }
+    .brand-text strong { font-size: 1rem; }
+    .brand-text small { font-size: 0.68rem; }
+    .nav { overflow-x: auto; gap: 2px; padding: 2px 0 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a { padding: 8px 12px; font-size: 0.94rem; }
+
+    .hero-inner { grid-template-columns: 1fr; gap: 26px; padding: 26px 16px 36px; }
+    .hero h1 { font-size: clamp(1.85rem, 8vw, 2.5rem); margin-top: 14px; }
+    .hero-lede { font-size: 1.02rem; }
+    .hero-cta .btn { flex: 1 1 100%; }
+    .hero-visual { order: -1; }
+    .hero-ring { width: min(240px, 62vw); padding: 8px; }
+    .float-tag { font-size: 0.82rem; padding: 8px 12px; }
+    .float-tag.tag-1 { left: 0; top: 4%; }
+    .float-tag.tag-2 { right: 0; bottom: 2%; }
+
+    .section { padding: 42px 0; }
+    .container { padding: 0 16px; }
+    .grid-place, .grid-cases { grid-template-columns: 1fr; }
+    .consult-band { padding: 26px 20px; }
+    .consult-band h3 { font-size: 1.34rem; }
+    .consult-actions { width: 100%; }
+    .consult-actions .btn { flex: 1 1 100%; }
+  }
+
+  @media (max-width: 640px) {
+    body { font-size: 16.5px; }
+    .grid-best { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .pcard-body { padding: 12px 12px 14px; }
+    .pcard h3 { font-size: 1rem; }
+    .pcard-sub { font-size: 0.82rem; }
+    .price strong { font-size: 1.18rem; }
+    .pcard-desc { font-size: 0.83rem; }
+    .pcard-cat { font-size: 0.74rem; padding: 2px 8px; }
+    .badge { font-size: 0.7rem; padding: 4px 8px; top: 8px; left: 8px; }
+    .badge-season { top: auto; bottom: 8px; left: 8px; }
+    .pcard-actions .btn { flex: 1 1 100%; min-height: 42px; font-size: 0.86rem; padding: 0 8px; }
+    .pcard-cta { font-size: 0.88rem; }
+    .big-emoji { font-size: 46px; }
+    .pack-row b { min-width: 28px; font-size: 0.68rem; padding: 3px 5px; }
+    .pcard-gift .gift-emoji { font-size: 38px; }
+    .pcard-gift .gift-title { font-size: 0.9rem; }
+
+    .grid-mag { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .mcard-body { padding: 12px 12px 14px; }
+    .mcard h3 { font-size: 0.95rem; }
+    .mcard p { font-size: 0.82rem; }
+    .mcard .mcard-cta { font-size: 0.84rem; }
+    .mcard-tag { font-size: 0.7rem; padding: 2px 8px; }
+    .mcard-art .art-emoji { font-size: 40px; }
+    .mcard-media .zoom-hint { font-size: 0.66rem; padding: 4px 8px; right: 6px; bottom: 6px; }
+
+    .case-card { padding: 20px 18px 18px; }
+    .place-card { padding: 22px 18px; }
+    .store-row { flex-direction: column; gap: 1px; }
+    .store-row b { flex: none; padding-top: 0; }
+    .map-links a { flex: 1 1 100%; }
+    .float-tag { display: none; }
+
+    .modal-panel { padding: 12px 12px 14px; border-radius: 16px; }
+    .modal-head h3 { font-size: 1.05rem; }
+  }
+
+  @media (max-width: 350px) {
+    .grid-best { grid-template-columns: 1fr; }
+  }
+
+  @media (min-width: 861px) {
+    .bottom-bar {
+      left: 50%; right: auto; transform: translateX(-50%);
+      bottom: 14px; width: min(620px, 92vw);
+      border: 1px solid var(--line); border-radius: 999px;
+      padding: 6px; gap: 6px;
+      box-shadow: 0 12px 30px rgba(15, 41, 66, 0.18);
     }
-    .hero-badge {
-      width: 210px;
-      height: 210px;
-    }
-    .hero-actions {
-      justify-content: flex-start;
-    }
-    .hosp-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .promise-grid {
-      grid-template-columns: repeat(3, 1fr);
-    }
-    .promise-card {
-      flex-direction: column;
-    }
+    .bottom-bar a { border-radius: 999px; flex-direction: row; gap: 8px; min-height: 48px; font-size: 0.95rem; }
+    .bottom-bar a .ico { font-size: 1.1rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
   }
 </style>
 </head>
-<body>
+<body id="top">
 
-<header class="topbar">
-  <div class="topbar-inner">
-    <a href="#top" class="brand-mini">
-      <img src="badge.png?v=2" alt="보험바로청구 김광자">
-      <span>보험바로청구</span>
+<!-- ============ 상단 고정 헤더 ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="김광자 × 도담이 홈으로">
+      <img class="brand-logo" src="char_clean.png" alt="김광자 × 도담이 로고">
+      <span class="brand-text">
+        <strong>김광자 × 도담이</strong>
+        <small>보험·병원·건강 통합 안내소</small>
+      </span>
     </a>
-    <nav class="nav-links" aria-label="바로가기">
-      <a href="#claim">보험청구</a>
-      <a href="#hospitals">병원 안내</a>
-      <a href="#promise">약속</a>
-      <a href="#faq">질문</a>
-      <a href="#contact">상담</a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#best">추천</a>
+      <a href="#category">카테고리</a>
+      <a href="#magazine">도담이 매거진</a>
+      <a href="#cases">실제 사례</a>
+      <a href="#hospital">병원·상담</a>
     </nav>
   </div>
 </header>
 
-<main id="top" class="wrap">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-grid">
-      <div class="hero-badge">
-        <img src="badge.png?v=2" alt="보험바로청구 김광자 캐릭터 배지">
-      </div>
+<main>
+
+  <!-- ============ ① 히어로 메인 배너 ============ -->
+  <section class="hero" aria-label="대표 안내">
+    <div class="hero-inner">
       <div class="hero-copy">
-        <h1 class="hero-title">보험청구부터 우리동네 병원 안내까지,<br><em>보험바로청구 김광자</em>가<br>곁에서 챙겨 드립니다</h1>
-        <p class="hero-sub">병원 가기 전 어떤 서류가 필요한지, 남양주 다산동·호평동과 서울 어느 병원이 맞는지 한곳에서 편하게 찾아보세요.</p>
-        <div class="hero-actions">
-          <a href="#hospitals" class="btn btn-primary">지역별 병원 찾기</a>
-          <a href="tel:01021057752" class="btn btn-secondary">전화 상담 010-2105-7752</a>
+        <span class="eyebrow">김광자 × 도담이 · 보험·병원·건강 통합 안내소</span>
+        <h1>아플 때, 서류 막힐 때,<br>건강 챙길 때 —<br><em>한곳에서 편하게.</em></h1>
+        <p class="hero-lede">
+          아프고 나서야 서류가 얼마나 막막한지 알게 되더라고요.
+          그 막막함, 혼자 안고 계시지 않게 — 9년차 보험설계사 김광자가
+          책 캐릭터 도담이와 함께 하나씩 챙겨 드립니다.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-sage" href="#consult">상담·청구 물어보기</a>
+          <a class="btn btn-outline" href="ttano.html">땃두릅 엔:오 보기 →</a>
         </div>
-        <div class="hero-meta">남양주 다산동 · 호평동 · 구리 · 서울 주요 병원 안내 · 보험청구 5단계 점검표</div>
+        <ul class="chips" aria-label="핵심 약속">
+          <li>9년차 현장 노하우</li>
+          <li>강매 없는 솔직 상담</li>
+          <li>청구까지 끝까지 함께</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-ring">
+          <img src="char_clean.png" alt="김광자와 함께하는 책 캐릭터 도담이 일러스트" width="700" height="700">
+        </div>
+        <span class="float-tag tag-1">📞 010-2105-7752</span>
+        <span class="float-tag tag-2">📚 책 캐릭터 도담이</span>
       </div>
     </div>
-
-    <div class="pillars">
-      <a href="#claim" class="pillar">
-        <strong>보험청구</strong>
-        <span>서류 준비·3년 시효</span>
-      </a>
-      <a href="#hospitals" class="pillar">
-        <strong>병원 안내</strong>
-        <span>남양주·구리·서울</span>
-      </a>
-      <a href="#contact" class="pillar">
-        <strong>사람·생명사랑</strong>
-        <span>따뜻한 맞춤 상담</span>
-      </a>
-    </div>
   </section>
 
-  <!-- 01 CLAIM -->
-  <section id="claim">
-    <h2 class="sec-title"><span class="sec-num">01</span>보험청구 5단계 따라하기</h2>
-    <p class="sec-desc">단계를 눌러 필요한 서류를 확인하고, 챙긴 항목은 직접 눌러 체크해 보세요. 체크한 내역은 자동으로 저장됩니다.</p>
-
-    <div class="step-tabs" id="stepTabs" role="tablist"></div>
-    <div class="step-card" id="stepCard"></div>
-
-    <div class="checklist" id="docChecklist"></div>
-    <div class="progress-row">
-      <span id="progressText">챙긴 서류 0 / 6</span>
-      <button type="button" id="resetChecks" style="background:none;border:none;color:var(--ink-muted);font-weight:700;font-size:13px;cursor:pointer;font-family:inherit;min-height:36px;">초기화</button>
-    </div>
-  </section>
-
-  <!-- 02 HOSPITALS -->
-  <section id="hospitals">
-    <h2 class="sec-title"><span class="sec-num">02</span>지역별 특성 병원 안내</h2>
-    <p class="sec-desc">남양주시 다산동·호평동, 구리·남양주 거점 종합병원, 서울시 상급종합병원을 지역별로 모아 봤습니다.</p>
-
-    <div class="hosp-notice">
-      진료시간·야간진료·상급종합 지정 여부는 병원 사정으로 바뀔 수 있습니다. 방문 전 꼭 전화로 확인해 주세요. 서울 상급종합병원 목록은 <strong>2027~2029년 제6기 기준(서울 12곳)</strong>을 반영했습니다.
-    </div>
-
-    <div class="search-row">
-      <input type="search" id="hospSearch" class="search-input" placeholder="병원 이름, 진료과, 동네 검색 (예: 다산, 소아, 정형외과)">
-    </div>
-
-    <div class="region-tabs" id="regionTabs"></div>
-    <div class="hosp-count" id="hospCount"></div>
-    <div class="hosp-grid" id="hospGrid"></div>
-  </section>
-
-  <!-- 03 PROMISE -->
-  <section id="promise">
-    <h2 class="sec-title"><span class="sec-num">03</span>보험바로청구 약속 3단계</h2>
-    <p class="sec-desc">복잡한 병원 절차와 보험 서류, 혼자 고민하지 않으시도록 세 단계로 곁에서 돕습니다.</p>
-
-    <div class="promise-grid">
-      <div class="promise-card">
-        <div class="promise-num">1</div>
+  <!-- ============ ② 광자님 추천 베스트 + ③ 카테고리 탭 ============ -->
+  <section class="section" id="best" aria-labelledby="bestTitle">
+    <div class="container">
+      <div class="sec-head">
         <div>
-          <h3>병원 가기 전 서류 안내</h3>
-          <p>진료·검사·수술 전 꼭 챙겨야 할 진단서와 세부내역서를 알기 쉽게 정리해 드립니다.</p>
+          <span class="sec-eyebrow">BEST PICK</span>
+          <h2 class="sec-title" id="bestTitle">광자님 추천 베스트</h2>
+          <p class="sec-sub">저희 집과 가족, 가까운 지인이 직접 써 보고 — 좋았던 점도, 아쉬웠던 점도 꾸밈없이 적었어요.</p>
         </div>
+        <a class="sec-more" href="ttano.html">땃두릅 엔:오 전체 보기 →</a>
       </div>
-      <div class="promise-card">
-        <div class="promise-num">2</div>
-        <div>
-          <h3>놓친 청구 항목 점검</h3>
-          <p>최근 3년 이내 미청구 내역이나 대장용종 1~2종 수술 등 해당 여부를 꼼꼼히 살펴봅니다.</p>
-        </div>
+
+      <!-- 카테고리 탭 -->
+      <div class="tabs" id="category" role="tablist" aria-label="카테고리 필터">
+        <button class="tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">전체</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="ttano">땃두릅 엔:오</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="living">생활·탈취</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="season">계절 먹거리</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="care">보장·청구·병원</button>
       </div>
-      <div class="promise-card">
-        <div class="promise-num">3</div>
-        <div>
-          <h3>끝까지 따뜻한 안부 케어</h3>
-          <p>청구 접수 이후에도 궁금한 점이나 불편함이 있으시면 편하게 다시 물어보실 수 있습니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <p class="best-count" id="bestCount">전체 <strong>6</strong>개 안내</p>
 
-  <!-- 04 FAQ -->
-  <section id="faq">
-    <h2 class="sec-title"><span class="sec-num">04</span>자주 묻는 질문</h2>
-    <p class="sec-desc">질문을 눌러 펼쳐 확인해 보세요.</p>
+      <div class="grid-best" id="bestGrid">
 
-    <div class="faq-list" id="faqList"></div>
-  </section>
+        <!-- 1. 땃두릅 엔:오 5일 체험 -->
+        <article class="pcard" data-cat="ttano">
+          <a class="pcard-link" href="ttano.html">
+            <div class="pcard-media">
+              <img class="contain" src="ttano_stick.jpg" alt="땃두릅 엔:오 스틱 실물" loading="lazy">
+              <span class="badge badge-best">BEST 1</span>
+            </div>
+            <div class="pcard-body">
+              <span class="pcard-cat">땃두릅 엔:오</span>
+              <h3>땃두릅 엔:오 5일 체험</h3>
+              <p class="pcard-sub">15포 입문 · 30포 기준 안내</p>
+              <div class="price"><strong>26,000원</strong><span>/ 38,000원</span></div>
+              <p class="pcard-desc">처음이시면 5일 체험분부터 가볍게 시작해 보세요. 기본 15포 26,000원, 패치 포함 38,000원.</p>
+              <span class="pcard-cta">자세히 보기 →</span>
+            </div>
+          </a>
+        </article>
 
-  <!-- 05 CONTACT -->
-  <section id="contact" style="border-bottom:none;">
-    <div class="contact-box">
-      <h3>보험바로청구 · 김광자 상담 안내</h3>
-      <p>남양주·구리·서울 병원 이용이나 보험청구 서류가 헷갈리실 때, 편하게 전화나 문자로 남겨 주세요.</p>
-      <div class="contact-btns">
-        <a href="tel:01021057752" class="btn btn-light">전화 걸기 010-2105-7752</a>
-        <a href="https://blog.naver.com/kwang14kr71" class="btn btn-outline-light">네이버 블로그 「새로운도약」</a>
-        <a href="sms:01021057752" class="btn btn-outline-light">문자 보내기</a>
-      </div>
-      <div class="copy-toast" style="user-select:text;-webkit-user-select:text;">문자·저장용 번호: 010-2105-7752 (길게 눌러 복사)</div>
-    </div>
+        <!-- 2. 땃두릅 엔:오 본품 -->
+        <article class="pcard" data-cat="ttano">
+          <a class="pcard-link" href="ttano.html#products">
+            <div class="pcard-media pcard-icon">
+              <span class="big-emoji" aria-hidden="true">🌿</span>
+              <span class="pack-row" aria-hidden="true"><b>30</b><b>90</b><b>270</b><b>540</b></span>
+            </div>
+            <div class="pcard-body">
+              <span class="pcard-cat">땃두릅 엔:오</span>
+              <h3>땃두릅 엔:오 본품</h3>
+              <p class="pcard-sub">30 / 90 / 270 / 540포</p>
+              <div class="price"><strong>140,000원</strong><span>부터</span></div>
+              <p class="pcard-desc">30포부터 540포까지. 어떤 구성이 맞을지 전화로 편하게 상의해 주세요.</p>
+              <span class="pcard-cta">본품 구성 보기 →</span>
+            </div>
+          </a>
+        </article>
 
-    <div class="step-card" style="margin-top:16px;text-align:center;">
-      <span class="step-pill" style="margin-bottom:8px;">건강코치 김광자</span>
-      <h3 style="margin-top:6px;">건강코치 김광자 · 땃두릅 엔:오</h3>
-      <p style="margin-bottom:14px;">5일 체험(15포) 구성부터 섭취 루틴, 본품 상담까지 김광자님께 바로 문의하실 수 있어요.</p>
-      <a href="https://jajaja0714k-cmd.github.io/ttano.html" class="btn btn-primary" style="width:100%;max-width:360px;">김광자 땃두릅 엔:오 보러가기</a>
-      <div style="margin-top:10px;font-size:13px;color:var(--ink-muted);word-break:break-all;user-select:text;-webkit-user-select:text;">
-        <a href="https://jajaja0714k-cmd.github.io/ttano.html" style="color:var(--sage-deep);font-weight:700;text-decoration:underline;">https://jajaja0714k-cmd.github.io/ttano.html</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  보험바로청구 · 김광자 | 상담 010-2105-7752<br>
-  건강코치 김광자: <a href="https://jajaja0714k-cmd.github.io/ttano.html" style="color:var(--sage-deep);font-weight:700;text-decoration:underline;">땃두릅 엔:오 안내 페이지</a><br>
-  본 페이지는 지역 병원 정보와 일반적인 보험청구 준비 안내를 위한 참고 페이지이며, 의학적 진단·처방이나 개별 보험 약관 심사를 대신하지 않습니다. 실제 진료시간·예약·보장 여부는 해당 병원 및 가입하신 보험 약관을 통해 꼭 확인해 주세요.
-</footer>
-
-<script>
-  const CLAIM_STEPS = [
-    {
-      label: "1단계 · 영수증",
-      title: "진료비 영수증과 세부내역서 챙기기",
-      desc: "병원 수납할 때 '진료비 영수증'과 '진료비 세부내역서' 두 장을 함께 요청하세요. 실손보험 청구할 때 가장 기본이 되는 서류입니다."
-    },
-    {
-      label: "2단계 · 처방·수술",
-      title: "약제비 영수증 · 수술/조직검사 서류",
-      desc: "약국 약제비 영수증(또는 처방전)을 챙기세요. 수술·입원·용종 제거를 하셨다면 진단서(질병코드 포함), 수술확인서, 조직검사결과지까지 받아 두시는 게 좋습니다."
-    },
-    {
-      label: "3단계 · 3년 시효",
-      title: "최근 3년 이내 놓친 청구 확인",
-      desc: "보험금 청구권 소멸시효는 보통 3년입니다. 예전에 다녀온 병원비나 검사비 중 깜빡하고 청구하지 못한 내역이 있는지 같이 살펴보세요."
-    },
-    {
-      label: "4단계 · 접수",
-      title: "사진 찍어 간편하게 청구 접수",
-      desc: "서류를 평평하게 놓고 글씨가 선명하게 보이도록 촬영해 보험사 앱으로 접수하시거나, 어려우시면 사진만 보내 주셔도 접수 과정을 함께 챙겨 드립니다."
-    },
-    {
-      label: "5단계 · 결과 확인",
-      title: "지급 내역과 수술비 항목 다시 점검",
-      desc: "지급 문자를 받으신 뒤 빠진 항목이 없는지 확인하세요. 예를 들어 대장용종 제거는 약관에 따라 수술 시 1종에서 2종 수술 검토 대상이 될 수 있습니다."
-    }
-  ];
-
-  const CHECKLIST_ITEMS = [
-    { id: "doc_receipt", text: "진료비 영수증 (병원 원무과)" },
-    { id: "doc_detail", text: "진료비 세부내역서 (비급여 항목 확인용)" },
-    { id: "doc_pharmacy", text: "약국 약제비 영수증 또는 처방전" },
-    { id: "doc_diag", text: "진단서 / 진료확인서 (질병코드 기재)" },
-    { id: "doc_surgery", text: "수술확인서 · 조직검사결과지 (해당 시)" },
-    { id: "doc_id", text: "청구인 신분증 · 통장 사본 (최초/필요 시)" }
-  ];
-
-  const REGIONS = [
-    { id: "all", label: "전체" },
-    { id: "dasan", label: "남양주 다산동" },
-    { id: "hopyeong", label: "남양주 호평동" },
-    { id: "gn_general", label: "구리·남양주 종합" },
-    { id: "seoul", label: "서울 상급종합(6기)" }
-  ];
-
-  const HOSPITALS = [
-    // 남양주 다산동
-    {
-      region: "dasan",
-      name: "다산청아람어린이병원",
-      tag: "야간·휴일 소아과",
-      tagType: "night",
-      dept: "소아청소년과",
-      addr: "경기 남양주시 다산순환로 349, 3~5층 (다산동)",
-      hours: "월~금 09:00~23:00 · 토·일 09:00~18:00",
-      tel: "031-523-3980"
-    },
-    {
-      region: "dasan",
-      name: "서울에이스병원",
-      tag: "정형외과·외과",
-      tagType: "",
-      dept: "정형외과 · 외과",
-      addr: "경기 남양주시 다산중앙로145번길 9, 2~7층 (다산동)",
-      hours: "월~금 09:00~18:00 · 토 09:00~13:00 · 일 휴무",
-      tel: "031-558-7588"
-    },
-    {
-      region: "dasan",
-      name: "강남마디튼튼의원",
-      tag: "화·목 야간 21시",
-      tagType: "night",
-      dept: "내과 · 정형외과 · 신경외과",
-      addr: "경기 남양주시 미금로 235, 4층 (다산동)",
-      hours: "월·수·금 09:00~19:00 · 화·목 09:00~21:00 · 토 09:00~14:00",
-      tel: "031-555-9100"
-    },
-    {
-      region: "dasan",
-      name: "다산허리업정형외과의원",
-      tag: "평일 야간 20시",
-      tagType: "night",
-      dept: "정형외과 · 신경과 · 외과",
-      addr: "경기 남양주시 다산중앙로123번길 21-5, 301~310호 (다산동)",
-      hours: "월~목 08:30~20:00 · 금 08:30~17:30 · 토 08:30~13:30",
-      tel: "031-552-1777"
-    },
-    {
-      region: "dasan",
-      name: "삼성탑정형외과의원",
-      tag: "일요일 진료",
-      tagType: "night",
-      dept: "정형외과 · 신경외과 · 마취통증의학과",
-      addr: "경기 남양주시 도농로 24, 2층 (다산동, 부영애시앙)",
-      hours: "월~목 09:00~20:30 · 금·일 09:00~18:00 · 토 휴무",
-      tel: "031-552-3600"
-    },
-    {
-      region: "dasan",
-      name: "건강드림내과의원",
-      tag: "내과·소아청소년과",
-      tagType: "",
-      dept: "내과 · 소아청소년과",
-      addr: "경기 남양주시 다산순환로 350, 5층 (다산동)",
-      hours: "월~금 08:30~18:30 · 토 08:30~14:00 · 일 휴무",
-      tel: "031-564-3838"
-    },
-    {
-      region: "dasan",
-      name: "현대아산내과의원",
-      tag: "내과",
-      tagType: "",
-      dept: "내과",
-      addr: "경기 남양주시 다산중앙로123번길 21-3, 리더스타워 7층 (다산동)",
-      hours: "월·화·목·금 09:00~18:00 · 수 09:00~13:00 · 토 08:00~13:00",
-      tel: "031-551-7511"
-    },
-    {
-      region: "dasan",
-      name: "김상희유외과의원",
-      tag: "외과",
-      tagType: "",
-      dept: "외과 (유방 등 특성 진료)",
-      addr: "경기 남양주시 다산중앙로 132, 403~406호 (다산동)",
-      hours: "월~금 10:00~19:00 · 토 10:00~14:00 · 일 휴무",
-      tel: "031-510-4664"
-    },
-    {
-      region: "dasan",
-      name: "다산항외과의원",
-      tag: "항외과·외과",
-      tagType: "",
-      dept: "외과",
-      addr: "경기 남양주시 다산중앙로 17, 5층 (다산동)",
-      hours: "월·수·금 09:30~18:30 · 화 09:30~20:00 · 목·토 오전",
-      tel: "031-564-5455"
-    },
-
-    // 남양주 호평동
-    {
-      region: "hopyeong",
-      name: "호평아산내과의원",
-      tag: "내과",
-      tagType: "",
-      dept: "내과",
-      addr: "경기 남양주시 늘을2로 26, 메인시네마타워 4층 402·407·410호 (호평동)",
-      hours: "월·화·목·금 08:30~17:30 · 수·토 08:30~13:00 · 일 휴무",
-      tel: "031-511-2460"
-    },
-    {
-      region: "hopyeong",
-      name: "하나소아청소년과병원",
-      tag: "소아청소년과",
-      tagType: "",
-      dept: "소아청소년과",
-      addr: "경기 남양주시 호평동 638",
-      hours: "방문 전 전화 확인",
-      tel: "031-593-1140"
-    },
-    {
-      region: "hopyeong",
-      name: "삼성서울연합의원",
-      tag: "연합의원",
-      tagType: "",
-      dept: "일반 진료 (방문 전 진료과 확인)",
-      addr: "경기 남양주시 호평동 165-4",
-      hours: "방문 전 전화 확인",
-      tel: "031-591-1092"
-    },
-    {
-      region: "hopyeong",
-      name: "호평박비뇨기과의원",
-      tag: "비뇨의학과",
-      tagType: "",
-      dept: "비뇨의학과",
-      addr: "경기 남양주시 호평동 640",
-      hours: "방문 전 전화 확인",
-      tel: "031-559-8030"
-    },
-    {
-      region: "hopyeong",
-      name: "한가온한방병원 남양주",
-      tag: "한방병원",
-      tagType: "",
-      dept: "한방 진료 · 입원 상담",
-      addr: "경기 남양주시 호평로46번길 14, 5층 501호 (호평동)",
-      hours: "방문 전 전화 확인",
-      tel: "031-992-6100"
-    },
-    {
-      region: "hopyeong",
-      name: "안종훈내과의원",
-      tag: "내과",
-      tagType: "",
-      dept: "내과",
-      addr: "경기 남양주시 호평동 권역 (방문 전 위치 확인)",
-      hours: "방문 전 전화 확인",
-      tel: "031-593-7390"
-    },
-
-    // 구리·남양주 거점 종합병원
-    {
-      region: "gn_general",
-      name: "한양대학교구리병원",
-      tag: "대학병원 · 응급24시",
-      tagType: "tertiary",
-      dept: "종합병원 · 심뇌혈관·암·소아청소년과 · 지역응급의료센터",
-      addr: "경기 구리시 경춘로 153 (교문동)",
-      hours: "응급실 24시간 (대표·예약 1644-9118 / 응급 031-560-2051)",
-      tel: "1644-9118"
-    },
-    {
-      region: "gn_general",
-      name: "남양주한양병원",
-      tag: "종합병원 · 오남읍",
-      tagType: "tertiary",
-      dept: "내과 · 외과 · 정형외과 · 신경과 · 응급의학과",
-      addr: "경기 남양주시 오남읍 양지로 47-55",
-      hours: "월~금 09:00~17:30 · 토 09:00~12:30 (응급 031-510-0119)",
-      tel: "031-510-0114"
-    },
-    {
-      region: "gn_general",
-      name: "현대병원",
-      tag: "종합병원 · 진접읍",
-      tagType: "tertiary",
-      dept: "종합병원 (중앙대 협력)",
-      addr: "경기 남양주시 진접읍 권역 (방문 전 위치 확인)",
-      hours: "응급 031-574-0114",
-      tel: "031-574-9119"
-    },
-    {
-      region: "gn_general",
-      name: "남양주백병원",
-      tag: "야간 21시 · 진접읍",
-      tagType: "night",
-      dept: "내과 · 정형외과 · 신경과 · 마취통증의학과",
-      addr: "경기 남양주시 진접읍 해밀예당1로 30-25, 2~10층",
-      hours: "월~일 09:00~21:00 (주차 무료)",
-      tel: "031-572-3111"
-    },
-    {
-      region: "gn_general",
-      name: "원병원",
-      tag: "병원 · 화도읍 마석",
-      tagType: "",
-      dept: "내과 · 외과 · 정형외과 · 신경과 · 산부인과",
-      addr: "경기 남양주시 화도읍 경춘로 1943-16",
-      hours: "월~금 09:00~18:00 · 토 09:00~13:00 (응급 031-590-3118)",
-      tel: "031-590-3114"
-    },
-
-    // 서울 상급종합병원 (2027~2029 제6기 기준 12곳)
-    { region: "seoul", name: "서울아산병원", tag: "상급종합 · 송파구", tagType: "tertiary", dept: "중증 · 암 · 고난도 수술", addr: "서울특별시 송파구 올림픽로43길 88 (풍납동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1688-7575" },
-    { region: "seoul", name: "삼성서울병원", tag: "상급종합 · 강남구", tagType: "tertiary", dept: "중증 · 암 · 고난도 수술", addr: "서울특별시 강남구 일원로 81 (일원동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1599-3114" },
-    { region: "seoul", name: "서울대학교병원", tag: "상급종합 · 종로구", tagType: "tertiary", dept: "중증 · 암 · 희귀질환", addr: "서울특별시 종로구 대학로 101 (연건동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1588-5700" },
-    { region: "seoul", name: "세브란스병원 (신촌)", tag: "상급종합 · 서대문구", tagType: "tertiary", dept: "중증 · 암 · 고난도 수술", addr: "서울특별시 서대문구 연세로 50-1 (신촌동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1599-1004" },
-    { region: "seoul", name: "가톨릭대 서울성모병원", tag: "상급종합 · 서초구", tagType: "tertiary", dept: "중증 · 암 · 혈액질환", addr: "서울특별시 서초구 반포대로 222 (반포동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1588-1511" },
-    { region: "seoul", name: "건국대학교병원", tag: "상급종합 · 광진구", tagType: "tertiary", dept: "남양주·구리 접근성 우수", addr: "서울특별시 광진구 능동로 120-1 (화양동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1588-1533" },
-    { region: "seoul", name: "경희대학교병원", tag: "상급종합 · 동대문구", tagType: "tertiary", dept: "남양주·구리 접근성 우수", addr: "서울특별시 동대문구 경희대로 23 (회기동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "02-958-8114" },
-    { region: "seoul", name: "고려대 안암병원", tag: "상급종합 · 성북구", tagType: "tertiary", dept: "중증 · 암 · 고난도 수술", addr: "서울특별시 성북구 고려대로 73 (안암동5가)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1577-0083" },
-    { region: "seoul", name: "한양대학교병원", tag: "상급종합 · 성동구", tagType: "tertiary", dept: "류마티스 · 중증 진료", addr: "서울특별시 성동구 왕십리로 222-1 (사근동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "02-2290-8114" },
-    { region: "seoul", name: "강북삼성병원", tag: "상급종합 · 종로구", tagType: "tertiary", dept: "중증 · 심혈관 · 내과", addr: "서울특별시 종로구 새문안로 29 (평동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1599-8114" },
-    { region: "seoul", name: "중앙대학교병원", tag: "상급종합 · 동작구", tagType: "tertiary", dept: "중증 · 암 · 고난도 수술", addr: "서울특별시 동작구 흑석로 102 (흑석동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "1800-1114" },
-    { region: "seoul", name: "고려대 구로병원", tag: "상급종합 · 구로구", tagType: "tertiary", dept: "중증 · 외상 · 암", addr: "서울특별시 구로구 구로동로 148 (구로동)", hours: "예약 필수 (진료의뢰서 지참)", tel: "02-2626-1114" }
-  ];
-
-  const FAQS = [
-    {
-      q: "Q. 옛날에 다녀온 병원비도 보험청구가 되나요?",
-      a: "일반적으로 보험금 청구권 소멸시효는 진료일로부터 3년입니다. 3년이 지나지 않았다면 영수증과 세부내역서를 병원에서 다시 발급받아 청구하실 수 있습니다."
-    },
-    {
-      q: "Q. 건강검진에서 대장용종을 뗐는데 무엇을 챙기면 좋나요?",
-      a: "진료비 영수증, 세부내역서, 진단서(또는 수술확인서), 조직검사결과지를 함께 준비하시면 좋습니다. 가입하신 약관에 따라 수술 시 1종에서 2종 수술 검토 대상이 될 수 있습니다."
-    },
-    {
-      q: "Q. 서울 상급종합병원에 갈 때는 꼭 진료의뢰서가 필요한가요?",
-      a: "상급종합병원은 1·2차 병의원에서 발급한 요양급여의뢰서(진료의뢰서)가 있어야 건강보험 급여 혜택을 정상적으로 받으실 수 있습니다. 응급실 등 일부 예외가 있으니 예약 시 병원에 확인해 주세요."
-    },
-    {
-      q: "Q. 여기 적힌 병원 진료시간은 바로 가도 되나요?",
-      a: "병원 사정이나 공휴일·임시휴진에 따라 실제 운영시간이 달라질 수 있습니다. 특히 야간·일요일 진료 병원은 출발 전에 전화 버튼으로 한 번 더 확인하시는 것을 권해 드립니다."
-    }
-  ];
-
-  // --- Section 01: Claim steps ---
-  let activeStep = 0;
-  function renderStepTabs() {
-    const tabs = document.getElementById("stepTabs");
-    const card = document.getElementById("stepCard");
-    tabs.innerHTML = CLAIM_STEPS.map((s, i) =>
-      `<button type="button" class="step-tab ${i === activeStep ? "active" : ""}" data-step="${i}">${s.label}</button>`
-    ).join("");
-    const cur = CLAIM_STEPS[activeStep];
-    card.innerHTML = `
-      <div class="step-card-head"><span class="step-pill">${cur.label}</span></div>
-      <h3>${cur.title}</h3>
-      <p>${cur.desc}</p>
-    `;
-    tabs.querySelectorAll(".step-tab").forEach(btn => {
-      btn.addEventListener("click", () => {
-        activeStep = Number(btn.dataset.step);
-        renderStepTabs();
-      });
-    });
-  }
-
-  // --- Section 01: Checklist (saved per key in localStorage) ---
-  function renderChecklist() {
-    const el = document.getElementById("docChecklist");
-    let doneCount = 0;
-    el.innerHTML = CHECKLIST_ITEMS.map(item => {
-      const done = localStorage.getItem(item.id) === "1";
-      if (done) doneCount++;
-      return `
-        <div class="check-item ${done ? "done" : ""}" data-id="${item.id}" role="checkbox" aria-checked="${done}">
-          <div class="check-box">${done ? "✓" : ""}</div>
-          <div class="check-text">${item.text}</div>
-        </div>
-      `;
-    }).join("");
-    document.getElementById("progressText").textContent = `챙긴 서류 ${doneCount} / ${CHECKLIST_ITEMS.length}`;
-    el.querySelectorAll(".check-item").forEach(row => {
-      row.addEventListener("click", () => {
-        const id = row.dataset.id;
-        const next = localStorage.getItem(id) === "1" ? "0" : "1";
-        localStorage.setItem(id, next);
-        renderChecklist();
-      });
-    });
-  }
-
-  document.getElementById("resetChecks").addEventListener("click", () => {
-    CHECKLIST_ITEMS.forEach(item => localStorage.removeItem(item.id));
-    renderChecklist();
-  });
-
-  // --- Section 02: Hospitals ---
-  let activeRegion = sessionStorage.getItem("ongil_region") || "all";
-  let searchTerm = "";
-
-  function renderRegionTabs() {
-    const el = document.getElementById("regionTabs");
-    el.innerHTML = REGIONS.map(r =>
-      `<button type="button" class="chip ${r.id === activeRegion ? "active" : ""}" data-region="${r.id}">${r.label}</button>`
-    ).join("");
-    el.querySelectorAll(".chip").forEach(btn => {
-      btn.addEventListener("click", () => {
-        activeRegion = btn.dataset.region;
-        sessionStorage.setItem("ongil_region", activeRegion);
-        renderRegionTabs();
-        renderHospitals();
-      });
-    });
-  }
-
-  function renderHospitals() {
-    const q = searchTerm.trim().toLowerCase();
-    const list = HOSPITALS.filter(h => {
-      const okRegion = activeRegion === "all" || h.region === activeRegion;
-      const hay = `${h.name} ${h.dept} ${h.addr} ${h.tag}`.toLowerCase();
-      const okQuery = !q || hay.includes(q);
-      return okRegion && okQuery;
-    });
-
-    document.getElementById("hospCount").textContent = `검색 결과 ${list.length}곳`;
-    const grid = document.getElementById("hospGrid");
-    if (!list.length) {
-      grid.innerHTML = `<div class="hosp-card"><div class="hosp-meta">조건에 맞는 병원이 없습니다. 다른 검색어나 지역 탭을 눌러 보세요.</div></div>`;
-      return;
-    }
-
-    grid.innerHTML = list.map(h => {
-      const cleanTel = h.tel.replace(/[^0-9]/g, "");
-      const mapUrl = `https://map.naver.com/p/search/${encodeURIComponent(h.name)}`;
-      return `
-        <article class="hosp-card">
-          <div class="hosp-top">
-            <h3 class="hosp-name">${h.name}</h3>
-            <span class="hosp-tag ${h.tagType}">${h.tag}</span>
-          </div>
-          <div class="hosp-meta">
-            <div><strong>진료:</strong> ${h.dept}</div>
-            <div><strong>주소:</strong> ${h.addr}</div>
-            <div><strong>안내:</strong> ${h.hours}</div>
-          </div>
-          <div class="hosp-actions">
-            <a class="hosp-btn call" href="tel:${cleanTel}">전화 ${h.tel}</a>
-            <a class="hosp-btn" href="${mapUrl}">네이버 지도 보기</a>
+        <!-- 3. 제로숨 항균 탈취제 -->
+        <article class="pcard" data-cat="living">
+          <div class="pcard-link">
+            <div class="pcard-media">
+              <img class="cover" src="zerosum.jpg" alt="제로숨 항균 탈취 스프레이 300ml" loading="lazy">
+              <span class="badge badge-new">생활</span>
+            </div>
+            <div class="pcard-body">
+              <span class="pcard-cat">생활·탈취</span>
+              <h3>제로숨 항균 탈취제</h3>
+              <p class="pcard-sub">300ml · 500ml</p>
+              <p class="pcard-desc">집 냄새, 화장실 냄새, 반려동물 냄새가 신경 쓰일 때. 300ml·500ml, 문자 한 통이면 됩니다. (신고 AB26-13-0001호)</p>
+              <div class="pcard-actions">
+                <a class="btn btn-sm btn-sage" href="sms:01021057752">💬 문자 주문</a>
+                <a class="btn btn-sm btn-outline" href="tel:01021057752">📞 전화</a>
+              </div>
+            </div>
           </div>
         </article>
-      `;
-    }).join("");
+
+        <!-- 4. 새물풀 참송이 버섯 설 선물세트 (실제 사진 없음 → 계절 선물 카드) -->
+        <article class="pcard" data-cat="season">
+          <div class="pcard-link">
+            <div class="pcard-media pcard-gift">
+              <span class="gift-emoji" aria-hidden="true">🎁</span>
+              <span class="gift-title">새물풀<br>참송이 버섯</span>
+              <span class="badge badge-season">예약 마감 2027-01-15</span>
+            </div>
+            <div class="pcard-body">
+              <span class="pcard-cat">계절 먹거리</span>
+              <h3>새물풀 참송이 버섯 설 선물세트</h3>
+              <p class="pcard-sub">실속형 · 감사형 · 프리미엄형</p>
+              <p class="pcard-desc">2027년 설 선물로 준비했어요. 예약은 2027년 1월 15일까지 받습니다.</p>
+              <div class="pcard-actions">
+                <a class="btn btn-sm btn-gold" href="sms:01021057752">💬 문자 예약·문의</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. 보장·청구·병원 카드 -->
+        <article class="pcard" data-cat="care">
+          <a class="pcard-link" href="#cases">
+            <div class="pcard-media pcard-icon">
+              <span class="big-emoji" aria-hidden="true">📋</span>
+            </div>
+            <div class="pcard-body">
+              <span class="pcard-cat">보장·청구·병원</span>
+              <h3>청구 서류, 뭐부터 챙길까요?</h3>
+              <p class="pcard-sub">병원 다녀온 뒤 4가지 기본 서류</p>
+              <p class="pcard-desc">병원 다녀오고 나면 서류가 늘 막막하죠. 자주 받는 질문을 익명 사례로 정리했어요.</p>
+              <span class="pcard-cta">사례 보기 →</span>
+            </div>
+          </a>
+        </article>
+
+        <!-- 6. 우리동네 병원 -->
+        <article class="pcard" data-cat="care">
+          <a class="pcard-link" href="#hospital">
+            <div class="pcard-media pcard-icon-gold">
+              <span class="big-emoji" aria-hidden="true">🏥</span>
+            </div>
+            <div class="pcard-body">
+              <span class="pcard-cat">보장·청구·병원</span>
+              <h3>우리동네 병원 찾기</h3>
+              <p class="pcard-sub">구리 · 남양주 · 다산동 · 호평동</p>
+              <p class="pcard-desc">어느 병원에 가야 할지 막막할 때, 진료과별로 바로 찾아보세요. 오시는 길도 함께요.</p>
+              <span class="pcard-cta">병원 안내 보기 →</span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ④ 도담이 매거진 ============ -->
+  <section class="section alt" id="magazine" aria-labelledby="magTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">DODAMI MAGAZINE</span>
+          <h2 class="sec-title" id="magTitle">도담이 매거진</h2>
+          <p class="sec-sub">어렵게만 느껴지는 세금·보험·건강 이야기를 도담이가 그림으로, 옆에서 설명하듯 쉽게 풀어 드려요.</p>
+        </div>
+      </div>
+
+      <div class="grid-mag">
+
+        <!-- 매거진 1: 2026 주요 세율표 (라이트박스) -->
+        <button class="mcard" type="button" data-lightbox
+                data-img="tax_rates_2026.jpg"
+                data-title="2026 주요 세율표 (종소세·법인세·상속증여·건보료)"
+                data-caption="종합소득세·법인세·상속증여세·지역가입자 건강보험료를 한눈에 정리한 참고용 표입니다. 세율과 공제는 개인·사업 형태에 따라 달라질 수 있으니 상담 시 최신 기준으로 확인해 드립니다.">
+          <div class="mcard-media">
+            <img src="tax_rates_2026.jpg" alt="2026 주요 세율표 인포그래픽" loading="lazy">
+            <span class="zoom-hint">🔍 크게 보기</span>
+          </div>
+          <div class="mcard-body">
+            <span class="mcard-tag">세금 가이드</span>
+            <h3>2026 주요 세율표 (종소세·법인세·상속증여·건보료)</h3>
+            <p>한 장으로 보는 2026년 세율과 지역가입자 건강보험료 참고표.</p>
+            <span class="mcard-cta">크게 보기 →</span>
+          </div>
+        </button>
+
+        <!-- 매거진 2: 종신보험 비용처리 (라이트박스) -->
+        <button class="mcard" type="button" data-lightbox
+                data-img="whole_life_tax.jpg"
+                data-title="종신보험 사망보험금·보험료 비용처리 한도 총정리"
+                data-caption="사망보험금 자체와 종신보험 납입 보험료의 비용처리 한도를 구분해 정리한 참고용 표입니다. 실제 세무 처리는 사업 형태와 계약 조건에 따라 달라질 수 있으니 상담 시 최신 기준으로 확인해 드립니다.">
+          <div class="mcard-media">
+            <img src="whole_life_tax.jpg" alt="종신보험 비용처리 한도 정리 인포그래픽" loading="lazy">
+            <span class="zoom-hint">🔍 크게 보기</span>
+          </div>
+          <div class="mcard-body">
+            <span class="mcard-tag">보험·세무</span>
+            <h3>종신보험 사망보험금·보험료 비용처리 한도 총정리</h3>
+            <p>개인·법인·개인사업자·근로소득자로 나눠 본 비용처리 기준을 도담이가 정리했어요.</p>
+            <span class="mcard-cta">크게 보기 →</span>
+          </div>
+        </button>
+
+        <!-- 매거진 3: 네이버 블로그 -->
+        <a class="mcard" href="https://blog.naver.com/kwang14kr71" target="_blank" rel="noopener">
+          <div class="mcard-media mcard-art bg-blog">
+            <span class="art-emoji" aria-hidden="true">✍️</span>
+          </div>
+          <div class="mcard-body">
+            <span class="mcard-tag">블로그</span>
+            <h3>「새로운도약」 네이버 블로그 칼럼 모음</h3>
+            <p>보험 청구·보장·건강 이야기를 매일 한 편씩, 솔직하게 적어 올리고 있어요.</p>
+            <span class="mcard-cta">블로그 가기 →</span>
+          </div>
+        </a>
+
+        <!-- 매거진 4: 땃두릅 엔:오 -->
+        <a class="mcard" href="ttano.html">
+          <div class="mcard-media mcard-art bg-ttano">
+            <span class="art-emoji" aria-hidden="true">🌿</span>
+          </div>
+          <div class="mcard-body">
+            <span class="mcard-tag">건강 루틴</span>
+            <h3>매일 1분 건강 루틴 &amp; 땃두릅 엔:오 이야기</h3>
+            <p>5일 체험부터 섭취 루틴, 본품 구성까지 한 페이지에서 확인하세요.</p>
+            <span class="mcard-cta">땃두릅 엔:오 페이지 →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ⑤ 실제 상담·청구 사례 (익명) ============ -->
+  <section class="section" id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">REAL CHECKPOINT</span>
+          <h2 class="sec-title" id="casesTitle">실제 상담·청구 사례</h2>
+          <p class="sec-sub">상담하다 보면 비슷한 질문을 정말 많이 받아요. 그 질문들을 사람 냄새 나게 적어 두었습니다.</p>
+        </div>
+      </div>
+
+      <div class="grid-cases">
+
+        <article class="case-card">
+          <div class="case-meta">
+            <span class="case-tag">익명 · 일반 사례</span>
+          </div>
+          <h3>“대장용종 떼고 나왔는데… 실손·수술비, 뭐부터 챙겨야 하나요?”</h3>
+          <ol class="case-summary">
+            <li>조직검사 결과지랑 진료비 세부내역서를 같이 챙기면 훨씬 수월해요.</li>
+            <li>영양수액이나 공단검진 당일 수면위내시경은 약관상 면책이 될 수 있어요.</li>
+            <li>병원마다 서류 양식이 다르니 퇴원 전에 미리 물어보는 게 좋아요.</li>
+          </ol>
+          <div class="case-check">
+            <span>CHECK POINT</span>
+            <p>조직검사 결과지 · 진료비 세부내역서 · 수술확인서(수술 시) · 통장사본</p>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-meta">
+            <span class="case-tag">익명 · 일반 사례</span>
+          </div>
+          <h3>“수술이 이틀 앞인데… 중대질환 보험 서류, 뭐부터 준비하죠?”</h3>
+          <ol class="case-summary">
+            <li>진단서·조직검사 결과지·수술확인서·입퇴원확인서부터 챙겨요.</li>
+            <li>수술 전후 날짜와 질병 분류 코드가 서류마다 같아야 해요.</li>
+            <li>가족이 대신 청구할 땐 위임장과 신분증 사본이 필요해요.</li>
+          </ol>
+          <div class="case-check">
+            <span>CHECK POINT</span>
+            <p>진단서 · 조직검사 결과지 · 수술확인서 · 입·퇴원확인서</p>
+          </div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-meta">
+            <span class="case-tag">익명 · 일반 사례</span>
+          </div>
+          <h3>“병원 다녀온 뒤, 청구 놓치지 않는 기본 서류 4가지”</h3>
+          <ol class="case-summary">
+            <li>진료비 영수증이랑 세부산정내역서는 꼭 한 쌍으로 챙겨요.</li>
+            <li>진단서·확인서는 청구 목적에 맞는 문구로 발급받아요.</li>
+            <li>통장사본이나 입금 계좌를 미리 준비해 두면 마무리가 빨라요.</li>
+          </ol>
+          <div class="case-check">
+            <span>CHECK POINT</span>
+            <p>진료비 영수증 · 세부산정내역서 · 진단서/확인서 · 통장사본</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="case-note">이해와 참고를 돕기 위한 익명·일반 안내 사례이며, 실제 지급 여부와 심사 결과는 약관·상품·개인 상태에 따라 다를 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ ⑥ 우리동네 병원 안내 & 오시는 길 ============ -->
+  <section class="section alt" id="hospital" aria-labelledby="hospitalTitle">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <span class="sec-eyebrow">HOSPITAL &amp; STORE</span>
+          <h2 class="sec-title" id="hospitalTitle">우리동네 병원 안내 &amp; 오시는 길</h2>
+          <p class="sec-sub">구리·남양주 병원, 어디로 가야 할지 막막할 때 — 진료과와 동네 이름으로 바로 찾아보세요.</p>
+        </div>
+      </div>
+
+      <div class="grid-place">
+
+        <div class="place-card">
+          <h3><span aria-hidden="true">🏥</span> 우리동네 병원 찾기</h3>
+          <p>진료과랑 동네 이름을 같이 넣으면 찾기 쉬워요. 아래 버튼을 누르면 네이버 지도로 바로 넘어갑니다.</p>
+          <div class="map-links">
+            <a href="https://map.naver.com/p/search/%EA%B5%AC%EB%A6%AC%20%EB%82%A8%EC%96%91%EC%A3%BC%20%EB%B3%91%EC%9B%90" target="_blank" rel="noopener">구리·남양주 병원 찾기 →</a>
+            <a href="https://map.naver.com/p/search/%EB%82%A8%EC%96%91%EC%A3%BC%20%EB%82%B4%EA%B3%BC%20%EC%A0%95%ED%98%95%EC%99%B8%EA%B3%BC%20%EC%9E%AC%ED%99%9C%EC%9D%98%ED%95%99%EA%B3%BC" target="_blank" rel="noopener">내과·정형외과·재활의학과 →</a>
+            <a href="https://map.naver.com/p/search/%EB%82%A8%EC%96%91%EC%A3%BC%20%EB%8B%A4%EC%82%B0%EB%8F%99%20%ED%98%B8%ED%8F%89%EB%8F%99%20%EB%B3%91%EC%9B%90" target="_blank" rel="noopener">다산동·호평동 병원 →</a>
+            <a href="https://map.naver.com/p/search/%EA%B5%AC%EB%A6%AC%20%EB%82%A8%EC%96%91%EC%A3%BC%20%EC%9D%91%EA%B8%89%EC%8B%A4" target="_blank" rel="noopener">응급실 운영 병원 →</a>
+          </div>
+        </div>
+
+        <div class="place-card" id="store">
+          <h3><span aria-hidden="true">📍</span> 오시는 길</h3>
+          <p class="store-name">천현수 박사 관절염 연구소 본사직영 1호점</p>
+          <p class="store-addr">경기도 남양주시 경춘로 490 지금디포레 1138호</p>
+          <div class="store-rows">
+            <div class="store-row"><b>전화·문자</b><span><a href="tel:01021057752">010-2105-7752</a></span></div>
+            <div class="store-row"><b>블로그</b><span><a href="https://blog.naver.com/kwang14kr71" target="_blank" rel="noopener">「새로운도약」 blog.naver.com/kwang14kr71</a></span></div>
+            <div class="store-row"><b>안내</b><span>오시기 전에 전화 한 통 주시면 시간을 맞춰 두겠습니다.</span></div>
+          </div>
+          <div class="map-links">
+            <a href="https://map.naver.com/p/search/%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EB%82%A8%EC%96%91%EC%A3%BC%EC%8B%9C%20%EA%B2%BD%EC%B6%98%EB%A1%9C%20490" target="_blank" rel="noopener">네이버 지도로 길 찾기 →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 상담 CTA -->
+      <div class="consult-band" id="consult">
+        <div>
+          <h3>혼자 끙끙대지 마시고, 편하게 물어보세요</h3>
+          <p>보험 청구 서류가 막막할 때, 병원을 찾을 때, 땃두릅이 궁금할 때 — 전화 한 통이면 충분합니다.</p>
+        </div>
+        <div class="consult-actions">
+          <a class="btn btn-white" href="tel:01021057752">📞 전화 상담 010-2105-7752</a>
+          <a class="btn btn-ghost-light" href="sms:01021057752">💬 문자 주문·문의</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ 푸터 ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="char_clean.png" alt="김광자 × 도담이">
+      <div>
+        <strong>김광자 × 도담이</strong>
+        <small>보험·병원·건강 통합 안내소</small>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="바로가기">
+      <a href="tel:01021057752">📞 010-2105-7752</a>
+      <a href="sms:01021057752">💬 문자 상담</a>
+      <a href="https://blog.naver.com/kwang14kr71" target="_blank" rel="noopener">✍️ 「새로운도약」 블로그</a>
+      <a href="ttano.html">🌿 땃두릅 엔:오</a>
+      <a href="#top">↑ 맨 위로</a>
+    </nav>
+    <p class="footer-info">
+      상담·문자 <strong>010-2105-7752</strong> · 매장 <strong>경기도 남양주시 경춘로 490 지금디포레 1138호</strong> (천현수 박사 관절염 연구소 본사직영 1호점)
+    </p>
+    <p class="footer-note">특정 보험회사 공식 홈페이지가 아닌 개인 안내·건강 큐레이션 페이지입니다. 제품·가격·이벤트 조건은 상담 시점에 따라 달라질 수 있습니다.</p>
+  </div>
+</footer>
+
+<!-- ============ 하단 고정 상담·주문 바 ============ -->
+<nav class="bottom-bar" aria-label="빠른 상담·주문">
+  <a href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
+  <a href="sms:01021057752"><span class="ico" aria-hidden="true">💬</span>문자 주문·문의</a>
+  <a href="ttano.html"><span class="ico" aria-hidden="true">🌿</span>땃두릅</a>
+</nav>
+
+<!-- ============ 라이트박스 모달 ============ -->
+<div class="modal" id="lightbox" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h3 id="modalTitle">제목</h3>
+      <button class="modal-close" type="button" data-close aria-label="크게 보기 닫기">✕ 닫기</button>
+    </div>
+    <img id="modalImg" src="" alt="">
+    <p class="modal-caption" id="modalCaption"></p>
+  </div>
+</div>
+
+<script>
+(function () {
+  /* ---------- 카테고리 탭 필터 ---------- */
+  var tabs = document.querySelectorAll('.tab');
+  var cards = document.querySelectorAll('#bestGrid .pcard');
+  var countEl = document.getElementById('bestCount');
+
+  function applyFilter(filter) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var match = (filter === 'all' || card.getAttribute('data-cat') === filter);
+      card.classList.toggle('is-hidden', !match);
+      if (match) shown++;
+    });
+    if (countEl) {
+      var label = '전체';
+      tabs.forEach(function (t) { if (t.classList.contains('is-active')) label = t.textContent.trim(); });
+      countEl.innerHTML = label + ' <strong>' + shown + '</strong>개 안내';
+    }
   }
 
-  document.getElementById("hospSearch").addEventListener("input", e => {
-    searchTerm = e.target.value;
-    renderHospitals();
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) {
+        t.classList.remove('is-active');
+        t.setAttribute('aria-selected', 'false');
+      });
+      tab.classList.add('is-active');
+      tab.setAttribute('aria-selected', 'true');
+      applyFilter(tab.getAttribute('data-filter'));
+    });
   });
 
-  // --- Section 04: FAQ ---
-  function renderFaq() {
-    const el = document.getElementById("faqList");
-    el.innerHTML = FAQS.map((f, i) => `
-      <div class="faq-item ${i === 0 ? "open" : ""}">
-        <button type="button" class="faq-q">${f.q}</button>
-        <div class="faq-a">${f.a}</div>
-      </div>
-    `).join("");
-    el.querySelectorAll(".faq-q").forEach(btn => {
-      btn.addEventListener("click", () => {
-        btn.parentElement.classList.toggle("open");
-      });
-    });
+  /* ---------- 도담이 매거진 라이트박스 ---------- */
+  var modal = document.getElementById('lightbox');
+  var modalImg = document.getElementById('modalImg');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalCaption = document.getElementById('modalCaption');
+  var lastTrigger = null;
+
+  function openLightbox(trigger) {
+    lastTrigger = trigger;
+    var src = trigger.getAttribute('data-img');
+    var title = trigger.getAttribute('data-title') || '';
+    var caption = trigger.getAttribute('data-caption') || '';
+    modalImg.src = src;
+    modalImg.alt = title;
+    modalTitle.textContent = title;
+    modalCaption.textContent = caption;
+    modal.hidden = false;
+    document.body.classList.add('no-scroll');
+    var closeBtn = modal.querySelector('.modal-close');
+    if (closeBtn) closeBtn.focus();
   }
 
-  renderStepTabs();
-  renderChecklist();
-  renderRegionTabs();
-  renderHospitals();
-  renderFaq();
+  function closeLightbox() {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove('no-scroll');
+    modalImg.src = '';
+    if (lastTrigger) lastTrigger.focus();
+  }
+
+  document.querySelectorAll('[data-lightbox]').forEach(function (trigger) {
+    trigger.addEventListener('click', function () { openLightbox(trigger); });
+  });
+
+  modal.addEventListener('click', function (e) {
+    if (e.target.hasAttribute('data-close')) closeLightbox();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') closeLightbox();
+  });
+})();
 </script>
+
 </body>
 </html>
