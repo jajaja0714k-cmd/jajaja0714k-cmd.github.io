@@ -417,23 +417,36 @@
       padding: 22px;
       box-shadow: var(--shadow);
       display: grid;
-      grid-template-columns: 180px 1fr;
+      grid-template-columns: minmax(220px, 300px) 1fr;
       gap: 22px;
       align-items: center;
     }
-    .routine-img-wrap {
+    .routine-media-wrap {
       text-align: center;
       background: #F4EFE6;
       border-radius: 14px;
-      padding: 12px;
+      padding: 12px 12px 14px;
     }
-    .routine-img-wrap img {
-      max-height: 280px;
-      width: auto;
-      max-width: 100%;
-      border-radius: 10px;
+    .routine-media-wrap .video-tip {
+      display: inline-block;
+      margin: 0 0 10px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--sage-tint);
+      color: var(--sage-deep);
+      font-size: 13.5px;
+      font-weight: 800;
+      line-height: 1.4;
+      word-break: keep-all;
+    }
+    .routine-media-wrap video {
       display: block;
       margin: 0 auto;
+      width: auto;
+      max-width: 100%;
+      max-height: 480px;
+      border-radius: 14px;
+      background: #000;
     }
     .routine-steps {
       display: grid;
@@ -669,6 +682,10 @@
     .nav-links { font-size: 15px; }
     footer { font-size: 14.5px; color: #3B4A59; }
     .copy-toast { font-size: 15px; }
+    .routine-media-wrap .video-tip { font-size: 14.5px; padding: 8px 13px; }
+    @media (max-width: 640px) {
+      .routine-media-wrap video { max-height: 520px; width: auto; max-width: 100%; border-radius: 14px; }
+    }
     @media (max-width: 760px) {
       .price-now { font-size: clamp(30px, 8vw, 40px); }
       .trial-photo .pill { font-size: 13px; padding: 5px 10px; top: 8px; left: 8px; }
@@ -689,7 +706,7 @@
 <header class="site-header">
   <div class="header-inner">
     <a href="ttano.html" class="brand">
-      <img src="char_clean.png" alt="건강코치 김광자" />
+      <img src="ttano_icon.png" alt="3D 따노 캐릭터" width="160" height="160" />
       <span>건강코치 김광자 · 땃두릅 엔:오</span>
     </a>
     <nav class="nav-links">
@@ -807,8 +824,9 @@
     </div>
 
     <div class="routine-box">
-      <div class="routine-img-wrap">
-        <img src="ttano_stick.jpg" alt="天 땃두릅 엔:오(N:O) 蔘 20g(1kcal) 스틱 실물" />
+      <div class="routine-media-wrap">
+        <p class="video-tip"><span aria-hidden="true">🔊</span> 재생 버튼을 누르면 따노 목소리로 설명해 드려요</p>
+        <video class="routine-video" src="ttano_routine_59s_voiced.mp4" poster="ttano_routine_poster.jpg" controls playsinline preload="metadata" width="720" height="1280" aria-label="따노가 들려주는 땃두릅 엔:오 섭취 루틴 59초 안내 영상"></video>
       </div>
       <div class="routine-steps">
         <div class="r-step">
