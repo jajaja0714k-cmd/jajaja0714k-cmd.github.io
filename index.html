@@ -340,6 +340,39 @@
   .trial-compare-tip strong { color: #8A4B06; font-weight: 900; }
   .trial-compare-tip b { color: #C93D09; font-weight: 900; }
 
+  /* ---------- 안심 판매 · 위생교육 수료 인증 카드 ---------- */
+  .cert-card {
+    margin-top: 22px; display: flex; gap: 22px; align-items: center;
+    padding: 18px 20px; border-radius: var(--radius); min-width: 0; max-width: 100%;
+    background: linear-gradient(135deg, #FFFDF8 0%, #FBF4E4 100%);
+    border: 1.5px solid #EAD9B4; box-shadow: var(--shadow-sm);
+  }
+  .cert-thumb {
+    position: relative; flex: 0 0 auto; width: 138px; aspect-ratio: 495 / 703;
+    padding: 0; border: 1px solid #E2D5B9; border-radius: 12px; overflow: hidden;
+    background: #fff; cursor: zoom-in; box-shadow: 0 5px 16px rgba(15, 41, 66, 0.12);
+  }
+  .cert-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cert-thumb .zoom-hint {
+    position: absolute; right: 6px; bottom: 6px; padding: 4px 8px; border-radius: 999px;
+    background: rgba(15, 41, 66, 0.8); color: #fff; font-size: 0.68rem; font-weight: 700; white-space: nowrap;
+  }
+  .cert-body { flex: 1; min-width: 0; }
+  .cert-eyebrow {
+    display: inline-block; padding: 4px 11px; border-radius: 999px;
+    background: var(--sage-soft); color: var(--sage-deep);
+    font-size: 0.8rem; font-weight: 900; letter-spacing: 0.01em;
+  }
+  .cert-body h3 { margin: 9px 0 0; font-size: 1.16rem; font-weight: 900; color: var(--navy); letter-spacing: -0.02em; line-height: 1.4; }
+  .cert-body p { margin: 7px 0 0; font-size: 0.94rem; color: #3E556B; line-height: 1.6; }
+  .cert-meta { margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+  .cert-meta li {
+    font-size: 0.84rem; font-weight: 800; color: var(--navy); background: #fff;
+    border: 1px solid var(--line); padding: 4px 10px; border-radius: 999px; line-height: 1.45;
+  }
+  .cert-meta li b { color: var(--muted); font-weight: 700; margin-right: 4px; }
+  .cert-zoom { margin-top: 12px; }
+
   /* icon / gift placeholder cards (no photo) */
   .pcard-icon { background: linear-gradient(155deg, #E9F4EF 0%, #D8EBE2 100%); flex-direction: column; gap: 8px; }
   .pcard-icon-gold { background: linear-gradient(155deg, #FBF1DD 0%, #F4E3C3 100%); }
@@ -705,6 +738,11 @@
     .test-check li { font-size: 0.88rem; }
     .test-notes li { font-size: 0.82rem; }
     .trial-compare-tip { padding: 12px 14px; font-size: 0.9rem; }
+    .cert-card { flex-direction: column; align-items: stretch; gap: 14px; padding: 14px; }
+    .cert-thumb { width: 100%; max-width: 210px; margin: 0 auto; }
+    .cert-body h3 { font-size: 1.05rem; }
+    .cert-body p { font-size: 0.9rem; }
+    .cert-zoom { width: 100%; }
     .pcard h3 { font-size: 1rem; }
     .pcard-sub { font-size: 0.82rem; }
     .price strong { font-size: 1.18rem; }
@@ -1008,6 +1046,33 @@
           </a>
         </article>
 
+      </div>
+
+      <!-- 안심 판매 · 건강기능식품 위생교육 수료 인증 -->
+      <div class="cert-card" id="cert">
+        <button class="cert-thumb" type="button" data-lightbox
+                data-img="khff_cert_masked.jpg"
+                data-title="건강기능식품 위생교육 수료증 (한국건강기능식품협회)"
+                data-caption="일반판매업 신규 법정 위생교육을 정식 이수했습니다 (2026.12.22 · 한국건강기능식품협회). 개인정보 보호를 위해 수료증 번호·QR 코드·생년월일·상세 호수는 가렸습니다.">
+          <img src="khff_cert_masked.jpg" alt="건강기능식품 위생교육 수료증 (개인정보 일부 가림)" width="990" height="1406" loading="lazy">
+          <span class="zoom-hint">🔍 크게 보기</span>
+        </button>
+        <div class="cert-body">
+          <span class="cert-eyebrow">안심 판매 · 정식 수료 인증</span>
+          <h3>건강기능식품 위생교육 수료 인증</h3>
+          <p>일반판매업 신규 법정 위생교육을 정식 이수했습니다 (2026.12.22 · 한국건강기능식품협회 · 개인정보 보호를 위해 일부 정보 가림).</p>
+          <ul class="cert-meta">
+            <li><b>업소명</b>상상마켓</li>
+            <li><b>대표자</b>김광자</li>
+            <li><b>업종</b>일반판매업</li>
+            <li><b>교육과정</b>일반판매업(신규)</li>
+            <li><b>교육일시</b>2026년 12월 22일 (2시간)</li>
+          </ul>
+          <button class="btn btn-sm btn-outline cert-zoom" type="button" data-lightbox
+                  data-img="khff_cert_masked.jpg"
+                  data-title="건강기능식품 위생교육 수료증 (한국건강기능식품협회)"
+                  data-caption="일반판매업 신규 법정 위생교육을 정식 이수했습니다 (2026.12.22 · 한국건강기능식품협회). 개인정보 보호를 위해 수료증 번호·QR 코드·생년월일·상세 호수는 가렸습니다.">수료증 크게 보기 →</button>
+        </div>
       </div>
     </div>
   </section>

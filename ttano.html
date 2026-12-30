@@ -387,6 +387,28 @@
     .trial-compare-tip strong { font-weight: 900; color: #8A4B06; }
     .trial-compare-tip b { font-weight: 900; color: #C93D09; }
 
+    /* 04 위생교육 수료 인증 */
+    .cert-strip {
+      margin-top: 16px; display: flex; gap: 16px; align-items: center;
+      padding: 14px 16px; border-radius: 16px; min-width: 0; max-width: 100%;
+      background: linear-gradient(135deg, #FFFDF8 0%, #FBF4E4 100%);
+      border: 1.5px solid #EAD9B4; box-shadow: var(--shadow);
+    }
+    .cert-strip-thumb {
+      flex: 0 0 auto; width: 92px; border: 1px solid #E2D5B9; border-radius: 10px;
+      overflow: hidden; background: #fff; display: block; box-shadow: 0 4px 12px rgba(15, 41, 66, 0.12);
+    }
+    .cert-strip-thumb img { width: 100%; height: auto; display: block; }
+    .cert-strip-body { min-width: 0; flex: 1; }
+    .cert-strip-tag {
+      display: inline-block; font-size: 11.5px; font-weight: 800; color: var(--sage-deep);
+      background: var(--sage-tint); padding: 3px 9px; border-radius: 999px;
+    }
+    .cert-strip h3 { font-size: 16px; margin: 6px 0 4px; color: var(--navy); line-height: 1.35; word-break: keep-all; }
+    .cert-strip p { font-size: 13px; color: var(--ink-muted); line-height: 1.55; word-break: keep-all; margin: 0; }
+    .cert-strip .cert-strip-meta { margin-top: 6px; font-size: 12.5px; font-weight: 700; color: var(--navy); }
+    .cert-strip-link { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 800; color: var(--sage-deep); text-decoration: underline; text-underline-offset: 3px; }
+
     /* Routine */
     .routine-box {
       background: var(--surface);
@@ -589,6 +611,8 @@
       .grid-2, .grid-3 { grid-template-columns: 1fr; }
       .trial-photo .pill { font-size: 11.5px; padding: 4px 9px; top: 8px; left: 8px; }
       .price-now { font-size: clamp(26px, 8vw, 40px); }
+      .cert-strip { gap: 12px; padding: 12px; align-items: flex-start; }
+      .cert-strip-thumb { width: 80px; }
       .routine-box { grid-template-columns: 1fr; }
       .info-row { grid-template-columns: 1fr; gap: 2px; }
       .nav-links { gap: 10px; font-size: 13px; }
@@ -885,6 +909,19 @@
             </div>
           </div>
         </div>
+      </div>
+    </div>
+
+    <div class="cert-strip">
+      <a class="cert-strip-thumb" href="khff_cert_masked.jpg" target="_blank" rel="noopener" aria-label="건강기능식품 위생교육 수료증 크게 보기">
+        <img src="khff_cert_masked.jpg" alt="건강기능식품 위생교육 수료증 (개인정보 일부 가림)" width="990" height="1406" loading="lazy" />
+      </a>
+      <div class="cert-strip-body">
+        <span class="cert-strip-tag">안심 판매 · 정식 수료 인증</span>
+        <h3>건강기능식품 위생교육 수료 인증</h3>
+        <p>일반판매업 신규 법정 위생교육을 정식 이수했습니다 (2026.12.22 · 한국건강기능식품협회 · 개인정보 보호를 위해 일부 정보 가림).</p>
+        <p class="cert-strip-meta">업소명 상상마켓 · 대표자 김광자 · 업종 일반판매업 · 교육과정 일반판매업(신규) · 교육일시 2026년 12월 22일 (2시간)</p>
+        <a class="cert-strip-link" href="khff_cert_masked.jpg" target="_blank" rel="noopener">수료증 크게 보기 →</a>
       </div>
     </div>
   </section>
