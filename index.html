@@ -947,6 +947,121 @@
     .love-missions p { font-size: 1rem; }
     .mcard-art > img.art-img { height: 78%; }
   }
+  /* ===== 2026-12-31: 블로그형 카테고리 드롭다운 메뉴 ===== */
+  :root { --header-h: 70px; }
+  .site-header .header-inner {
+    flex-direction: row; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 0 20px; min-height: var(--header-h);
+  }
+  .main-menu { display: flex; align-items: center; }
+  .menu-list { display: flex; align-items: center; gap: 2px; margin: 0; padding: 0; list-style: none; }
+  .menu-item { position: relative; }
+  .menu-link {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 10px 13px; border-radius: 999px; border: 0; background: transparent;
+    font-family: inherit; font-size: 17px; font-weight: 800; color: var(--navy); line-height: 1.25;
+    white-space: nowrap; letter-spacing: -0.01em; cursor: pointer;
+    transition: background .18s, color .18s;
+  }
+  .menu-link:hover, .menu-link:focus-visible, .menu-item:hover > .menu-link, .menu-item.open > .menu-link { background: var(--sage-soft); color: var(--sage-deep); }
+  .menu-item.is-current > .menu-link { background: var(--sage-soft); color: var(--sage-deep); }
+  .menu-link .caret { display: inline-block; font-size: 0.8em; line-height: 1; margin-top: 1px; transition: transform .18s; }
+  .menu-item.open > .menu-link .caret { transform: rotate(180deg); }
+
+  .sub-menu {
+    display: none; position: absolute; top: 100%; left: 50%; transform: translateX(-50%);
+    min-width: 290px; margin: 0; padding: 8px; z-index: 95;
+    background: #FFFDF9; border: 1.5px solid var(--line); border-radius: 18px;
+    box-shadow: 0 20px 44px rgba(15, 41, 66, 0.16);
+  }
+  .sub-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; }
+  .menu-item.has-sub:hover > .sub-menu,
+  .menu-item.open > .sub-menu { display: block; }
+  .menu-item.menu-right > .sub-menu { left: auto; right: 0; transform: none; }
+  .sub-menu li { margin: 0; padding: 0; }
+  .sub-menu a {
+    display: flex; align-items: center; gap: 8px;
+    padding: 12px 16px; border-radius: 12px;
+    font-size: 17px; font-weight: 700; color: var(--navy); line-height: 1.35; white-space: nowrap;
+  }
+  .sub-menu a:hover, .sub-menu a:focus-visible { background: var(--sage-soft); color: var(--sage-deep); }
+  .sub-menu .sub-num { color: var(--sage); font-weight: 900; font-size: 0.95em; }
+  .sub-menu .ext { margin-left: auto; padding-left: 10px; color: var(--muted); font-size: 0.85em; }
+  .menu-toggle { display: none; }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .menu-link { font-size: 16.5px; padding: 9px 9px; }
+    .sub-menu { min-width: 262px; }
+  }
+
+  @media (max-width: 768px) {
+    :root { --header-h: 64px; }
+    .site-header .header-inner { padding: 0 16px; min-height: var(--header-h); gap: 10px; }
+    .brand { min-width: 0; }
+    .brand-text { min-width: 0; }
+    .brand-text strong, .brand-text small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .menu-toggle {
+      display: inline-flex; align-items: center; gap: 9px; flex: 0 0 auto;
+      min-height: 46px; padding: 0 17px; border-radius: 999px; border: 0;
+      background: var(--navy); color: #fff; font-size: 1.06rem; font-weight: 800; letter-spacing: -0.01em;
+      box-shadow: 0 6px 14px rgba(15, 41, 66, 0.2);
+    }
+    .menu-toggle-bars { position: relative; display: inline-block; width: 18px; height: 2px; border-radius: 2px; background: currentColor; }
+    .menu-toggle-bars::before, .menu-toggle-bars::after { content: ""; position: absolute; left: 0; width: 18px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s ease; }
+    .menu-toggle-bars::before { top: -6px; }
+    .menu-toggle-bars::after { top: 6px; }
+    .site-header.menu-open .menu-toggle-bars { background: transparent; }
+    .site-header.menu-open .menu-toggle-bars::before { transform: translateY(6px) rotate(45deg); }
+    .site-header.menu-open .menu-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
+
+    .main-menu {
+      display: none; position: absolute; top: 100%; left: 0; right: 0;
+      max-height: calc(100vh - var(--header-h) - 8px); overflow-y: auto; -webkit-overflow-scrolling: touch;
+      background: #FFFDF9; border-top: 1px solid var(--line); border-bottom: 1.5px solid var(--line);
+      box-shadow: 0 24px 44px rgba(15, 41, 66, 0.2); padding: 4px 14px 16px;
+    }
+    .site-header.menu-open .main-menu { display: block; }
+    .menu-list { flex-direction: column; align-items: stretch; gap: 0; }
+    .menu-item { border-bottom: 1px solid var(--line); }
+    .menu-item:last-child { border-bottom: 0; }
+    .menu-link { width: 100%; justify-content: space-between; padding: 17px 6px; border-radius: 0; font-size: 19px; text-align: left; }
+    .menu-link:hover, .menu-link:focus-visible, .menu-item:hover > .menu-link, .menu-item.open > .menu-link, .menu-item.is-current > .menu-link { background: transparent; color: var(--sage-deep); }
+    .sub-menu {
+      display: none; position: static; transform: none; min-width: 0; width: 100%;
+      margin: 0 0 12px; padding: 6px; box-shadow: none;
+      background: var(--sage-soft); border: 1px solid #CFE3D8; border-radius: 14px;
+    }
+    .sub-menu::before { display: none; }
+    .menu-item.has-sub:hover > .sub-menu { display: none; }
+    .menu-item.has-sub.open > .sub-menu { display: block; }
+    .menu-item.menu-right > .sub-menu { right: auto; }
+    .sub-menu a { padding: 14px 14px; font-size: 18px; white-space: normal; background: #fff; margin: 4px 0; border-radius: 10px; }
+    .sub-menu li:first-child a { margin-top: 0; }
+    .sub-menu li:last-child a { margin-bottom: 0; }
+  }
+
+  /* ===== 2026-12-31: 생명사랑실천연대 바로가기 버튼 · 앵커 ===== */
+  .anchor-alias { display: block; height: 0; scroll-margin-top: calc(var(--header-h) + 18px); }
+  .love-links { margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .love-links a {
+    display: flex; align-items: center; gap: 12px;
+    padding: 16px 18px; border-radius: 16px;
+    background: #fff; border: 1.5px solid #CFE3D8; box-shadow: var(--shadow-sm);
+    font-size: 1.12rem; font-weight: 900; color: var(--navy); letter-spacing: -0.01em;
+    transition: transform .14s ease, border-color .16s ease, background .16s ease;
+  }
+  .love-links a:hover { transform: translateY(-2px); border-color: var(--sage); background: #F7FBF9; }
+  .love-links .ll-ico { flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%; background: #FFF1F2; display: inline-flex; align-items: center; justify-content: center; font-size: 1.35rem; line-height: 1; }
+  .love-links b { display: block; font-size: 1.14rem; font-weight: 900; color: var(--navy); }
+  .love-links small { display: block; margin-top: 2px; font-size: 0.86rem; font-weight: 700; color: var(--sage-deep); }
+  .love-links .ll-arrow { margin-left: auto; font-size: 1.15rem; color: var(--sage); font-weight: 900; }
+
+  @media (max-width: 768px) {
+    .love-links { grid-template-columns: 1fr; gap: 10px; }
+    .love-links a { padding: 15px 16px; }
+    .love-links b { font-size: 1.16rem; }
+    .love-links small { font-size: 0.94rem; }
+  }
 </style>
 </head>
 <body id="top">
@@ -961,13 +1076,48 @@
         <small>보험·병원·건강 통합 안내소</small>
       </span>
     </a>
-    <nav class="nav" aria-label="주요 메뉴">
-      <a href="#best">추천</a>
-      <a href="#category">카테고리</a>
-      <a href="#magazine">도담이 매거진</a>
-      <a href="#cases">실제 사례</a>
-      <a href="#lifelove">생명사랑</a>
-      <a href="#hospital">병원·상담</a>
+    <button class="menu-toggle" type="button" aria-controls="mainMenu" aria-expanded="false" aria-label="메뉴 열기">
+      <span class="menu-toggle-bars" aria-hidden="true"></span>
+      <span class="menu-toggle-label">메뉴</span>
+    </button>
+
+    <nav class="main-menu" id="mainMenu" aria-label="카테고리 메뉴">
+      <ul class="menu-list">
+        <li class="menu-item has-sub">
+          <button class="menu-link menu-sub-toggle" type="button" aria-expanded="false" aria-controls="subLife">
+            생명사랑실천연대 <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="sub-menu" id="subLife">
+            <li><a href="lifelove.html#volunteer"><span class="sub-num">1)</span> 봉사</a></li>
+            <li><a href="lifelove.html#event"><span class="sub-num">2)</span> 행사</a></li>
+            <li><a href="lifelove.html#education"><span class="sub-num">3)</span> 교육</a></li>
+          </ul>
+        </li>
+        <li class="menu-item has-sub">
+          <button class="menu-link menu-sub-toggle" type="button" aria-expanded="false" aria-controls="subInsurance">
+            보험정보 <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="sub-menu" id="subInsurance">
+            <li><a href="claim.html">보험바로청구 · 병원 안내</a></li>
+            <li><a href="caregiving.html">가족·지인 간병비 청구 (59초)</a></li>
+            <li><a href="index.html#magazine">도담이 매거진 (세율·종신보험)</a></li>
+            <li><a href="https://blog.naver.com/kwang14kr71" target="_blank" rel="noopener">「새로운도약」 블로그 <span class="ext" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </li>
+        <li class="menu-item has-sub menu-right">
+          <button class="menu-link menu-sub-toggle" type="button" aria-expanded="false" aria-controls="subProducts">
+            제품 <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="sub-menu" id="subProducts">
+            <li><a href="samneungsu.html"><span class="sub-num">1)</span> 생활용품</a></li>
+            <li><a href="ttano.html"><span class="sub-num">2)</span> 건강식품</a></li>
+            <li><a href="index.html#products"><span class="sub-num">3)</span> 일반</a></li>
+          </ul>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="index.html#contact">상담·문의</a>
+        </li>
+      </ul>
     </nav>
   </div>
 </header>
@@ -1007,6 +1157,7 @@
   </section>
 
   <!-- ============ ② 광자님 추천 베스트 + ③ 카테고리 탭 ============ -->
+  <span class="anchor-alias" id="products" aria-hidden="true"></span>
   <section class="section" id="best" aria-labelledby="bestTitle">
     <div class="container">
       <div class="sec-head">
@@ -1021,9 +1172,9 @@
       <!-- 카테고리 탭 -->
       <div class="tabs" id="category" role="tablist" aria-label="카테고리 필터">
         <button class="tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">전체</button>
-        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="ttano">땃두릅 엔:오</button>
-        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="living">생활·탈취</button>
-        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="soon">준비 중</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="life">생활용품</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="health">건강식품</button>
+        <button class="tab" type="button" role="tab" aria-selected="false" data-filter="general">일반</button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-filter="care">보장·청구·병원</button>
       </div>
       <p class="best-count" id="bestCount">전체 <strong>7</strong>개 안내</p>
@@ -1031,14 +1182,14 @@
       <div class="grid-best" id="bestGrid">
 
         <!-- 1. 땃두릅엔오 5일 체험 (26,000원 · 기본 체험) -->
-        <article class="pcard pcard-test" data-cat="ttano">
+        <article class="pcard pcard-test" data-cat="health">
           <div class="pcard-link">
             <a class="pcard-media" href="ttano.html" aria-label="땃두릅엔오 5일 체험분 기본 체험 자세히 보기">
               <img class="contain" src="ttano_trial_26k.jpg" alt="땃두릅엔오 5일 체험분 15포와 종이책 실제 사진" width="1000" height="833" loading="lazy">
               <span class="badge badge-basic">대표 추천 · 기본 체험</span>
             </a>
             <div class="pcard-body">
-              <span class="pcard-cat">땃두릅 엔:오 · 기본 구성</span>
+              <span class="pcard-cat">건강식품 · 기본 구성</span>
               <h3><a href="ttano.html">땃두릅엔오 5일 체험분 (<strong class="em15">15포</strong>) + 종이책</a></h3>
               <p class="test-sub">액상 <strong class="em15">15포</strong> + 종이책 (기본 구성) <span class="test-tag test-tag-no">패치 미포함</span></p>
               <ul class="test-check">
@@ -1063,14 +1214,14 @@
         </article>
 
         <!-- 2. 땃두릅엔오 5일 체험 + 패치 20매 1박스 (38,000원 · 패치 포함 체험) -->
-        <article class="pcard pcard-test" data-cat="ttano">
+        <article class="pcard pcard-test" data-cat="health">
           <div class="pcard-link">
             <a class="pcard-media" href="ttano.html#trial" aria-label="땃두릅엔오 5일 체험분 패치 포함 체험 자세히 보기">
               <img class="contain" src="ttano_trial_38k.jpg" alt="땃두릅엔오 15포, 패치, 비법서 종이책 실제 사진" width="1000" height="977" loading="lazy">
               <span class="badge badge-premium">패치 포함 · 프리미엄 체험</span>
             </a>
             <div class="pcard-body">
-              <span class="pcard-cat">땃두릅 엔:오 · 패치 포함</span>
+              <span class="pcard-cat">건강식품 · 패치 포함</span>
               <h3><a href="ttano.html#trial">땃두릅엔오 5일 체험분 (<strong class="em15">15포</strong>) + 패치 <strong class="em15">20매</strong> 1박스 + 종이책</a></h3>
               <p class="test-diff"><span class="diff-txt"><span class="spark" aria-hidden="true">✨</span>+12,000원에 패치 <strong class="em15">20매</strong> 1박스 추가!<span class="spark" aria-hidden="true">✨</span></span></p>
               <ul class="test-check">
@@ -1096,13 +1247,13 @@
         </article>
 
         <!-- 두 체험 카드 비교 한 줄 팁 (ttano 필터에서만 표시) -->
-        <div class="trial-compare-tip" id="trialCompare" data-cat="ttano">
+        <div class="trial-compare-tip" id="trialCompare" data-cat="health">
           <span class="tip-ico" aria-hidden="true">💡</span>
           <p><strong>차이는 딱 패치 <span class="em15">20매</span> 1박스(+12,000원)!</strong> 처음 액상만 가볍게 체험하시려면 <b>26,000원</b>, 패치까지 함께 써 보시려면 <b>38,000원</b>을 골라 주세요.</p>
         </div>
 
         <!-- 3. 준비 중 (새 상품 자리 · 빈 카드) -->
-        <article class="pcard pcard-soon" data-cat="soon">
+        <article class="pcard pcard-soon" data-cat="general">
           <div class="pcard-link">
             <span class="soon-badge">COMING SOON</span>
             <h3>준비 중</h3>
@@ -1111,14 +1262,14 @@
         </article>
 
         <!-- 4. 삼능수 자화육각수 (생활·수질 관리 · 반영구 설치형) -->
-        <article class="pcard" data-cat="living">
+        <article class="pcard" data-cat="life">
           <div class="pcard-link">
             <a class="pcard-media" href="samneungsu.html" aria-label="삼능수 자화육각수 자세히 보기">
               <img class="contain" src="samneungsu_box.jpg" alt="삼능수 자화육각수 자화용수처리기 포장 상자 실물" width="1200" height="675" loading="lazy">
               <span class="badge badge-new">생활</span>
             </a>
             <div class="pcard-body">
-              <span class="pcard-cat">생활·탈취</span>
+              <span class="pcard-cat">생활용품</span>
               <h3><a href="samneungsu.html">삼능수 자화육각수 (자화용수처리기)</a></h3>
               <p class="pcard-sub">반영구 설치형 · 생활 수질 관리</p>
               <p class="pcard-desc">주방 기름때·생선 비린내 같은 생활 냄새와 물때가 신경 쓰일 때, 집에서 직접 써 보고 남긴 생활 체험 기록을 모았어요. 한 번 설치하면 오래 쓰는 반영구 설치형입니다.</p>
@@ -1134,7 +1285,7 @@
         </article>
 
         <!-- 4. 준비 중 (새 상품 자리 · 빈 카드) -->
-        <article class="pcard pcard-soon" data-cat="soon">
+        <article class="pcard pcard-soon" data-cat="general">
           <div class="pcard-link">
             <span class="soon-badge">COMING SOON</span>
             <h3>준비 중</h3>
@@ -1480,6 +1631,24 @@
         </ul>
       </div>
 
+      <div class="love-links" aria-label="생명사랑실천연대 카테고리 바로가기">
+        <a href="lifelove.html#volunteer">
+          <span class="ll-ico" aria-hidden="true">🤲</span>
+          <span><b>1) 봉사</b><small>봉사 활동 이야기 보기</small></span>
+          <span class="ll-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="lifelove.html#event">
+          <span class="ll-ico" aria-hidden="true">🎉</span>
+          <span><b>2) 행사</b><small>행사 소식 보기</small></span>
+          <span class="ll-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="lifelove.html#education">
+          <span class="ll-ico" aria-hidden="true">📚</span>
+          <span><b>3) 교육</b><small>교육 프로그램 보기</small></span>
+          <span class="ll-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
       <p class="love-note">※ 추후 실제 지역봉사 사진과 이야기를 계속 이어 올릴 예정입니다.</p>
     </div>
   </section>
@@ -1525,6 +1694,7 @@
       </div>
 
       <!-- 상담 CTA -->
+      <span class="anchor-alias" id="contact" aria-hidden="true"></span>
       <div class="consult-band" id="consult">
         <div>
           <h3>혼자 끙끙대지 마시고, 편하게 물어보세요</h3>
@@ -1602,7 +1772,7 @@
       card.classList.toggle('is-hidden', !match);
       if (match) shown++;
     });
-    if (trialTip) trialTip.classList.toggle('is-hidden', !(filter === 'all' || filter === 'ttano'));
+    if (trialTip) trialTip.classList.toggle('is-hidden', !(filter === 'all' || filter === 'health'));
     if (countEl) {
       var label = '전체';
       tabs.forEach(function (t) { if (t.classList.contains('is-active')) label = t.textContent.trim(); });
@@ -2089,6 +2259,91 @@
     renderRegionTabs();
     renderHospitals();
     renderFaq();
+})();
+</script>
+
+<script>
+/* ---------- 상단 블로그형 카테고리 메뉴 (드롭다운 · 모바일 아코디언) ---------- */
+(function () {
+  var header = document.querySelector('.site-header');
+  if (!header) return;
+  var toggle = header.querySelector('.menu-toggle');
+  var items = Array.prototype.slice.call(header.querySelectorAll('.menu-item.has-sub'));
+  var mq = window.matchMedia('(max-width: 768px)');
+
+  function isMobile() { return mq.matches; }
+
+  function closeSub(except) {
+    items.forEach(function (li) {
+      if (li === except) return;
+      li.classList.remove('open');
+      var b = li.querySelector('.menu-sub-toggle');
+      if (b) b.setAttribute('aria-expanded', 'false');
+    });
+  }
+
+  function closeMenu() {
+    header.classList.remove('menu-open');
+    if (toggle) {
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', '메뉴 열기');
+    }
+    closeSub();
+  }
+
+  if (toggle) {
+    toggle.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !header.classList.contains('menu-open');
+      header.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+      if (!open) closeSub();
+    });
+  }
+
+  items.forEach(function (li) {
+    var btn = li.querySelector('.menu-sub-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var willOpen = !li.classList.contains('open');
+      closeSub(li);
+      li.classList.toggle('open', willOpen);
+      btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    });
+    if (window.matchMedia('(min-width: 769px)').matches) {
+      li.addEventListener('mouseenter', function () { btn.setAttribute('aria-expanded', 'true'); });
+      li.addEventListener('mouseleave', function () {
+        if (!li.classList.contains('open')) btn.setAttribute('aria-expanded', 'false');
+      });
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!header.contains(e.target)) {
+      closeSub();
+      if (header.classList.contains('menu-open')) closeMenu();
+    }
+  });
+
+  header.querySelectorAll('.main-menu a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (isMobile()) closeMenu();
+      else closeSub();
+    });
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      closeSub();
+      if (header.classList.contains('menu-open')) closeMenu();
+    }
+  });
+
+  var onChange = function () { closeMenu(); closeSub(); };
+  if (mq.addEventListener) mq.addEventListener('change', onChange);
+  else if (mq.addListener) mq.addListener(onChange);
 })();
 </script>
 
