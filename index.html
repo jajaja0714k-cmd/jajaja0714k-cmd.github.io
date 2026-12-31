@@ -68,7 +68,7 @@
     letter-spacing: -0.01em;
     word-break: keep-all;
     overflow-wrap: anywhere;
-    padding-bottom: 86px;
+    padding-bottom: calc(100px + env(safe-area-inset-bottom));
   }
 
   body.no-scroll { overflow: hidden; }
@@ -533,13 +533,14 @@
 
   /* ---------- Bottom fixed bar ---------- */
   .bottom-bar {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+    position: fixed; left: 10px; right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 90;
     display: grid; grid-template-columns: repeat(3, 1fr);
     background: rgba(255, 255, 255, 0.97);
     backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
-    border-top: 1px solid var(--line);
-    box-shadow: 0 -8px 22px rgba(15, 41, 66, 0.10);
-    padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 10px 26px rgba(15, 41, 66, 0.16);
+    padding: 6px 8px;
     gap: 6px;
   }
   .bottom-bar a {
@@ -1648,8 +1649,6 @@
           <span class="ll-arrow" aria-hidden="true">→</span>
         </a>
       </div>
-
-      <p class="love-note">※ 추후 실제 지역봉사 사진과 이야기를 계속 이어 올릴 예정입니다.</p>
     </div>
   </section>
 
