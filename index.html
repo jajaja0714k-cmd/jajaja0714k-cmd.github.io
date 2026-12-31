@@ -230,6 +230,14 @@
   }
   .tab:hover { border-color: var(--sage); color: var(--sage-deep); }
   .tab.is-active { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 6px 16px rgba(15, 41, 66, 0.2); }
+  .tab-go {
+    flex: 0 0 auto; display: inline-flex; align-items: center; gap: 5px;
+    padding: 11px 20px; border-radius: 999px;
+    background: var(--sage-soft); border: 1.5px solid #9FCBB9;
+    font-size: 1rem; font-weight: 900; color: var(--sage-deep); white-space: nowrap;
+    transition: background .16s, color .16s, border-color .16s;
+  }
+  .tab-go:hover { background: var(--sage); border-color: var(--sage); color: #fff; }
   .best-count { font-size: 0.95rem; color: var(--muted); font-weight: 600; margin: 0 2px 14px; }
   .best-count strong { color: var(--sage-deep); font-weight: 800; }
 
@@ -1177,6 +1185,7 @@
         <button class="tab" type="button" role="tab" aria-selected="false" data-filter="health">건강식품</button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-filter="general">일반</button>
         <button class="tab" type="button" role="tab" aria-selected="false" data-filter="care">보장·청구·병원</button>
+        <a class="tab-go" href="lifelove.html" aria-label="생명사랑실천연대 페이지로 이동">💚 생명사랑실천연대 →</a>
       </div>
       <p class="best-count" id="bestCount">전체 <strong>7</strong>개 안내</p>
 
