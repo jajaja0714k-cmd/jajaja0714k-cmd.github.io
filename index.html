@@ -295,11 +295,9 @@
     border: 1.5px solid #F0D5A3; border-radius: 14px;
     min-width: 0; max-width: 100%; box-sizing: border-box; overflow: hidden;
   }
-  .pmini-was { margin: 0; font-size: 0.86rem; font-weight: 600; color: var(--muted); line-height: 1.4; }
-  .pmini-was s { text-decoration-thickness: 1.5px; }
-  .pmini-now-row { margin: 2px 0 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .pmini-official { display: inline-block; margin: 0; padding: 2px 9px; border-radius: 999px; background: #EAF4EF; border: 1px solid #C6E0D2; color: #1F7A5C; font-size: 0.78rem; font-weight: 800; line-height: 1.5; white-space: nowrap; }
+  .pmini-now-row { margin: 4px 0 0; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .pmini-now { font-size: clamp(19px, 5vw, 28px); font-weight: 900; color: #C93D09; letter-spacing: -0.02em; line-height: 1.2; white-space: nowrap; max-width: 100%; }
-  .pmini-off { display: inline-block; padding: 3px 8px; border-radius: 7px; background: #E2530F; color: #fff; font-size: 0.8rem; font-weight: 800; line-height: 1.4; white-space: nowrap; }
   .pmini-alt { margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed #E9CF9E; font-size: 0.86rem; font-weight: 700; color: var(--ink); line-height: 1.5; }
   .pmini-alt s { color: var(--muted); font-weight: 600; }
   .pmini-alt strong { color: #C93D09; font-weight: 900; }
@@ -881,7 +879,7 @@
   .test-notes li { font-size: 0.96rem; line-height: 1.55; color: #3B4A59; }
   .test-note { font-size: 0.92rem; color: #4C6176; }
   .trial-compare-tip { font-size: 1.04rem; line-height: 1.6; }
-  .pmini-was { font-size: 0.95rem; }
+  .pmini-official { font-size: 0.9rem; }
   .pmini-now { font-size: clamp(28px, 8vw, 34px); }
   .pmini-alt { font-size: 0.96rem; }
   .test-actions .btn, .pcard-actions .btn { min-height: 52px; font-size: 1.06rem; padding: 13px 18px; font-weight: 800; }
@@ -902,8 +900,7 @@
     .pcard-cta { font-size: 1.02rem; }
     .pcard-actions .btn, .test-actions .btn { flex: 1 1 100%; min-height: 54px; font-size: 17.5px; padding: 15px 18px; }
     .pmini-now { font-size: clamp(28px, 8vw, 34px); }
-    .pmini-was { font-size: 15px; }
-    .pmini-off { font-size: 15px; }
+    .pmini-official { font-size: 14.5px; }
     .test-check li { font-size: 17px; line-height: 1.6; color: #1F2933; }
     .test-notes li { font-size: 15.5px; line-height: 1.55; color: #3B4A59; }
     .test-note { font-size: 15px; color: #4C6176; }
@@ -1293,8 +1290,8 @@
                 <li>종이책 1권</li>
               </ul>
               <div class="pmini-price">
-                <p class="pmini-was">정가 <s>60,000원</s></p>
-                <p class="pmini-now-row"><strong class="pmini-now">26,000원</strong><span class="pmini-off">57% 할인</span></p>
+                <p class="pmini-official">본사 공식가</p>
+                <p class="pmini-now-row"><strong class="pmini-now">26,000원</strong></p>
               </div>
               <ul class="test-notes">
                 <li>무료배송 (제주·도서산간 추가배송비 부과)</li>
@@ -1326,8 +1323,8 @@
                 <li>종이책 1권</li>
               </ul>
               <div class="pmini-price">
-                <p class="pmini-was">정가 <s>136,000원</s></p>
-                <p class="pmini-now-row"><strong class="pmini-now">38,000원</strong><span class="pmini-off">72% 할인</span></p>
+                <p class="pmini-official">본사 공식가</p>
+                <p class="pmini-now-row"><strong class="pmini-now">38,000원</strong></p>
               </div>
               <ul class="test-notes">
                 <li>무료배송 (제주·도서산간 추가배송비 부과)</li>
@@ -1827,7 +1824,7 @@
     <p class="footer-info">
       상담·문자 <strong>010-2105-7752</strong> · 매장 <strong>경기도 남양주시 경춘로 490 지금디포레 1138호</strong> (천현수 박사 관절염 연구소 본사직영 1호점)
     </p>
-    <p class="footer-note">특정 보험회사 공식 홈페이지가 아닌 개인 안내·건강 큐레이션 페이지입니다. 제품·가격·이벤트 조건은 상담 시점에 따라 달라질 수 있습니다.</p>
+    <p class="footer-note">특정 보험회사 공식 홈페이지가 아닌 개인 안내·건강 큐레이션 페이지입니다. 제품·가격·판매 조건은 공식몰 기준 및 상담 시점에 따라 달라질 수 있습니다.</p>
   </div>
 </footer>
 
