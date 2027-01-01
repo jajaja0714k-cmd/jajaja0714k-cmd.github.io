@@ -106,7 +106,8 @@
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
   .brand-text strong { font-size: 1.12rem; font-weight: 900; color: var(--navy); letter-spacing: -0.02em; }
-  .brand-text small { font-size: 0.79rem; color: var(--muted); font-weight: 700; margin-top: 2px; }
+  .brand-text small { font-size: 0.79rem; color: var(--muted); font-weight: 700; margin-top: 2px; white-space: nowrap; }
+  .brand-tel { white-space: nowrap; }
 
   .header-phone {
     display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0;
@@ -484,11 +485,12 @@
     .brand-logo { width: 40px; height: 40px; }
     .brand-text strong { font-size: 1rem; }
     .brand-text small { font-size: 0.73rem; }
+    .brand-tel { display: none; }
     .header-phone { min-height: 42px; padding: 0 13px; font-size: 0.94rem; }
     .header-phone .ico { display: none; }
 
     .tabbar-inner { justify-content: flex-start; gap: 0; padding: 0 6px; }
-    .tabbar a { padding: 12px 13px 10px; font-size: 0.98rem; }
+    .tabbar a { padding: 12px 11px 10px; font-size: 0.95rem; }
 
     .hero { padding: 26px 0 22px; }
     .hero-inner {
@@ -580,7 +582,7 @@
       <img class="brand-logo" src="badge.png" alt="우리동네 병원안내, 보험바로청구 배지" width="46" height="46">
       <span class="brand-text">
         <strong>김광자 보험·병원 안내관</strong>
-        <small>보험바로청구 · 010-2105-7752</small>
+        <small>보험바로청구<span class="brand-tel"> · 010-2105-7752</span></small>
       </span>
     </a>
     <a class="header-phone" href="tel:01021057752" aria-label="010-2105-7752로 전화하기">
@@ -653,12 +655,12 @@
     </div>
   </section>
 
-  <!-- ============ ③ 핵심 안내 — 김광자 일상 케어 3가지 ============ -->
+  <!-- ============ ③ 핵심 안내 — 일상 케어 2가지 ============ -->
   <section class="section section-white" id="care" aria-labelledby="careTitle">
     <div class="container">
       <div class="section-head">
-        <span class="sec-eyebrow">일상 케어 3가지</span>
-        <h2 class="sec-title" id="careTitle">건강 코칭·식단·운동, 함께하는 세 분</h2>
+        <span class="sec-eyebrow">일상 케어 2가지</span>
+        <h2 class="sec-title" id="careTitle">건강 코칭·식단, 함께하는 두 분</h2>
         <p class="sec-sub">어르신 눈높이에 맞춰 하나씩 짚어 드립니다.</p>
       </div>
 
@@ -684,17 +686,6 @@
             </div>
           </div>
           <p class="care-desc">어르신과 가족의 일상에 맞는 따뜻한 식단·영양·요리 방향을 눈높이에 맞춰 쉽게 안내합니다.</p>
-          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>상세 연락처와 전용 안내 페이지는 확인되는 대로 바로 연결됩니다.</span></p>
-        </li>
-        <li class="care-card c3">
-          <div class="care-head">
-            <span class="care-num" aria-hidden="true">3</span>
-            <div class="care-title">
-              <h3>건강한 생활습관 · 운동 코칭</h3>
-              <span class="care-owner">한영운 코치</span>
-            </div>
-          </div>
-          <p class="care-desc">25년 태권도 지도자·시니어 건강 코치 경험을 바탕으로, 무리 없는 생활체조와 건강한 습관을 안내합니다.</p>
           <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>상세 연락처와 전용 안내 페이지는 확인되는 대로 바로 연결됩니다.</span></p>
         </li>
       </ol>
