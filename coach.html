@@ -12,18 +12,21 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 
-<!-- OpenGraph -->
+<!-- OpenGraph (카카오톡·문자 공유 미리보기 카드) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="김광자 보험·병원 안내관">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://jajaja0714.store/coach.html">
-<meta property="og:title" content="김광자 보험·병원·생활 안내관">
-<meta property="og:description" content="11년차 경력 · 보험계약이 아닌 솔직하고 쉬운 안내. 전화 상담 010-2105-7752">
-<meta property="og:image" content="https://jajaja0714.store/badge.png">
-<meta property="og:image:alt" content="우리동네 병원안내, 보험바로청구 배지">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="김광자 보험·병원·생활 안내관">
-<meta name="twitter:description" content="11년차 경력 · 보험계약이 아닌 솔직하고 쉬운 안내. 전화 상담 010-2105-7752">
+<meta property="og:title" content="2027 정미년, 김광자 보험·병원·생활 안내관">
+<meta property="og:description" content="11년차 경력 · 보험계약이 아닌 솔직한 안내 · 병원 32곳·간병비 청구·세율표·상식 사례 한눈에 보기">
+<meta property="og:image" content="https://jajaja0714.store/newyear_2027_poster.jpg?v=3">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:alt" content="2027 정미년 새해 인사 — 안녕하세요, 김광자입니다.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2027 정미년, 김광자 보험·병원·생활 안내관">
+<meta name="twitter:description" content="11년차 경력 · 보험계약이 아닌 솔직한 안내 · 병원 32곳·간병비 청구·세율표·상식 사례 한눈에 보기">
+<meta name="twitter:image" content="https://jajaja0714.store/newyear_2027_poster.jpg?v=3">
 
 <style>
   :root {
@@ -44,7 +47,7 @@
     --shadow: 0 10px 30px rgba(15, 41, 66, 0.08);
     --shadow-sm: 0 4px 14px rgba(15, 41, 66, 0.06);
     --radius: 22px;
-    --header-h: 72px;
+    --top-h: 128px;
   }
 
   * { box-sizing: border-box; }
@@ -61,7 +64,7 @@
     letter-spacing: -0.01em;
     word-break: keep-all;
     overflow-wrap: anywhere;
-    padding-bottom: calc(108px + env(safe-area-inset-bottom));
+    padding-bottom: calc(104px + env(safe-area-inset-bottom));
   }
   body.no-scroll { overflow: hidden; }
 
@@ -69,7 +72,7 @@
   a { color: inherit; text-decoration: none; }
   button { font: inherit; cursor: pointer; color: inherit; }
   ul, ol { margin: 0; padding: 0; list-style: none; }
-  section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+  [id] { scroll-margin-top: calc(var(--top-h) + 12px); }
 
   .container { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
 
@@ -81,40 +84,60 @@
 
   :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 8px; }
 
-  /* ---------- Header ---------- */
+  /* ---------- Header + 가로 바로가기 탭 바 ---------- */
   .site-header {
     position: sticky; top: 0; z-index: 80;
     background: rgba(255, 253, 249, 0.97);
     backdrop-filter: saturate(1.4) blur(12px);
     -webkit-backdrop-filter: saturate(1.4) blur(12px);
     border-bottom: 1px solid var(--line);
+    box-shadow: 0 4px 16px rgba(15, 41, 66, 0.05);
   }
   .header-inner {
-    max-width: 1120px; margin: 0 auto; padding: 10px 20px;
-    min-height: var(--header-h);
+    max-width: 1120px; margin: 0 auto; padding: 8px 20px;
+    min-height: 72px;
     display: flex; align-items: center; justify-content: space-between; gap: 14px;
   }
   .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
   .brand-logo {
-    width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+    width: 46px; height: 46px; border-radius: 50%; flex-shrink: 0;
     border: 2px solid #EBDCB9; background: #fff; object-fit: cover;
     box-shadow: var(--shadow-sm);
   }
   .brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
-  .brand-text strong { font-size: 1.16rem; font-weight: 900; color: var(--navy); letter-spacing: -0.02em; }
-  .brand-text small { font-size: 0.8rem; color: var(--muted); font-weight: 700; margin-top: 2px; }
+  .brand-text strong { font-size: 1.12rem; font-weight: 900; color: var(--navy); letter-spacing: -0.02em; }
+  .brand-text small { font-size: 0.79rem; color: var(--muted); font-weight: 700; margin-top: 2px; }
 
   .header-phone {
     display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0;
-    min-height: 48px; padding: 0 20px; border-radius: 999px;
+    min-height: 46px; padding: 0 18px; border-radius: 999px;
     background: var(--navy); color: #fff;
-    font-size: 1.05rem; font-weight: 800; letter-spacing: 0.01em;
+    font-size: 1.02rem; font-weight: 800; letter-spacing: 0.01em;
     box-shadow: 0 8px 18px rgba(15, 41, 66, 0.2);
     transition: background .18s ease;
     white-space: nowrap;
   }
   .header-phone:hover { background: var(--navy-2); }
-  .header-phone .ico { font-size: 1.1rem; line-height: 1; }
+  .header-phone .ico { font-size: 1.05rem; line-height: 1; }
+
+  .tabbar { border-top: 1px solid var(--line); }
+  .tabbar-inner {
+    max-width: 1120px; margin: 0 auto; padding: 0 12px;
+    display: flex; align-items: stretch; justify-content: center; gap: 4px;
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .tabbar-inner::-webkit-scrollbar { display: none; }
+  .tabbar a {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center;
+    padding: 13px 15px 11px;
+    font-size: 1.04rem; font-weight: 800; color: var(--navy);
+    white-space: nowrap; letter-spacing: -0.01em;
+    border-bottom: 3px solid transparent;
+    transition: color .15s ease, border-color .15s ease, background .15s ease;
+  }
+  .tabbar a:hover, .tabbar a:focus-visible { color: var(--sage-deep); border-bottom-color: var(--sage); background: rgba(230, 242, 236, 0.5); }
 
   /* ---------- Buttons ---------- */
   .btn {
@@ -131,15 +154,11 @@
   .btn-sage:hover { background: var(--sage-deep); }
   .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
   .btn-outline:hover { background: var(--sage-soft); border-color: var(--sage); color: var(--sage-deep); }
-  .btn-gold { background: #F6CE79; color: var(--navy); box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22); }
-  .btn-gold:hover { background: #F9D891; }
-  .btn-ghost-light { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.75); }
-  .btn-ghost-light:hover { background: rgba(255, 255, 255, 0.12); }
 
   /* ---------- Hero ---------- */
   .hero {
     position: relative;
-    padding: 46px 0 34px;
+    padding: 44px 0 34px;
     background:
       radial-gradient(720px 340px at 8% 0%, rgba(200, 138, 43, 0.11), transparent 70%),
       radial-gradient(680px 380px at 96% 96%, rgba(31, 122, 92, 0.10), transparent 72%),
@@ -170,12 +189,13 @@
     font-size: clamp(2.05rem, 4.9vw, 3.3rem);
     font-weight: 900; letter-spacing: -0.035em; line-height: 1.22;
     color: var(--navy);
-    text-wrap: balance;
   }
+  .hero h1 .h1-name { display: block; }
+  .hero h1 .h1-role { display: block; margin-top: 6px; font-size: 0.8em; letter-spacing: -0.03em; }
   .hero h1 .hl {
     color: var(--sage-deep);
     background: linear-gradient(transparent 72%, rgba(200, 138, 43, 0.24) 72%);
-    padding: 0 2px;
+    padding: 0 2px; white-space: nowrap;
   }
   .hero-sub {
     margin: 18px 0 0;
@@ -221,9 +241,9 @@
   .trust-label { display: block; margin-top: 8px; font-size: 0.98rem; font-weight: 700; color: var(--muted); line-height: 1.5; }
 
   /* ---------- Sections ---------- */
-  .section { padding: 66px 0; }
+  .section { padding: 62px 0; }
   .section-white { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .section-head { max-width: 760px; margin: 0 auto 38px; text-align: center; }
+  .section-head { max-width: 760px; margin: 0 auto 34px; text-align: center; }
   .sec-eyebrow {
     display: inline-block; padding: 7px 16px; border-radius: 999px;
     background: var(--sage-soft); color: var(--sage-deep);
@@ -232,22 +252,42 @@
   .sec-title { margin: 16px 0 0; font-size: clamp(1.7rem, 3.6vw, 2.35rem); font-weight: 900; letter-spacing: -0.03em; line-height: 1.3; color: var(--navy); }
   .sec-sub { margin: 14px 0 0; font-size: 1.08rem; color: var(--muted); font-weight: 600; line-height: 1.7; }
 
-  /* ---------- Care cards ---------- */
-  .care-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  /* ---------- Care cards (번호 배지 + 점선 + ✓ 요약) ---------- */
+  .care-list { display: flex; flex-direction: column; gap: 16px; max-width: 900px; margin: 0 auto; }
   .care-card {
-    position: relative; overflow: hidden;
-    background: var(--bg); border: 1.5px solid var(--line); border-radius: var(--radius);
-    padding: 34px 26px 30px; box-shadow: var(--shadow-sm);
+    background: #fff; border: 1.5px solid var(--line); border-radius: 24px;
+    padding: 28px 30px 26px; box-shadow: var(--shadow-sm);
   }
-  .care-card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: linear-gradient(90deg, var(--sage), var(--gold)); }
+  .care-head { display: flex; align-items: center; gap: 16px; }
   .care-num {
+    flex-shrink: 0; width: 56px; height: 56px; border-radius: 50%;
     display: inline-flex; align-items: center; justify-content: center;
-    width: 56px; height: 56px; border-radius: 18px;
-    background: var(--navy); color: #fff; font-size: 1.16rem; font-weight: 900; letter-spacing: 0.02em;
-    box-shadow: 0 8px 16px rgba(15, 41, 66, 0.16);
+    background: var(--sage); color: #fff;
+    font-size: 1.5rem; font-weight: 900; line-height: 1;
+    box-shadow: 0 6px 14px rgba(31, 122, 92, 0.25);
   }
-  .care-card h3 { margin: 20px 0 10px; font-size: clamp(1.24rem, 2.1vw, 1.46rem); font-weight: 900; color: var(--navy); line-height: 1.38; letter-spacing: -0.02em; }
-  .care-card p { margin: 0; font-size: 1.05rem; line-height: 1.75; color: #33485C; }
+  .care-card.c2 .care-num { background: var(--gold); box-shadow: 0 6px 14px rgba(200, 138, 43, 0.25); }
+  .care-card.c3 .care-num { background: var(--navy); box-shadow: 0 6px 14px rgba(15, 41, 66, 0.22); }
+  .care-head h3 {
+    margin: 0; font-size: clamp(1.28rem, 2.4vw, 1.6rem); font-weight: 900;
+    color: var(--navy); line-height: 1.36; letter-spacing: -0.025em;
+  }
+  .care-desc { margin: 18px 0 0; font-size: clamp(1.06rem, 1.9vw, 1.18rem); line-height: 1.78; color: #33485C; }
+  .care-check {
+    margin: 20px 0 0; padding-top: 18px;
+    border-top: 1.5px dashed #D8CBB4;
+    display: flex; align-items: flex-start; gap: 11px;
+    font-size: clamp(1.06rem, 1.9vw, 1.18rem); font-weight: 800; line-height: 1.6;
+    color: var(--sage-deep);
+  }
+  .care-card.c2 .care-check { color: var(--gold-deep); }
+  .care-card.c3 .care-check { color: var(--navy-2); }
+  .care-check .chk {
+    flex-shrink: 0; width: 28px; height: 28px; margin-top: 3px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    border: 2px solid currentColor; font-size: 0.86rem; font-weight: 900; line-height: 1;
+  }
+  .care-note { max-width: 900px; margin: 18px auto 0; font-size: 1rem; font-weight: 600; color: var(--muted); line-height: 1.65; }
 
   /* ---------- Note cards (자료실) ---------- */
   .notes { background: linear-gradient(180deg, #FAF7F2 0%, #F6F0E5 100%); }
@@ -288,6 +328,7 @@
   .note-cta { margin-top: auto; padding-top: 14px; font-size: 1.06rem; font-weight: 900; color: var(--sage-deep); }
   .note-card.wide { grid-column: 1 / -1; flex-direction: row; align-items: stretch; }
   .note-card.wide .note-thumb { width: 42%; flex-shrink: 0; aspect-ratio: auto; min-height: 240px; }
+  .note-card.wide .note-cta { margin-top: 14px; }
   .note-card.wide .note-body { justify-content: center; padding: 30px 34px; }
   .note-card.wide .note-body h3 { font-size: clamp(1.4rem, 2.4vw, 1.72rem); }
 
@@ -304,39 +345,31 @@
   .step:nth-child(2) .step-badge { background: var(--gold); }
   .step:nth-child(3) .step-badge { background: var(--navy); }
   .step h3 { margin: 16px 0 0; font-size: clamp(1.2rem, 2vw, 1.4rem); font-weight: 900; color: var(--navy); line-height: 1.45; letter-spacing: -0.02em; }
-  .steps-arrow { display: none; }
 
-  /* ---------- Consult ---------- */
-  .consult { padding: 20px 0 70px; }
+  /* ---------- Consult (따뜻한 베이지 직통 상담 박스) ---------- */
+  .consult { padding: 14px 0 66px; }
   .consult-panel {
-    position: relative; overflow: hidden;
-    max-width: 880px; margin: 0 auto; padding: 48px 26px 44px;
-    text-align: center; border-radius: 32px;
-    background: linear-gradient(158deg, #143453 0%, #0F2942 55%, #0A2137 100%);
-    color: #fff;
-    box-shadow: 0 24px 50px rgba(15, 41, 66, 0.26);
+    max-width: 900px; margin: 0 auto; padding: 46px 26px 42px;
+    text-align: center; border-radius: 28px;
+    background: linear-gradient(172deg, #FBF2E2 0%, #F4E6CF 100%);
+    border: 1.5px solid #E6D3B0;
+    box-shadow: 0 14px 34px rgba(15, 41, 66, 0.08);
   }
-  .consult-panel::before {
-    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px;
-    background: linear-gradient(90deg, var(--sage) 0%, var(--gold) 55%, #E8A85A 100%);
+  .consult-lead {
+    margin: 0; font-size: clamp(1.24rem, 2.8vw, 1.66rem); font-weight: 800;
+    line-height: 1.55; color: #6B4712; letter-spacing: -0.02em;
   }
-  .consult-badge {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 8px 20px; border-radius: 999px;
-    background: rgba(246, 206, 121, 0.16); border: 1.5px solid rgba(246, 206, 121, 0.6);
-    color: #F9D891; font-size: 1rem; font-weight: 800; letter-spacing: 0.03em;
+  .consult-lead strong {
+    display: block; margin-top: 6px;
+    font-size: clamp(1.55rem, 3.8vw, 2.15rem); font-weight: 900; color: var(--navy);
+    letter-spacing: -0.02em; line-height: 1.3; white-space: nowrap;
   }
-  .consult-title { margin: 18px 0 0; font-size: clamp(1.55rem, 3.4vw, 2.2rem); font-weight: 900; letter-spacing: -0.03em; color: #fff; line-height: 1.35; }
-  .consult-phone {
-    display: inline-block; margin: 14px 0 0;
-    font-size: clamp(2.15rem, 6.4vw, 3.5rem); font-weight: 900; letter-spacing: 0.005em;
-    color: #FFDD99; line-height: 1.2;
-    text-decoration: underline; text-decoration-color: rgba(255, 221, 153, 0.4); text-underline-offset: 10px;
-  }
-  .consult-phone:hover { color: #fff; }
-  .consult-cta { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-  .consult-cta .btn { min-width: 220px; }
-  .consult-note { margin: 24px 0 0; font-size: 1.04rem; font-weight: 600; color: #B9CBDC; line-height: 1.65; }
+  .consult-cta { display: flex; flex-direction: column; gap: 14px; max-width: 560px; margin: 30px auto 0; }
+  .consult-cta .btn { width: 100%; min-height: 68px; font-size: 1.26rem; border-radius: 18px; }
+  .btn-call { background: var(--sage); color: #fff; box-shadow: 0 10px 22px rgba(31, 122, 92, 0.26); }
+  .btn-call:hover { background: var(--sage-deep); }
+  .btn-sms { background: #fff; color: var(--navy); border-color: var(--navy); }
+  .btn-sms:hover { background: var(--sage-soft); border-color: var(--sage); color: var(--sage-deep); }
 
   /* ---------- FAQ ---------- */
   .faq { max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
@@ -381,27 +414,28 @@
   .footer-links a:hover { color: #fff; }
   .footer-copy { margin: 16px 0 0; font-size: 0.86rem; color: #7E94A9; }
 
-  /* ---------- Bottom fixed bar ---------- */
+  /* ---------- Bottom fixed dual bar ---------- */
   .bottom-bar {
     position: fixed; left: 10px; right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 90;
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+    display: grid; grid-template-columns: 1.65fr 1fr; gap: 8px;
     background: rgba(255, 255, 255, 0.97);
     backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
     border: 1px solid var(--line); border-radius: 20px;
     box-shadow: 0 10px 26px rgba(15, 41, 66, 0.16);
-    padding: 6px 8px;
+    padding: 6px;
   }
   .bottom-bar a {
-    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-    min-height: 58px; border-radius: 13px;
-    font-size: 0.94rem; font-weight: 800; color: var(--navy); line-height: 1.2;
-    transition: filter .15s ease;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    min-height: 58px; padding: 0 10px; border-radius: 14px;
+    font-size: clamp(1rem, 3.1vw, 1.1rem); font-weight: 900; letter-spacing: -0.02em;
+    line-height: 1.2; white-space: nowrap;
+    transition: filter .15s ease, background .15s ease;
   }
-  .bottom-bar a .ico { font-size: 1.3rem; line-height: 1; }
-  .bottom-bar a:nth-child(1) { background: var(--navy); color: #fff; }
-  .bottom-bar a:nth-child(2) { background: var(--sage); color: #fff; }
-  .bottom-bar a:nth-child(3) { background: var(--gold-soft); color: var(--gold-deep); border: 1px solid #EDDCBC; }
-  .bottom-bar a:hover { filter: brightness(1.06); }
+  .bottom-bar a .ico { font-size: 1.12rem; line-height: 1; }
+  .bottom-bar .bar-main { background: var(--sage); color: #fff; box-shadow: 0 6px 14px rgba(31, 122, 92, 0.24); }
+  .bottom-bar .bar-call { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+  .bottom-bar a:hover { filter: brightness(1.05); }
+  .bottom-bar .bar-call:hover { background: var(--sage-soft); filter: none; }
 
   /* ---------- Lightbox ---------- */
   .modal { position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 16px; }
@@ -424,43 +458,52 @@
 
   /* ---------- Responsive ---------- */
   @media (max-width: 860px) {
+    :root { --top-h: 116px; }
     body { font-size: 17px; }
-    .header-inner { min-height: 64px; padding: 8px 16px; }
-    .brand-logo { width: 42px; height: 42px; }
-    .brand-text strong { font-size: 1.02rem; }
-    .brand-text small { font-size: 0.74rem; }
-    .header-phone { min-height: 44px; padding: 0 14px; font-size: 0.96rem; }
+    .header-inner { min-height: 62px; padding: 8px 16px; }
+    .brand-logo { width: 40px; height: 40px; }
+    .brand-text strong { font-size: 1rem; }
+    .brand-text small { font-size: 0.73rem; }
+    .header-phone { min-height: 42px; padding: 0 13px; font-size: 0.94rem; }
     .header-phone .ico { display: none; }
 
-    .hero { padding: 30px 0 22px; }
+    .tabbar-inner { justify-content: flex-start; gap: 0; padding: 0 6px; }
+    .tabbar a { padding: 12px 13px 10px; font-size: 0.98rem; }
+
+    .hero { padding: 26px 0 22px; }
     .hero-inner {
       grid-template-columns: minmax(0, 1fr);
       grid-template-areas: "copy" "media" "cta";
-      row-gap: 24px; text-align: center;
+      row-gap: 22px; text-align: center;
     }
-    .hero-badge { font-size: 0.92rem; padding: 8px 16px; }
-    .hero h1 { margin-top: 16px; font-size: clamp(1.95rem, 8.4vw, 2.55rem); }
-    .hero-sub { margin-top: 14px; font-size: 1.07rem; }
-    .video-frame { width: min(100%, 300px); }
-    .video-note { margin-top: 14px; font-size: 0.93rem; }
+    .hero-badge { font-size: 0.9rem; padding: 8px 15px; }
+    .hero h1 { margin-top: 14px; font-size: clamp(1.95rem, 8.6vw, 2.5rem); }
+    .hero h1 .h1-role { font-size: 0.76em; }
+    .hero-sub { margin-top: 12px; font-size: 1.04rem; }
+    .video-frame { width: min(100%, 292px); }
+    .video-note { margin-top: 12px; font-size: 0.92rem; }
     .hero-cta { max-width: none; margin: 0 auto; gap: 12px; }
-    .btn-xl { min-height: 64px; font-size: 1.16rem; }
+    .btn-xl { min-height: 62px; font-size: 1.14rem; }
 
-    .trust { padding: 22px 0 0; }
+    .trust { padding: 20px 0 0; }
     .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .trust-card { padding: 20px 8px 16px; border-radius: 16px; }
     .trust-key { font-size: 1.3rem; }
     .trust-label { font-size: 0.9rem; margin-top: 6px; }
 
-    .section { padding: 46px 0; }
-    .section-head { margin-bottom: 28px; }
+    .section { padding: 42px 0; }
+    .section-head { margin-bottom: 24px; }
     .sec-sub { font-size: 1rem; }
 
-    .care-grid { grid-template-columns: 1fr; gap: 14px; }
-    .care-card { padding: 28px 20px 24px; }
-    .care-num { width: 50px; height: 50px; border-radius: 15px; font-size: 1.06rem; }
-    .care-card h3 { margin: 16px 0 8px; }
-    .care-card p { font-size: 1rem; }
+    .care-list { gap: 14px; }
+    .care-card { padding: 22px 18px 20px; border-radius: 22px; }
+    .care-head { gap: 13px; }
+    .care-num { width: 48px; height: 48px; font-size: 1.28rem; }
+    .care-head h3 { font-size: 1.22rem; }
+    .care-desc { margin-top: 14px; font-size: 1.02rem; line-height: 1.72; }
+    .care-check { margin-top: 16px; padding-top: 15px; gap: 9px; font-size: 1.02rem; }
+    .care-check .chk { width: 25px; height: 25px; font-size: 0.78rem; margin-top: 2px; }
+    .care-note { font-size: 0.94rem; margin-top: 14px; }
 
     .notes-ico { width: 72px; height: 72px; }
     .note-grid { grid-template-columns: 1fr; gap: 14px; }
@@ -471,11 +514,13 @@
     .note-card.wide .note-body { padding: 18px 18px 20px; }
 
     .steps { grid-template-columns: 1fr; gap: 12px; }
-    .step { padding: 24px 20px 22px; }
+    .step { padding: 22px 20px 20px; }
 
-    .consult { padding: 8px 0 48px; }
-    .consult-panel { padding: 38px 18px 34px; border-radius: 26px; }
-    .consult-cta .btn { width: 100%; min-width: 0; }
+    .consult { padding: 6px 0 44px; }
+    .consult-panel { padding: 34px 16px 30px; border-radius: 24px; }
+    .consult-lead strong { white-space: normal; }
+    .consult-cta { margin-top: 24px; gap: 12px; }
+    .consult-cta .btn { min-height: 62px; font-size: 1.16rem; }
 
     .faq summary { padding: 18px 58px 18px 16px; }
     .faq summary::after { right: 14px; width: 34px; height: 34px; font-size: 1.35rem; }
@@ -487,16 +532,17 @@
 
   @media (min-width: 861px) {
     .bottom-bar {
-      left: 50%; right: auto; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom));
-      width: min(560px, calc(100% - 40px));
+      left: 50%; right: auto; transform: translateX(-50%); bottom: 18px;
+      width: min(600px, calc(100% - 40px));
     }
-    body { padding-bottom: 96px; }
-    .site-footer { padding-bottom: 108px; }
+    body { padding-bottom: 30px; }
+    .site-footer { padding-bottom: 104px; }
   }
 
   @media (max-width: 400px) {
     .brand-text small { display: none; }
-    .brand-text strong { font-size: 0.98rem; }
+    .brand-text strong { font-size: 0.96rem; }
+    .header-phone { padding: 0 11px; font-size: 0.9rem; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -508,11 +554,11 @@
 <body>
 <a class="skip-link" href="#main">본문으로 바로가기</a>
 
-<!-- ============ 상단 고정 바 ============ -->
+<!-- ============ 상단 고정 바 + 가로 바로가기 탭 바 ============ -->
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="#top" aria-label="김광자 보험·병원 안내관 맨 위로">
-      <img class="brand-logo" src="badge.png" alt="우리동네 병원안내, 보험바로청구 배지" width="48" height="48">
+      <img class="brand-logo" src="badge.png" alt="우리동네 병원안내, 보험바로청구 배지" width="46" height="46">
       <span class="brand-text">
         <strong>김광자 보험·병원 안내관</strong>
         <small>보험바로청구 · 010-2105-7752</small>
@@ -522,6 +568,15 @@
       <span class="ico" aria-hidden="true">📞</span>010-2105-7752
     </a>
   </div>
+  <nav class="tabbar" aria-label="페이지 바로가기">
+    <div class="tabbar-inner">
+      <a href="#care">핵심 안내</a>
+      <a href="#notes">보험·상식·사례</a>
+      <a href="#tax">세율표</a>
+      <a href="#faq">자주 묻는 질문</a>
+      <a href="#contact">상담 센터</a>
+    </div>
+  </nav>
 </header>
 
 <main id="main">
@@ -533,7 +588,7 @@
       <div class="hero-inner">
         <div class="hero-copy">
           <span class="hero-badge">2027 정미년 · 김광자 전용 안내관</span>
-          <h1 id="heroTitle">김광자 <span class="hl">보험·병원·생활</span> 안내관</h1>
+          <h1 id="heroTitle"><span class="h1-name">김광자</span> <span class="h1-role"><span class="hl">보험·병원·생활</span> 안내관</span></h1>
           <p class="hero-sub">11년차 경력 <span class="dot" aria-hidden="true">·</span> 보험계약이 아닌 솔직하고 쉬운 안내</p>
         </div>
 
@@ -579,7 +634,7 @@
     </div>
   </section>
 
-  <!-- ============ ③ 김광자 일상 케어 3가지 ============ -->
+  <!-- ============ ③ 핵심 안내 — 김광자 일상 케어 3가지 ============ -->
   <section class="section section-white" id="care" aria-labelledby="careTitle">
     <div class="container">
       <div class="section-head">
@@ -588,27 +643,37 @@
         <p class="sec-sub">서류 앞에서 망설이지 않도록, 어르신 눈높이에 맞춰 하나씩 짚어 드립니다.</p>
       </div>
 
-      <div class="care-grid">
-        <article class="care-card">
-          <span class="care-num" aria-hidden="true">01</span>
-          <h3>병원 후 보험·간병비 청구 절차 도움</h3>
-          <p>서류 준비부터 접수 절차까지 어르신 눈높이로 차근차근 안내</p>
-        </article>
-        <article class="care-card">
-          <span class="care-num" aria-hidden="true">02</span>
-          <h3>우리동네 병원 32곳·준비 서류 체크</h3>
-          <p>헷갈리는 청구 서류를 체크리스트로 쉽게 확인</p>
-        </article>
-        <article class="care-card">
-          <span class="care-num" aria-hidden="true">03</span>
-          <h3>어르신도 쉬운 세율·보험 상식 풀이</h3>
-          <p>2026 주요 세율표·종신보험 비용처리 등 꼭 알아야 할 기준 정리</p>
-        </article>
-      </div>
+      <ol class="care-list">
+        <li class="care-card c1">
+          <div class="care-head">
+            <span class="care-num" aria-hidden="true">1</span>
+            <h3>병원 후 보험·간병비 청구 절차 도움</h3>
+          </div>
+          <p class="care-desc">서류 준비부터 접수 절차까지 어르신 눈높이로 차근차근 안내해 드립니다.</p>
+          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>필요 서류 확인과 청구 접수 절차를 함께 안내해 드립니다.</span></p>
+        </li>
+        <li class="care-card c2">
+          <div class="care-head">
+            <span class="care-num" aria-hidden="true">2</span>
+            <h3>우리동네 병원 32곳·서류 체크 안내</h3>
+          </div>
+          <p class="care-desc">헷갈리는 청구 서류를 체크리스트로 쉽게 확인하실 수 있도록 정리했습니다.</p>
+          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>구리·남양주 병원 정보와 청구 서류를 한눈에 확인하실 수 있습니다.</span></p>
+        </li>
+        <li class="care-card c3">
+          <div class="care-head">
+            <span class="care-num" aria-hidden="true">3</span>
+            <h3>어르신도 쉬운 보험 상식·세율·사례 풀이</h3>
+          </div>
+          <p class="care-desc">2026 주요 세율표와 종신보험 비용처리 등 꼭 알아야 할 기준을 정리했습니다.</p>
+          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>2026 주요 세율표·종신보험 기준·실제 사례를 큰 글씨로 정리했습니다.</span></p>
+        </li>
+      </ol>
+      <p class="care-note">※ 보험금 지급 여부와 금액은 보험사 약관 및 심사 기준에 따라 결정됩니다.</p>
     </div>
   </section>
 
-  <!-- ============ ④ 시그니처 자료실 — 도담이의 쉬운 보험·생활 노트 ============ -->
+  <!-- ============ ④ 보험·상식·사례 — 도담이의 쉬운 보험·생활 노트 ============ -->
   <section class="section notes" id="notes" aria-labelledby="notesTitle">
     <div class="container">
       <div class="section-head notes-head">
@@ -646,7 +711,7 @@
         </a>
 
         <!-- 3 -->
-        <button class="note-card" type="button" data-lightbox
+        <button class="note-card" type="button" id="tax" data-lightbox
           data-img="tax_rates_2026.jpg"
           data-title="2026년 한눈에 보는 주요 세율표"
           data-caption="종합소득세 · 법인세 · 상속·증여세 · 지역가입자 건강보험료를 한 장으로 정리한 큰 글씨 표입니다. 실제 세금·건보료는 공제·감면·재산 규모에 따라 달라지므로 정확한 계산은 담당 세무사와 확인하세요."
@@ -722,24 +787,21 @@
     </div>
   </section>
 
-  <!-- ============ ⑥ 직통 상담센터 ============ -->
-  <section class="consult" id="consult" aria-labelledby="consultTitle">
+  <!-- ============ ⑥ 직통 상담 박스 ============ -->
+  <section class="consult" id="contact" aria-labelledby="contactTitle">
     <div class="container">
       <div class="consult-panel">
-        <span class="consult-badge">직통 상담센터</span>
-        <h2 class="consult-title" id="consultTitle">궁금한 점, 편하게 전화 주세요</h2>
-        <a class="consult-phone" href="tel:01021057752" aria-label="010-2105-7752로 바로 전화하기">010-2105-7752</a>
+        <h2 class="consult-lead" id="contactTitle"><span>전화 한 통으로 편하게 여쭤보세요 ·</span> <strong>김광자 010-2105-7752</strong></h2>
         <div class="consult-cta">
-          <a class="btn btn-xl btn-gold" href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>바로 전화하기</a>
-          <a class="btn btn-xl btn-ghost-light" href="sms:01021057752"><span class="ico" aria-hidden="true">💬</span>문자 남기기</a>
+          <a class="btn btn-call" href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
+          <a class="btn btn-sms" href="sms:01021057752"><span class="ico" aria-hidden="true">💬</span>문자 문의</a>
         </div>
-        <p class="consult-note">전화가 어려우시면 문자로 남겨 주셔도 좋습니다. 확인하는 대로 직접 답변드리겠습니다.</p>
       </div>
     </div>
   </section>
 
   <!-- ============ ⑦ 자주 묻는 질문 ============ -->
-  <section class="section" id="faq" aria-labelledby="faqTitle" style="padding-top: 10px;">
+  <section class="section" id="faq" aria-labelledby="faqTitle" style="padding-top: 8px;">
     <div class="container">
       <div class="section-head">
         <span class="sec-eyebrow">자주 묻는 질문</span>
@@ -785,11 +847,10 @@
   </div>
 </footer>
 
-<!-- ============ 하단 고정 바 ============ -->
-<nav class="bottom-bar" aria-label="빠른 상담·자료">
-  <a href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
-  <a href="sms:01021057752"><span class="ico" aria-hidden="true">💬</span>문자 문의</a>
-  <a href="claim.html"><span class="ico" aria-hidden="true">📋</span>청구 가이드</a>
+<!-- ============ 하단 고정 듀얼 버튼 바 ============ -->
+<nav class="bottom-bar" aria-label="빠른 이동·전화 상담">
+  <a class="bar-main" href="claim.html">보험·청구 바로 보기</a>
+  <a class="bar-call" href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
 </nav>
 
 <!-- ============ 라이트박스 모달 ============ -->
