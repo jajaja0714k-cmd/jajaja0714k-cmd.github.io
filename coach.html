@@ -282,6 +282,12 @@
   }
   .care-card.c1 .care-owner { background: var(--gold-soft); color: var(--gold-deep); }
   .care-card.c3 .care-owner { background: #E7EEF5; color: var(--navy-2); }
+  .care-avatar {
+    flex-shrink: 0; width: 60px; height: 60px; border-radius: 50%;
+    object-fit: cover; object-position: center 20%;
+    border: 3px solid #fff; background: var(--sage-soft);
+    box-shadow: 0 0 0 2px #CFE3DA, 0 6px 14px rgba(31, 122, 92, 0.18);
+  }
   .care-desc { margin: 18px 0 0; font-size: clamp(1.06rem, 1.9vw, 1.18rem); line-height: 1.78; color: #33485C; }
   .care-check {
     margin: 20px 0 0; padding-top: 18px;
@@ -536,6 +542,7 @@
     .care-check { margin-top: 16px; padding-top: 15px; gap: 9px; font-size: 1.02rem; }
     .care-check .chk { width: 25px; height: 25px; font-size: 0.78rem; margin-top: 2px; }
     .care-owner { font-size: 0.8rem; padding: 3px 10px; }
+    .care-avatar { width: 56px; height: 56px; border-width: 2px; }
     .care-btn { margin-top: 14px; min-height: 54px; font-size: 1.04rem; }
     .care-actions { margin-top: 14px; gap: 10px; }
     .care-note { font-size: 0.94rem; margin-top: 14px; }
@@ -691,6 +698,7 @@
         <li class="care-card c2">
           <div class="care-head">
             <span class="care-num" aria-hidden="true">2</span>
+            <img class="care-avatar" src="wonseoyoung_profile.jpg" alt="원서영님 프로필 사진" width="60" height="60" loading="lazy">
             <div class="care-title">
               <h3>요리 · 식단 안내</h3>
               <span class="care-owner">원서영님</span>
