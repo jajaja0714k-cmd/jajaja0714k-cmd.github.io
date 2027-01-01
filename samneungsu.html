@@ -116,6 +116,8 @@
   .btn-outline { border: 1.5px solid var(--border); background: var(--surface); color: var(--navy); }
   .btn-outline:hover { border-color: var(--sage); color: var(--sage-deep); }
   .btn-outline-light { border: 1.5px solid rgba(255,255,255,0.45); background: rgba(255,255,255,0.1); color: #fff; }
+  .btn-yt { border: 1.5px solid var(--sage); background: var(--sage-tint); color: var(--sage-deep); }
+  .btn-yt:hover { background: #DCEFE7; }
   .hero-note { font-size: 15.5px; font-weight: 700; color: var(--sage-deep); line-height: 1.6; }
   .hero-visual {
     background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
@@ -132,6 +134,18 @@
     font-size: 16px; font-weight: 700; line-height: 1.62;
   }
   .notice strong { font-weight: 900; color: #8A4B06; }
+
+  /* 원서영님 건강밥상 안내 박스 */
+  .yt-box {
+    margin-top: 18px; padding: 20px; border-radius: var(--radius);
+    background: var(--surface); border: 1.5px solid #BFE0D2; box-shadow: var(--shadow);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .yt-box-txt { flex: 1 1 320px; min-width: 0; }
+  .yt-box h2 { font-size: clamp(19px, 3.8vw, 23px); color: var(--navy); font-weight: 800; line-height: 1.4; margin-bottom: 6px; }
+  .yt-box p { font-size: 16.5px; color: #33495F; line-height: 1.6; }
+  .yt-box .btn { flex: 0 1 auto; }
+  @media (max-width: 600px) { .yt-box .btn { flex: 1 1 100%; text-align: center; font-size: 16.5px; padding: 14px 14px; } }
 
   /* Sections */
   .section { padding: 34px 0 10px; border-top: 1px solid var(--border); margin-top: 26px; }
@@ -274,6 +288,7 @@
       <div class="hero-actions">
         <a href="tel:01021057752" class="btn btn-primary">📞 전화 상담 010-2105-7752</a>
         <a href="sms:01021057752" class="btn btn-navy">💬 문자·설치 문의</a>
+        <a href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" class="btn btn-yt" target="_blank" rel="noopener noreferrer">▶ 원서영님 ‘돈이 되는 1인 건강밥상’ 보러 가기 →</a>
       </div>
       <div class="hero-note">소비자상담·설치문의 010-2105-7752</div>
     </div>
@@ -289,6 +304,16 @@
     <strong>※ 꼭 읽어 주세요.</strong> 본 안내는 개인적인 사용 체험 및 생활 참고 정보이며, 질병의 예방·치료를 위한 의약품·의료기기가 아닙니다.
     수질·사용 환경 및 개인에 따라 느끼는 차이는 있을 수 있습니다.
   </p>
+
+  <!-- 원서영님 건강밥상 유튜브 안내 -->
+  <section class="yt-box" aria-labelledby="ytTitle">
+    <div class="yt-box-txt">
+      <span class="pill">함께 보기 · 원서영님</span>
+      <h2 id="ytTitle">따뜻한 물 한 잔과 함께, 오늘의 1인 건강밥상</h2>
+      <p>따뜻한 물과 함께 챙기는 1인 건강밥상 레시피·식단 영상도 만나 보세요.</p>
+    </div>
+    <a href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" class="btn btn-yt" target="_blank" rel="noopener noreferrer">원서영님 ‘돈이 되는 1인 건강밥상’ 보러 가기 →</a>
+  </section>
 
   <!-- 01 Story -->
   <section class="section" id="story">
@@ -356,6 +381,7 @@
         <a href="tel:01021057752" class="btn btn-primary">📞 전화 걸기</a>
         <a href="sms:01021057752" class="btn btn-outline-light">💬 문자·설치 문의</a>
         <a href="https://blog.naver.com/kwang14kr71" class="btn btn-outline-light">✍️ 「새로운도약」 블로그</a>
+        <a href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer">▶ ‘돈이 되는 1인 건강밥상’ 영상 보기</a>
       </div>
       <div class="copy-toast">문자·저장용 번호: 010-2105-7752 (길게 눌러 복사)</div>
     </div>
