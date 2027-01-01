@@ -308,6 +308,12 @@
   }
   .care-btn:hover { background: #5F3F10; }
   .care-btn:active { transform: translateY(1px); }
+  .care-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+  .care-actions .care-btn { margin-top: 0; width: 100%; }
+  .care-card.c2 .care-actions .care-btn { background: var(--sage); box-shadow: 0 8px 18px rgba(31, 122, 92, 0.24); }
+  .care-card.c2 .care-actions .care-btn:hover { background: var(--sage-deep); }
+  .care-card.c2 .care-actions .care-btn.tel { background: #fff; color: var(--navy); border: 2px solid var(--navy); box-shadow: none; }
+  .care-card.c2 .care-actions .care-btn.tel:hover { background: var(--sage-soft); border-color: var(--sage); color: var(--sage-deep); }
   .care-note { max-width: 900px; margin: 18px auto 0; font-size: 1rem; font-weight: 600; color: var(--muted); line-height: 1.65; }
 
   /* ---------- Note cards (자료실) ---------- */
@@ -527,6 +533,7 @@
     .care-check .chk { width: 25px; height: 25px; font-size: 0.78rem; margin-top: 2px; }
     .care-owner { font-size: 0.8rem; padding: 3px 10px; }
     .care-btn { margin-top: 14px; min-height: 54px; font-size: 1.04rem; }
+    .care-actions { margin-top: 14px; gap: 10px; }
     .care-note { font-size: 0.94rem; margin-top: 14px; }
 
     .notes-ico { width: 72px; height: 72px; }
@@ -685,8 +692,12 @@
               <span class="care-owner">원서영님</span>
             </div>
           </div>
-          <p class="care-desc">어르신과 가족의 일상에 맞는 따뜻한 식단·영양·요리 방향을 눈높이에 맞춰 쉽게 안내합니다.</p>
-          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>상세 연락처와 전용 안내 페이지는 확인되는 대로 바로 연결됩니다.</span></p>
+          <p class="care-desc">혼자 사셔도 따뜻하게 챙기실 수 있도록, 1인분 10분 건강밥상과 재료 안 버리는 소분·식단 방향을 눈높이에 맞춰 쉽게 안내합니다.</p>
+          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>아래 버튼에서 서영쌤 건강밥상 영상과 직통 상담으로 바로 연결됩니다.</span></p>
+          <div class="care-actions">
+            <a class="care-btn" href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" target="_blank" rel="noopener noreferrer">요리·식단 영상 보기 →</a>
+            <a class="care-btn tel" href="tel:01024152755"><span class="ico" aria-hidden="true">📞</span>전화 문의 010-2415-2755</a>
+          </div>
         </li>
       </ol>
       <p class="care-note">※ 보험금 지급 여부와 금액은 보험사 약관 및 심사 기준에 따라 결정됩니다.</p>
