@@ -15,10 +15,13 @@
 (function () {
   var p = new URLSearchParams(location.search);
   var f = document.getElementById('f');
-  f.onload = function () {
+  function setup() {
     try {
       var d = f.contentDocument;
-      f.height = Math.max(d.documentElement.scrollHeight, 900) + 'px';
+      if (!d || !d.documentElement) return;
+      var h = Math.max(d.documentElement.scrollHeight, 900);
+      f.style.height = h + 'px';
+      f.setAttribute('height', h);
       var sel = p.get('sel');
       var y = 0;
       if (sel) {
@@ -30,7 +33,14 @@
     } catch (e) {
       document.title = 'ERR ' + e;
     }
-  };
+  }
+  function afterLoad() {
+    setup();
+    setTimeout(setup, 400);
+    setTimeout(setup, 1200);
+    setTimeout(setup, 2500);
+  }
+  f.addEventListener('load', afterLoad);
   f.src = p.get('src') || 'index.html';
 })();
 </script>
