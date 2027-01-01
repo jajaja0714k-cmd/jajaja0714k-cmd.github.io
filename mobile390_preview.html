@@ -41,6 +41,18 @@
     setTimeout(setup, 2500);
   }
   f.addEventListener('load', afterLoad);
+  var tries = 0;
+  var iv = setInterval(function () {
+    tries++;
+    try {
+      var d = f.contentDocument;
+      if (d && d.readyState !== 'loading' && d.documentElement && d.documentElement.scrollHeight > 1200) {
+        clearInterval(iv);
+        afterLoad();
+      }
+    } catch (e) {}
+    if (tries > 200) clearInterval(iv);
+  }, 300);
   f.src = p.get('src') || 'index.html';
 })();
 </script>
