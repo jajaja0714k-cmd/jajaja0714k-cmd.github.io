@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>390px 미리보기 (임시)</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #dfe3e8; }
+  iframe { display: block; border: 0; width: 390px; height: 100vh; background: #fff; }
+</style>
+</head>
+<body>
+<iframe id="f" src="about:blank" title="390px preview"></iframe>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var f = document.getElementById('f');
+  function place() {
+    try {
+      var w = f.contentWindow, d = f.contentDocument;
+      if (!w || !d) return;
+      var sel = p.get('sel'), off = parseInt(p.get('off') || '0', 10), y = p.get('y');
+      var target = 0;
+      if (sel) {
+        var el = d.querySelector(sel);
+        if (el) target = el.getBoundingClientRect().top + w.scrollY - off;
+      } else if (y !== null) {
+        target = parseInt(y, 10);
+      }
+      w.scrollTo(0, Math.max(0, target));
+      document.title = 'ready y=' + Math.round(w.scrollY) + ' h=' + d.documentElement.scrollHeight;
+    } catch (e) {
+      document.title = 'err ' + e.message;
+    }
+  }
+  f.addEventListener('load', function () {
+    setTimeout(place, 600);
+    setTimeout(place, 1800);
+  });
+  f.src = p.get('src') || 'coach.html';
+})();
+</script>
+</body>
+</html>
