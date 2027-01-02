@@ -9,6 +9,7 @@
 <meta name="google-site-verification" content="tINXgZp5boJonYnbGHloEtWrKknnmLmvNx0ksc3BkjY" />
 <meta name="naver-site-verification" content="3fdc83dd478fa33cbc1ea529e8615c266f52bedc" />
 <meta name="naver-site-verification" content="db90006eead3b93bbd6e47afd177efed6152fb43" />
+<link rel="canonical" href="https://jajaja0714.store/caregiving.html">
 <link rel="icon" type="image/png" href="badge.png">
 <link rel="apple-touch-icon" href="badge.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -117,6 +118,13 @@
   .btn-navy:hover { background: var(--navy-2); }
   .btn-outline { background: #fff; color: var(--navy); border-color: #D9CFBD; }
   .btn-outline:hover { border-color: var(--sage); color: var(--sage-deep); }
+
+  /* ---------- 히어로 바로 상담 버튼 ---------- */
+  .hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+  .hero-cta .btn { min-height: 58px; }
+
+  /* ---------- 모바일 하단 고정 상담 바 ---------- */
+  .bottom-bar { display: none; }
 
   /* ---------- Hero ---------- */
   .hero {
@@ -413,6 +421,7 @@
   /* ---------- Mobile ---------- */
   @media (max-width: 900px) {
     .hero-inner { grid-template-columns: 1fr; text-align: center; padding-top: 28px; }
+    .hero-cta { justify-content: center; }
     .hero-visual { order: -1; }
     .hero-lede { margin-left: auto; margin-right: auto; }
     .chips { justify-content: center; }
@@ -431,6 +440,31 @@
     .step { padding: 16px; }
     .section { padding: 40px 0; }
     .cta-btns .btn { width: 100%; }
+    .hero-cta { flex-direction: column; }
+    .hero-cta .btn { width: 100%; }
+  }
+  @media (max-width: 860px) {
+    body { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+    .bottom-bar {
+      position: fixed; left: 10px; right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 90;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--line); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(15, 41, 66, 0.16);
+      padding: 6px 8px;
+    }
+    .bottom-bar a {
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      min-height: 56px; padding: 4px 6px; border-radius: 12px;
+      font-size: 0.86rem; font-weight: 800; line-height: 1.2; text-align: center;
+      transition: filter .15s;
+    }
+    .bottom-bar a .ico { font-size: 1.24rem; line-height: 1; }
+    .bottom-bar a:nth-child(1) { background: var(--navy); color: #fff; }
+    .bottom-bar a:nth-child(2) { background: var(--sage); color: #fff; }
+    .bottom-bar a:nth-child(3) { background: var(--gold-soft); color: #7A5216; border: 1px solid #EDDCBC; }
+    .bottom-bar a:hover { filter: brightness(1.06); }
   }
 </style>
 </head>
@@ -471,6 +505,10 @@
           <li>업체 직인 꼭 받기</li>
           <li>환자 본인 명의 통장</li>
         </ul>
+        <div class="hero-cta">
+          <a class="btn btn-sage" href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담 010-2105-7752</a>
+          <a class="btn btn-outline" href="sms:01021057752"><span aria-hidden="true">💬</span>문자 문의</a>
+        </div>
       </div>
       <div class="hero-visual">
         <div class="hero-ring">
@@ -893,12 +931,20 @@
       <a href="index.html">홈</a>
       <a href="index.html#claim">보험바로청구 · 병원 안내</a>
       <a href="ttano.html">땃두릅 엔:오</a>
+      <a href="coach.html">김광자 안내관</a>
       <a href="https://blog.naver.com/kwang14kr71" target="_blank" rel="noopener">「새로운도약」 네이버 블로그</a>
     </div>
     <p style="margin:0 0 6px"><strong>도담이의 보장 노트 · 간병비 청구 가이드</strong> — 상담 010-2105-7752</p>
     <p style="margin:0">이 페이지는 이해를 돕기 위한 참고 안내이며, 특정 보험회사 공식 홈페이지가 아닌 개인 안내 페이지입니다. 실제 지급 여부와 인정 기준은 가입한 보험사 약관과 심사 결과에 따라 달라질 수 있습니다.</p>
   </div>
 </footer>
+
+<!-- ============ 모바일 하단 고정 상담 바 ============ -->
+<nav class="bottom-bar" aria-label="빠른 상담·이동">
+  <a href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
+  <a href="sms:01021057752"><span class="ico" aria-hidden="true">💬</span>문자 문의</a>
+  <a href="coach.html"><span class="ico" aria-hidden="true">🧭</span>김광자 안내관</a>
+</nav>
 
 <!-- 라이트박스 모달 -->
 <div class="modal" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">

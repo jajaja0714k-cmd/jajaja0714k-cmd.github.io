@@ -9,6 +9,7 @@
 <meta name="google-site-verification" content="tINXgZp5boJonYnbGHloEtWrKknnmLmvNx0ksc3BkjY" />
 <meta name="naver-site-verification" content="3fdc83dd478fa33cbc1ea529e8615c266f52bedc" />
 <meta name="naver-site-verification" content="db90006eead3b93bbd6e47afd177efed6152fb43" />
+<link rel="canonical" href="https://jajaja0714.store/samneungsu.html" />
 <link rel="icon" type="image/png" href="badge.png">
 <link rel="apple-touch-icon" href="badge.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -250,6 +251,28 @@
     .hero-actions .btn { flex: 1 1 100%; }
     .shot .shot-media { aspect-ratio: 4 / 3; }
   }
+  /* 모바일 하단 고정 상담 바 */
+  .bottom-bar { display: none; }
+  @media (max-width: 860px) {
+    body { padding-bottom: calc(94px + env(safe-area-inset-bottom)); }
+    .bottom-bar {
+      position: fixed; left: 10px; right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 90;
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: 0 10px 26px rgba(15, 41, 66, 0.16);
+      padding: 6px 8px;
+    }
+    .bottom-bar a {
+      display: flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 54px; padding: 0 10px; border-radius: 14px;
+      font-size: 16px; font-weight: 800; line-height: 1.2; text-align: center;
+    }
+    .bottom-bar a .ico { font-size: 1.05em; line-height: 1; }
+    .bottom-bar a:nth-child(1) { background: var(--navy); color: #fff; }
+    .bottom-bar a:nth-child(2) { background: var(--sage); color: #fff; }
+  }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     * { transition: none !important; }
@@ -399,9 +422,15 @@
 
 <footer>
   김광자 × 도담이 · 삼능수 자화육각수 안내 | 소비자상담·설치문의 010-2105-7752<br>
-  관련 페이지: <a href="index.html">보험바로청구 · 김광자 홈페이지</a> · <a href="ttano.html">땃두릅 엔:오 안내</a><br>
+  관련 페이지: <a href="index.html">보험바로청구 · 김광자 홈페이지</a> · <a href="ttano.html">땃두릅 엔:오 안내</a> · <a href="coach.html">김광자 안내관</a><br>
   본 페이지는 생활 체험 기록과 상담 안내를 위한 페이지이며, 의학적 진단·처방이나 질병의 예방·치료를 목적으로 하지 않습니다. 개인차가 있으며, 몸에 이상이 느껴지면 반드시 전문의와 상담하세요.
 </footer>
+
+<!-- 모바일 하단 고정 상담 바 -->
+<nav class="bottom-bar" aria-label="빠른 상담·이동">
+  <a href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
+  <a href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" target="_blank" rel="noopener noreferrer"><span class="ico" aria-hidden="true">▶</span>건강밥상 보기</a>
+</nav>
 
 <!-- Lightbox -->
 <div class="modal" id="lightbox" hidden>

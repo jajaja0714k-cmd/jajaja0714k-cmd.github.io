@@ -8,14 +8,16 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="건강코치 김광자 · 땃두릅 엔:오 안내" />
   <meta property="og:description" content="5일 체험 15포부터 섭취 루틴, 본품 구성 상담까지 김광자님이 곁에서 챙겨 드립니다." />
-  <meta property="og:url" content="https://jajaja0714k-cmd.github.io/ttano.html" />
-  <meta property="og:image" content="https://jajaja0714k-cmd.github.io/char_clean.png" />
+  <meta property="og:url" content="https://jajaja0714.store/ttano.html" />
+  <meta property="og:image" content="https://jajaja0714.store/char_clean.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="건강코치 김광자 · 땃두릅 엔:오 안내" />
   <meta name="twitter:description" content="5일 체험 15포부터 섭취 루틴, 본품 구성 상담까지 김광자님이 곁에서 챙겨 드립니다." />
-  <meta name="twitter:image" content="https://jajaja0714k-cmd.github.io/char_clean.png" />
+  <meta name="twitter:image" content="https://jajaja0714.store/char_clean.png" />
   <meta name="google-site-verification" content="tINXgZp5boJonYnbGHloEtWrKknnmLmvNx0ksc3BkjY" />
   <meta name="naver-site-verification" content="3fdc83dd478fa33cbc1ea529e8615c266f52bedc" />
+  <meta name="naver-site-verification" content="db90006eead3b93bbd6e47afd177efed6152fb43" />
+  <link rel="canonical" href="https://jajaja0714.store/ttano.html" />
   <style>
     :root {
       --bg: #FAF6EE;
@@ -692,6 +694,29 @@
       .card .check-list li { font-size: 17px; }
       .btn { font-size: 17.5px; }
     }
+    /* ===== 2027-01-02: 모바일 하단 고정 주문·상담 바 ===== */
+    .bottom-bar { display: none; }
+    @media (max-width: 860px) {
+      body { padding-bottom: calc(94px + env(safe-area-inset-bottom)); }
+      .bottom-bar {
+        position: fixed; left: 10px; right: 10px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 90;
+        display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px;
+        background: rgba(255, 255, 255, 0.97);
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        border: 1px solid var(--border); border-radius: 20px;
+        box-shadow: 0 10px 26px rgba(15, 41, 66, 0.16);
+        padding: 6px 8px;
+      }
+      .bottom-bar a {
+        display: flex; align-items: center; justify-content: center; gap: 6px;
+        min-height: 54px; padding: 0 10px; border-radius: 14px;
+        font-size: 15.5px; font-weight: 800; line-height: 1.2; text-align: center;
+        text-decoration: none;
+      }
+      .bottom-bar a:nth-child(1) { background: var(--navy); color: #fff; }
+      .bottom-bar a:nth-child(2) { background: var(--sage); color: #fff; }
+      .bottom-bar a .ico { font-size: 1.05em; line-height: 1; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .trial-diff::after { animation: none !important; display: none; }
       .trial-diff .spark { animation: none !important; }
@@ -712,7 +737,8 @@
       <a href="#full">본품 구성</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#store">오시는 길</a>
-      <a href="https://jajaja0714k-cmd.github.io/">보험바로청구</a>
+      <a href="https://jajaja0714.store/">보험바로청구</a>
+      <a href="coach.html">김광자 안내관</a>
     </nav>
   </div>
 </header>
@@ -894,7 +920,7 @@
       <div class="card">
         <span class="pill pill-amber">270포 · 3개월 구성</span>
         <h3>땃두릅 엔:오 3달분 (270포)</h3>
-        <p class="pack-desc">3개월 본품 · 카드 무이자 조건 상담 안내</p>
+        <p class="pack-desc">3개월 본품 · 결제·할부 조건은 전화로 안내</p>
         <div class="price-box">
           <p class="price-official">본사 공식가</p>
           <p class="price-row">
@@ -917,7 +943,7 @@
         <a href="https://lead8.phyto.co.kr/m/shop/view.php?gs_id=528" class="btn btn-primary btn-block" target="_blank" rel="noopener">파이토몰에서 주문하기 →</a>
       </div>
     </div>
-    <p class="tiny-note">※ 본품 가격 및 카드 무이자 할부 조건은 변동될 수 있으니 전화(010-2105-7752) 상담 시 최신 조건을 확인해 드립니다.</p>
+    <p class="tiny-note">※ 본품 가격 및 결제·할부 조건은 변동될 수 있으니 전화(010-2105-7752) 상담 시 최신 조건을 확인해 드립니다.</p>
     <div class="action-row">
       <a href="https://lead8.phyto.co.kr/m/shop/list.php" class="btn btn-navy" target="_blank" rel="noopener">파이토몰 전체 상품 보기 →</a>
       <a href="tel:01021057752" class="btn btn-outline">본품 구성 전화 상담하기</a>
@@ -1031,7 +1057,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button">Q. 본품 구성 및 매장 방문 체험도 가능한가요?<span>+</span></button>
-        <div class="faq-a">남양주 본사직영 1호점(경기도 남양주시 경춘로 490 지금디포레 1138호) 방문 상담이 가능하며, 본품 구성과 카드 무이자 조건은 전화(010-2105-7752)로 안내해 드립니다.</div>
+        <div class="faq-a">남양주 본사직영 1호점(경기도 남양주시 경춘로 490 지금디포레 1138호) 방문 상담이 가능하며, 본품 구성과 결제·할부 조건은 전화(010-2105-7752)로 안내해 드립니다.</div>
       </div>
     </div>
   </section>
@@ -1072,7 +1098,7 @@
       <span class="pill">함께 보는 김광자 홈페이지</span>
       <h3>보험바로청구 · 김광자</h3>
       <p>보험청구 준비 체크리스트와 남양주·구리·서울 우리동네 병원 안내도 한곳에서 보실 수 있어요.</p>
-      <a href="https://jajaja0714k-cmd.github.io/" class="btn btn-navy" style="width:100%;max-width:360px;">보험바로청구 홈페이지 바로가기</a>
+      <a href="https://jajaja0714.store/" class="btn btn-navy" style="width:100%;max-width:360px;">보험바로청구 홈페이지 바로가기</a>
     </div>
   </section>
 </main>
@@ -1081,9 +1107,15 @@
   건강코치 김광자 · 땃두릅 엔:오 안내 | 상담 010-2105-7752<br>
   결제 및 배송은 파이토(lead8.phyto.co.kr) 공식 페이지에서 안전하게 진행됩니다.<br>
   유통전문판매원/제조원: 농업회사법인(유)휴먼에노스 (전북특별자치도 완주군 소양면 원암로 72번지) · 소비자상담: 063-246-5588 · 파이토 고객센터: 1833-6201<br>
-  관련 페이지: <a href="https://jajaja0714k-cmd.github.io/" style="color:var(--sage-deep);font-weight:700;text-decoration:underline;">보험바로청구 · 김광자 홈페이지</a><br>
+  관련 페이지: <a href="https://jajaja0714.store/" style="color:var(--sage-deep);font-weight:700;text-decoration:underline;">보험바로청구 · 김광자 홈페이지</a> · <a href="coach.html" style="color:var(--sage-deep);font-weight:700;text-decoration:underline;">김광자 안내관</a><br>
   본 페이지는 제품 정보와 상담 안내를 위한 페이지이며, 의학적 진단·처방이나 질병의 예방·치료를 목적으로 하지 않습니다. 개인차가 있으며, 이상이 느껴지거나 증상이 이어지면 반드시 전문의와 상담하세요.
 </footer>
+
+<!-- ============ 모바일 하단 고정 주문·상담 바 ============ -->
+<nav class="bottom-bar" aria-label="빠른 주문·전화 상담">
+  <a href="https://lead8.phyto.co.kr/m/shop/view.php?gs_id=540" target="_blank" rel="noopener">본사 공식몰 주문</a>
+  <a href="tel:01021057752"><span class="ico" aria-hidden="true">📞</span>전화 상담</a>
+</nav>
 
 <script>
   document.querySelectorAll('.faq-q').forEach(btn => {

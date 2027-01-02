@@ -9,6 +9,7 @@
 <meta name="google-site-verification" content="tINXgZp5boJonYnbGHloEtWrKknnmLmvNx0ksc3BkjY" />
 <meta name="naver-site-verification" content="3fdc83dd478fa33cbc1ea529e8615c266f52bedc" />
 <meta name="naver-site-verification" content="db90006eead3b93bbd6e47afd177efed6152fb43" />
+<link rel="canonical" href="https://jajaja0714.store/">
 <link rel="icon" type="image/png" href="badge.png">
 <link rel="apple-touch-icon" href="badge.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -996,7 +997,7 @@
   .menu-toggle { display: none; }
 
   @media (min-width: 769px) and (max-width: 1024px) {
-    .menu-link { font-size: 16.5px; padding: 9px 9px; }
+    .menu-link { font-size: 15.5px; padding: 9px 7px; }
     .sub-menu { min-width: 262px; }
   }
 
@@ -1120,6 +1121,26 @@
   }
   .ny-hint { margin: 18px 0 0; font-size: 1.02rem; font-weight: 700; color: #5A6C7E; line-height: 1.6; }
   .ny-sign { margin: 10px 0 0; font-size: 1.06rem; font-weight: 800; color: #8A5B12; letter-spacing: 0.02em; }
+  /* 4인 바로가기 버튼 */
+  .ny-cta { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 620px; margin: 22px auto 0; }
+  .ny-btn {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    min-height: 58px; padding: 12px 14px; border-radius: 16px;
+    font-size: 1.02rem; font-weight: 800; line-height: 1.35; letter-spacing: -0.01em; text-align: center;
+    box-shadow: 0 8px 18px rgba(15, 41, 66, 0.14);
+    transition: filter .15s ease, background .15s ease, transform .12s ease;
+  }
+  .ny-btn:active { transform: translateY(1px); }
+  .ny-btn:hover { filter: brightness(1.05); }
+  .ny-btn-1 { background: var(--navy); color: #fff; }
+  .ny-btn-2 { background: var(--gold); color: #fff; }
+  .ny-btn-3 { background: var(--sage); color: #fff; }
+  .ny-btn-4 { background: #fff; color: var(--navy); border: 2px solid var(--navy); box-shadow: none; }
+  .ny-btn-4:hover { background: #E7EEF5; filter: none; }
+  @media (max-width: 520px) {
+    .ny-cta { grid-template-columns: 1fr; gap: 9px; }
+    .ny-btn { min-height: 56px; font-size: 1.04rem; }
+  }
   @media (max-width: 860px) {
     .newyear { padding: 28px 0 6px; }
     .ny-card { padding: 34px 18px 30px; border-radius: 24px; }
@@ -1172,6 +1193,9 @@
             <li><a href="index.html#magazine">도담이 매거진 (세율·종신보험)</a></li>
             <li><a href="https://blog.naver.com/kwang14kr71" target="_blank" rel="noopener">「새로운도약」 블로그 <span class="ext" aria-hidden="true">↗</span></a></li>
           </ul>
+        </li>
+        <li class="menu-item">
+          <a class="menu-link" href="coach.html">김광자 안내관</a>
         </li>
         <li class="menu-item has-sub menu-right">
           <button class="menu-link menu-sub-toggle" type="button" aria-expanded="false" aria-controls="subProducts">
@@ -1244,6 +1268,12 @@
         </div>
         <p class="ny-hint">▶ 재생 버튼을 누르면 소리와 함께 약 59초 4인 건강·생활 안내관 소개 영상이 재생됩니다.</p>
         <p class="ny-sign">— 김광자 · 4인 건강·생활 안내관 —</p>
+        <div class="ny-cta" aria-label="4인 건강·생활 안내관 바로가기">
+          <a class="ny-btn ny-btn-1" href="coach.html">김광자 안내관 보기 →</a>
+          <a class="ny-btn ny-btn-2" href="https://lead6775-lang.github.io/" target="_blank" rel="noopener">이영란 코치 안내관 →</a>
+          <a class="ny-btn ny-btn-3" href="https://youtube.com/channel/UCX0Flp4kOcFnwiHtCZPb8Dw" target="_blank" rel="noopener">원서영 건강밥상 유튜브 →</a>
+          <a class="ny-btn ny-btn-4" href="https://youtube.com/shorts/D4XmPi3UO84" target="_blank" rel="noopener">한영운 @실버인싸 →</a>
+        </div>
       </div>
     </div>
   </section>
@@ -1820,6 +1850,7 @@
       <a href="ttano.html"><img class="pill-ico" src="ttano_icon.png" alt="" width="20" height="20">땃두릅 엔:오</a>
       <a href="#lifelove">💚 생명사랑실천연대</a>
       <a href="claim.html">📋 보험바로청구·병원 안내 전체 보기</a>
+      <a href="coach.html">🧭 김광자 안내관</a>
       <a href="#top">↑ 맨 위로</a>
     </nav>
     <p class="footer-info">

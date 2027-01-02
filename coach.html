@@ -317,6 +317,10 @@
   .care-btn:active { transform: translateY(1px); }
   .care-actions { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
   .care-actions .care-btn { margin-top: 0; width: 100%; }
+  .care-card.c1 .care-actions .care-btn { background: var(--gold-deep); box-shadow: 0 8px 18px rgba(122, 82, 22, 0.24); }
+  .care-card.c1 .care-actions .care-btn:hover { background: #5F3F10; }
+  .care-card.c1 .care-actions .care-btn.tel { background: #fff; color: var(--navy); border: 2px solid var(--navy); box-shadow: none; }
+  .care-card.c1 .care-actions .care-btn.tel:hover { background: var(--gold-soft); border-color: var(--gold-deep); color: var(--gold-deep); }
   .care-card.c2 .care-actions .care-btn { background: var(--sage); box-shadow: 0 8px 18px rgba(31, 122, 92, 0.24); }
   .care-card.c2 .care-actions .care-btn:hover { background: var(--sage-deep); }
   .care-card.c2 .care-actions .care-btn.tel { background: #fff; color: var(--navy); border: 2px solid var(--navy); box-shadow: none; }
@@ -585,6 +589,12 @@
     .header-phone { padding: 0 11px; font-size: 0.9rem; }
   }
 
+  /* 2027-01-02: 좁은 휴대폰에서도 탭 5개가 한 줄에 들어오게 */
+  @media (max-width: 560px) {
+    .tabbar-inner { justify-content: space-between; gap: 0; padding: 0 3px; }
+    .tabbar a { flex: 1 0 auto; justify-content: center; padding: 11px 4px 9px; font-size: 0.84rem; letter-spacing: -0.03em; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     *, *::before, *::after { transition: none !important; animation: none !important; }
@@ -689,13 +699,16 @@
             <span class="care-num" aria-hidden="true">1</span>
             <img class="care-avatar" src="leeyeonglan_profile.jpg" alt="이영란 코치 프로필" width="60" height="60" loading="lazy">
             <div class="care-title">
-              <h3>건강 코칭 · 일상 습관 안내</h3>
+              <h3>건강 코칭 · 습관 안내</h3>
               <span class="care-owner">이영란 코치</span>
             </div>
           </div>
           <p class="care-desc">30년 건강관리·8년 힐링센터 운영 경험을 바탕으로, 일상 속 건강한 생활 습관과 건강 관리를 함께 안내합니다.</p>
-          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>아래 버튼에서 이영란 코치님 전용 안내관으로 바로 이동하실 수 있습니다.</span></p>
-          <a class="care-btn" href="https://lead6775-lang.github.io/" target="_blank" rel="noopener noreferrer">이영란 코치 안내관 보기 →</a>
+          <p class="care-check"><span class="chk" aria-hidden="true">✓</span><span>아래 버튼에서 이영란 코치님 전용 안내관과 직통 상담으로 바로 연결됩니다.</span></p>
+          <div class="care-actions">
+            <a class="care-btn" href="https://lead6775-lang.github.io/" target="_blank" rel="noopener noreferrer">이영란 코치 안내관 보기 →</a>
+            <a class="care-btn tel" href="tel:01030393435"><span class="ico" aria-hidden="true">📞</span>전화 문의 010-3039-3435</a>
+          </div>
         </li>
         <li class="care-card c2">
           <div class="care-head">
@@ -902,7 +915,7 @@
     <p class="footer-phone">010-2105-7752</p>
     <p class="footer-note">※ 본 페이지는 일반적인 보험청구 절차·생활 상식 안내용이며 특정 보험회사와 무관한 개인 안내 페이지입니다. 보험금 지급 여부와 금액은 보험사 약관 및 심사 기준에 따라 달라집니다.</p>
     <div class="footer-links">
-      <a href="index.html">기존 통합 홈페이지 보기 →</a>
+      <a href="index.html">통합 홈페이지 보기 →</a>
     </div>
     <p class="footer-copy">© 2027 김광자 · 보험바로청구</p>
   </div>
