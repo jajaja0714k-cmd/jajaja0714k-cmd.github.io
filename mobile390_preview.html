@@ -15,17 +15,19 @@
 (function () {
   var p = new URLSearchParams(location.search);
   var f = document.getElementById('f');
+  var sel = p.get('sel'), off = parseInt(p.get('off') || '0', 10), yParam = p.get('y');
+  var tries = 0;
   function place() {
     try {
       var w = f.contentWindow, d = f.contentDocument;
-      if (!w || !d) return;
-      var sel = p.get('sel'), off = parseInt(p.get('off') || '0', 10), y = p.get('y');
+      if (!w || !d || d.readyState === 'loading') { document.title = 'loading'; return; }
       var target = 0;
       if (sel) {
         var el = d.querySelector(sel);
-        if (el) target = el.getBoundingClientRect().top + w.scrollY - off;
-      } else if (y !== null) {
-        target = parseInt(y, 10);
+        if (!el) { document.title = 'wait-el'; return; }
+        target = el.getBoundingClientRect().top + w.scrollY - off;
+      } else if (yParam !== null) {
+        target = parseInt(yParam, 10);
       }
       w.scrollTo(0, Math.max(0, target));
       document.title = 'ready y=' + Math.round(w.scrollY) + ' h=' + d.documentElement.scrollHeight;
@@ -33,10 +35,12 @@
       document.title = 'err ' + e.message;
     }
   }
-  f.addEventListener('load', function () {
-    setTimeout(place, 600);
-    setTimeout(place, 1800);
-  });
+  var timer = setInterval(function () {
+    tries++;
+    place();
+    if (tries > 40) clearInterval(timer);
+  }, 250);
+  f.addEventListener('load', function () { tries = Math.min(tries, 4); place(); });
   f.src = p.get('src') || 'coach.html';
 })();
 </script>
